@@ -218,3 +218,4 @@ npm run build
 | 정우현 | [@dud0z](https://github.com/dud0z) |
 | 김재병 | [@Lehwon](https://github.com/Lehwon) |
 | 박용범 | [@BEOMBAAM](https://github.com/BEOMBAAM) |
+| 김재민 | [@kjm4cod](https://github.com/kjm4cod) |
