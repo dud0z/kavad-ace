@@ -1,0 +1,44 @@
+{
+  "dataset": "DiscoTope-3.0 published chicken SCAP / 7LKH chain A",
+  "pdb_id": "7LKH",
+  "chain": "A",
+  "repository_commit": "35d9f2e55f97eaba2a7acefbc394db58fb9670bc",
+  "retrieved_at": "2026-10-20T00:11:25.924800+00:00",
+  "entry_url": "https://www.rcsb.org/structure/7LKH",
+  "publication_url": "https://doi.org/10.3389/fimmu.2024.1322712",
+  "repository_url": "https://github.com/Magnushhoie/DiscoTope-3.0/tree/35d9f2e55f97eaba2a7acefbc394db58fb9670bc",
+  "files": {
+    "entry.json": {
+      "url": "https://data.rcsb.org/rest/v1/core/entry/7LKH",
+      "sha256": "39186af827c22dac201137a59ff4e27a658cea86c7cbb3b275fcb2223a755c83",
+      "size_bytes": 13731
+    },
+    "entity.json": {
+      "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/7LKH/1",
+      "sha256": "d840fdd0559c064b69c13b5219b304495466d12f54378529066e2cb9bc79aa22",
+      "size_bytes": 52374
+    },
+    "7lkh.pdb": {
+      "url": "https://raw.githubusercontent.com/Magnushhoie/DiscoTope-3.0/35d9f2e55f97eaba2a7acefbc394db58fb9670bc/data/example_pdbs_solved/7lkh.pdb",
+      "sha256": "5b7bb20648522b5427297bf68c1867f202cf16b131c57722870299cce69c0c2c",
+      "size_bytes": 481140
+    },
+    "7lkh_A_discotope3.csv": {
+      "url": "https://raw.githubusercontent.com/Magnushhoie/DiscoTope-3.0/35d9f2e55f97eaba2a7acefbc394db58fb9670bc/output/7lkh/output/7lkh_A_discotope3.csv",
+      "sha256": "69b2c1c05e29ec8e2f36b00a8bda4e5a1a4065440a2f0637e193baa47af56a96",
+      "size_bytes": 11193
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/Magnushhoie/DiscoTope-3.0/35d9f2e55f97eaba2a7acefbc394db58fb9670bc/LICENSE",
+      "sha256": "176fdd712458a69435102791f06cf14bc66f86089351415c9df9c3c263798631",
+      "size_bytes": 17689
+    },
+    "7lkh_A_alphafold.pdb": {
+      "url": "https://raw.githubusercontent.com/Magnushhoie/DiscoTope-3.0/35d9f2e55f97eaba2a7acefbc394db58fb9670bc/data/test_set_af2.zip",
+      "archive_member": "test_set_af2/7lkh_A.pdb",
+      "archive_sha256": "5598acf8ab826ab783daed8a015498c8e74f395e138b9b4d7071edbfaf4e6aae",
+      "sha256": "0fb9c29836ba125e36277f65de9f3200e9f51028fc429ddce7c73a80cb5050aa",
+      "size_bytes": 189702
+    }
+  }
+}

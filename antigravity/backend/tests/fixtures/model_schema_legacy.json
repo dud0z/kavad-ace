@@ -1,0 +1,544 @@
+{
+  "postgresql": {
+    "pathogen_profile": {
+      "ddl": "\nCREATE TABLE pathogen_profile (\n\tid SERIAL NOT NULL, \n\tname VARCHAR(100) NOT NULL, \n\tcode VARCHAR(50) NOT NULL, \n\tversion VARCHAR(20), \n\ttarget_protein VARCHAR(100) NOT NULL, \n\tcollection_rules_json JSON, \n\tstructure_rules_json JSON, \n\thost_categories_json JSON, \n\tcvv_config_json JSON, \n\thla_json JSON, \n\tclustering_json JSON, \n\tactive BOOLEAN, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tUNIQUE (name), \n\tUNIQUE (code)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_pathogen_profile_id ON pathogen_profile (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "name": null,
+        "code": null,
+        "version": "'1.0.0'",
+        "target_protein": null,
+        "collection_rules_json": "dict",
+        "structure_rules_json": "dict",
+        "host_categories_json": "dict",
+        "cvv_config_json": "dict",
+        "hla_json": "dict",
+        "clustering_json": "dict",
+        "active": "True",
+        "created_at": "utcnow"
+      }
+    },
+    "project": {
+      "ddl": "\nCREATE TABLE project (\n\tid SERIAL NOT NULL, \n\tname VARCHAR(150) NOT NULL, \n\tpathogen_profile_id INTEGER NOT NULL, \n\tdescription TEXT, \n\towner_name VARCHAR(100), \n\tstatus VARCHAR(50), \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(pathogen_profile_id) REFERENCES pathogen_profile (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_project_id ON project (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "name": null,
+        "pathogen_profile_id": null,
+        "description": null,
+        "owner_name": "'Researcher'",
+        "status": "'ACTIVE'",
+        "created_at": "utcnow"
+      }
+    },
+    "analysis_run": {
+      "ddl": "\nCREATE TABLE analysis_run (\n\tid SERIAL NOT NULL, \n\tproject_id INTEGER NOT NULL, \n\tprofile_snapshot_json JSON NOT NULL, \n\tparameters_json JSON, \n\tstatus VARCHAR(50), \n\tstarted_at TIMESTAMP WITHOUT TIME ZONE, \n\tcompleted_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(project_id) REFERENCES project (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_analysis_run_id ON analysis_run (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "project_id": null,
+        "profile_snapshot_json": null,
+        "parameters_json": "dict",
+        "status": "'INITIALIZED'",
+        "started_at": "utcnow",
+        "completed_at": null
+      }
+    },
+    "approval": {
+      "ddl": "\nCREATE TABLE approval (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tapproval_type VARCHAR(50) NOT NULL, \n\tobject_type VARCHAR(50) NOT NULL, \n\tobject_id VARCHAR(255) NOT NULL, \n\tdecision VARCHAR(20), \n\tcomment TEXT, \n\tuser_name VARCHAR(100), \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_approval_id ON approval (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "approval_type": null,
+        "object_type": null,
+        "object_id": null,
+        "decision": "'APPROVED'",
+        "comment": null,
+        "user_name": "'Researcher'",
+        "created_at": "utcnow"
+      }
+    },
+    "epitope_prediction": {
+      "ddl": "\nCREATE TABLE epitope_prediction (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tepitope_type VARCHAR(20) NOT NULL, \n\tmethod VARCHAR(50) NOT NULL, \n\tresidue_number INTEGER NOT NULL, \n\tresidue_code_1 VARCHAR(5) NOT NULL, \n\tscore FLOAT NOT NULL, \n\tis_epitope BOOLEAN, \n\tmetadata_json JSON, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_epitope_prediction_id ON epitope_prediction (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "epitope_type": null,
+        "method": null,
+        "residue_number": null,
+        "residue_code_1": null,
+        "score": null,
+        "is_epitope": "False",
+        "metadata_json": "dict",
+        "created_at": "utcnow"
+      }
+    },
+    "job": {
+      "ddl": "\nCREATE TABLE job (\n\tid VARCHAR(50) NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tjob_type VARCHAR(50) NOT NULL, \n\tstatus VARCHAR(30), \n\tprogress INTEGER, \n\tworker VARCHAR(255), \n\theartbeat_at TIMESTAMP WITHOUT TIME ZONE, \n\tgpu_id VARCHAR(50), \n\tqueued_at TIMESTAMP WITHOUT TIME ZONE, \n\tstarted_at TIMESTAMP WITHOUT TIME ZONE, \n\tended_at TIMESTAMP WITHOUT TIME ZONE, \n\terror_class VARCHAR(100), \n\terror_message TEXT, \n\tparams_json JSON, \n\tresult_json JSON, \n\tretry_of VARCHAR(50), \n\tlogs TEXT, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_job_id ON job (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "job_type": null,
+        "status": "'QUEUED'",
+        "progress": "0",
+        "worker": "'celery'",
+        "heartbeat_at": null,
+        "gpu_id": null,
+        "queued_at": "utcnow",
+        "started_at": null,
+        "ended_at": null,
+        "error_class": null,
+        "error_message": null,
+        "params_json": "dict",
+        "result_json": "dict",
+        "retry_of": null,
+        "logs": "''"
+      }
+    },
+    "sequence": {
+      "ddl": "\nCREATE TABLE sequence (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\taccession VARCHAR(100), \n\tsource VARCHAR(50) NOT NULL, \n\tsequence TEXT NOT NULL, \n\tsequence_hash VARCHAR(64) NOT NULL, \n\thost_raw VARCHAR(255), \n\thost_normalized VARCHAR(100) NOT NULL, \n\thost_match VARCHAR(20), \n\tcollection_date VARCHAR(50), \n\tcountry VARCHAR(100), \n\tmetadata_json JSON, \n\trestricted BOOLEAN, \n\tis_mock BOOLEAN, \n\torigin_job_id VARCHAR(50), \n\tupload_id INTEGER, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_sequence_accession ON sequence (accession)",
+        "CREATE INDEX ix_sequence_id ON sequence (id)",
+        "CREATE INDEX ix_sequence_sequence_hash ON sequence (sequence_hash)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "accession": null,
+        "source": null,
+        "sequence": null,
+        "sequence_hash": null,
+        "host_raw": null,
+        "host_normalized": null,
+        "host_match": "'unmapped'",
+        "collection_date": null,
+        "country": null,
+        "metadata_json": "dict",
+        "restricted": "False",
+        "is_mock": "False",
+        "origin_job_id": null,
+        "upload_id": null,
+        "created_at": "utcnow"
+      }
+    },
+    "structure": {
+      "ddl": "\nCREATE TABLE structure (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tsource VARCHAR(50), \n\tpdb_id VARCHAR(20) NOT NULL, \n\ttitle TEXT, \n\tresolution FLOAT, \n\texperimental_method VARCHAR(100), \n\tchain_id VARCHAR(10), \n\tis_representative BOOLEAN, \n\tartifact_path VARCHAR(500), \n\tartifact_id INTEGER, \n\tfile_format VARCHAR(10), \n\tis_mock BOOLEAN, \n\tmetadata_json JSON, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_structure_id ON structure (id)",
+        "CREATE INDEX ix_structure_pdb_id ON structure (pdb_id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "source": "'RCSB'",
+        "pdb_id": null,
+        "title": null,
+        "resolution": null,
+        "experimental_method": null,
+        "chain_id": null,
+        "is_representative": "False",
+        "artifact_path": null,
+        "artifact_id": null,
+        "file_format": "'pdb'",
+        "is_mock": "False",
+        "metadata_json": "dict",
+        "created_at": "utcnow"
+      }
+    },
+    "upload_file": {
+      "ddl": "\nCREATE TABLE upload_file (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\ttype VARCHAR(50), \n\toriginal_name VARCHAR(255) NOT NULL, \n\tsaved_path VARCHAR(500) NOT NULL, \n\tsha256 VARCHAR(64) NOT NULL, \n\tsize_bytes INTEGER, \n\trestricted BOOLEAN, \n\tvalidation_status VARCHAR(50), \n\ttotal_rows INTEGER, \n\tvalid_rows INTEGER, \n\twarning_rows INTEGER, \n\tvalidation_report_json JSON, \n\tuploaded_by VARCHAR(100), \n\tuploaded_at TIMESTAMP WITHOUT TIME ZONE, \n\tcommitted_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_upload_file_id ON upload_file (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "type": "'GISAID'",
+        "original_name": null,
+        "saved_path": null,
+        "sha256": null,
+        "size_bytes": null,
+        "restricted": "True",
+        "validation_status": "'PENDING'",
+        "total_rows": "0",
+        "valid_rows": "0",
+        "warning_rows": "0",
+        "validation_report_json": "dict",
+        "uploaded_by": "'Researcher'",
+        "uploaded_at": "utcnow",
+        "committed_at": null
+      }
+    },
+    "artifact": {
+      "ddl": "\nCREATE TABLE artifact (\n\tid SERIAL NOT NULL, \n\tjob_id VARCHAR(50) NOT NULL, \n\ttype VARCHAR(50) NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\tpath VARCHAR(500) NOT NULL, \n\tsha256 VARCHAR(64) NOT NULL, \n\tsize_bytes INTEGER, \n\tmime_type VARCHAR(100), \n\trestricted BOOLEAN, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(job_id) REFERENCES job (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_artifact_id ON artifact (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "job_id": null,
+        "type": null,
+        "name": null,
+        "path": null,
+        "sha256": null,
+        "size_bytes": null,
+        "mime_type": "'text/plain'",
+        "restricted": "False",
+        "created_at": "utcnow"
+      }
+    }
+  },
+  "sqlite": {
+    "pathogen_profile": {
+      "ddl": "\nCREATE TABLE pathogen_profile (\n\tid INTEGER NOT NULL, \n\tname VARCHAR(100) NOT NULL, \n\tcode VARCHAR(50) NOT NULL, \n\tversion VARCHAR(20), \n\ttarget_protein VARCHAR(100) NOT NULL, \n\tcollection_rules_json JSON, \n\tstructure_rules_json JSON, \n\thost_categories_json JSON, \n\tcvv_config_json JSON, \n\thla_json JSON, \n\tclustering_json JSON, \n\tactive BOOLEAN, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tUNIQUE (name), \n\tUNIQUE (code)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_pathogen_profile_id ON pathogen_profile (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "name": null,
+        "code": null,
+        "version": "'1.0.0'",
+        "target_protein": null,
+        "collection_rules_json": "dict",
+        "structure_rules_json": "dict",
+        "host_categories_json": "dict",
+        "cvv_config_json": "dict",
+        "hla_json": "dict",
+        "clustering_json": "dict",
+        "active": "True",
+        "created_at": "utcnow"
+      }
+    },
+    "project": {
+      "ddl": "\nCREATE TABLE project (\n\tid INTEGER NOT NULL, \n\tname VARCHAR(150) NOT NULL, \n\tpathogen_profile_id INTEGER NOT NULL, \n\tdescription TEXT, \n\towner_name VARCHAR(100), \n\tstatus VARCHAR(50), \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(pathogen_profile_id) REFERENCES pathogen_profile (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_project_id ON project (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "name": null,
+        "pathogen_profile_id": null,
+        "description": null,
+        "owner_name": "'Researcher'",
+        "status": "'ACTIVE'",
+        "created_at": "utcnow"
+      }
+    },
+    "analysis_run": {
+      "ddl": "\nCREATE TABLE analysis_run (\n\tid INTEGER NOT NULL, \n\tproject_id INTEGER NOT NULL, \n\tprofile_snapshot_json JSON NOT NULL, \n\tparameters_json JSON, \n\tstatus VARCHAR(50), \n\tstarted_at DATETIME, \n\tcompleted_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(project_id) REFERENCES project (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_analysis_run_id ON analysis_run (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "project_id": null,
+        "profile_snapshot_json": null,
+        "parameters_json": "dict",
+        "status": "'INITIALIZED'",
+        "started_at": "utcnow",
+        "completed_at": null
+      }
+    },
+    "approval": {
+      "ddl": "\nCREATE TABLE approval (\n\tid INTEGER NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tapproval_type VARCHAR(50) NOT NULL, \n\tobject_type VARCHAR(50) NOT NULL, \n\tobject_id VARCHAR(255) NOT NULL, \n\tdecision VARCHAR(20), \n\tcomment TEXT, \n\tuser_name VARCHAR(100), \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_approval_id ON approval (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "approval_type": null,
+        "object_type": null,
+        "object_id": null,
+        "decision": "'APPROVED'",
+        "comment": null,
+        "user_name": "'Researcher'",
+        "created_at": "utcnow"
+      }
+    },
+    "epitope_prediction": {
+      "ddl": "\nCREATE TABLE epitope_prediction (\n\tid INTEGER NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tepitope_type VARCHAR(20) NOT NULL, \n\tmethod VARCHAR(50) NOT NULL, \n\tresidue_number INTEGER NOT NULL, \n\tresidue_code_1 VARCHAR(5) NOT NULL, \n\tscore FLOAT NOT NULL, \n\tis_epitope BOOLEAN, \n\tmetadata_json JSON, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_epitope_prediction_id ON epitope_prediction (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "epitope_type": null,
+        "method": null,
+        "residue_number": null,
+        "residue_code_1": null,
+        "score": null,
+        "is_epitope": "False",
+        "metadata_json": "dict",
+        "created_at": "utcnow"
+      }
+    },
+    "job": {
+      "ddl": "\nCREATE TABLE job (\n\tid VARCHAR(50) NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tjob_type VARCHAR(50) NOT NULL, \n\tstatus VARCHAR(30), \n\tprogress INTEGER, \n\tworker VARCHAR(255), \n\theartbeat_at DATETIME, \n\tgpu_id VARCHAR(50), \n\tqueued_at DATETIME, \n\tstarted_at DATETIME, \n\tended_at DATETIME, \n\terror_class VARCHAR(100), \n\terror_message TEXT, \n\tparams_json JSON, \n\tresult_json JSON, \n\tretry_of VARCHAR(50), \n\tlogs TEXT, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_job_id ON job (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "job_type": null,
+        "status": "'QUEUED'",
+        "progress": "0",
+        "worker": "'celery'",
+        "heartbeat_at": null,
+        "gpu_id": null,
+        "queued_at": "utcnow",
+        "started_at": null,
+        "ended_at": null,
+        "error_class": null,
+        "error_message": null,
+        "params_json": "dict",
+        "result_json": "dict",
+        "retry_of": null,
+        "logs": "''"
+      }
+    },
+    "sequence": {
+      "ddl": "\nCREATE TABLE sequence (\n\tid INTEGER NOT NULL, \n\trun_id INTEGER NOT NULL, \n\taccession VARCHAR(100), \n\tsource VARCHAR(50) NOT NULL, \n\tsequence TEXT NOT NULL, \n\tsequence_hash VARCHAR(64) NOT NULL, \n\thost_raw VARCHAR(255), \n\thost_normalized VARCHAR(100) NOT NULL, \n\thost_match VARCHAR(20), \n\tcollection_date VARCHAR(50), \n\tcountry VARCHAR(100), \n\tmetadata_json JSON, \n\trestricted BOOLEAN, \n\tis_mock BOOLEAN, \n\torigin_job_id VARCHAR(50), \n\tupload_id INTEGER, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_sequence_accession ON sequence (accession)",
+        "CREATE INDEX ix_sequence_id ON sequence (id)",
+        "CREATE INDEX ix_sequence_sequence_hash ON sequence (sequence_hash)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "accession": null,
+        "source": null,
+        "sequence": null,
+        "sequence_hash": null,
+        "host_raw": null,
+        "host_normalized": null,
+        "host_match": "'unmapped'",
+        "collection_date": null,
+        "country": null,
+        "metadata_json": "dict",
+        "restricted": "False",
+        "is_mock": "False",
+        "origin_job_id": null,
+        "upload_id": null,
+        "created_at": "utcnow"
+      }
+    },
+    "structure": {
+      "ddl": "\nCREATE TABLE structure (\n\tid INTEGER NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tsource VARCHAR(50), \n\tpdb_id VARCHAR(20) NOT NULL, \n\ttitle TEXT, \n\tresolution FLOAT, \n\texperimental_method VARCHAR(100), \n\tchain_id VARCHAR(10), \n\tis_representative BOOLEAN, \n\tartifact_path VARCHAR(500), \n\tartifact_id INTEGER, \n\tfile_format VARCHAR(10), \n\tis_mock BOOLEAN, \n\tmetadata_json JSON, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_structure_id ON structure (id)",
+        "CREATE INDEX ix_structure_pdb_id ON structure (pdb_id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "source": "'RCSB'",
+        "pdb_id": null,
+        "title": null,
+        "resolution": null,
+        "experimental_method": null,
+        "chain_id": null,
+        "is_representative": "False",
+        "artifact_path": null,
+        "artifact_id": null,
+        "file_format": "'pdb'",
+        "is_mock": "False",
+        "metadata_json": "dict",
+        "created_at": "utcnow"
+      }
+    },
+    "upload_file": {
+      "ddl": "\nCREATE TABLE upload_file (\n\tid INTEGER NOT NULL, \n\trun_id INTEGER NOT NULL, \n\ttype VARCHAR(50), \n\toriginal_name VARCHAR(255) NOT NULL, \n\tsaved_path VARCHAR(500) NOT NULL, \n\tsha256 VARCHAR(64) NOT NULL, \n\tsize_bytes INTEGER, \n\trestricted BOOLEAN, \n\tvalidation_status VARCHAR(50), \n\ttotal_rows INTEGER, \n\tvalid_rows INTEGER, \n\twarning_rows INTEGER, \n\tvalidation_report_json JSON, \n\tuploaded_by VARCHAR(100), \n\tuploaded_at DATETIME, \n\tcommitted_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_upload_file_id ON upload_file (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "type": "'GISAID'",
+        "original_name": null,
+        "saved_path": null,
+        "sha256": null,
+        "size_bytes": null,
+        "restricted": "True",
+        "validation_status": "'PENDING'",
+        "total_rows": "0",
+        "valid_rows": "0",
+        "warning_rows": "0",
+        "validation_report_json": "dict",
+        "uploaded_by": "'Researcher'",
+        "uploaded_at": "utcnow",
+        "committed_at": null
+      }
+    },
+    "artifact": {
+      "ddl": "\nCREATE TABLE artifact (\n\tid INTEGER NOT NULL, \n\tjob_id VARCHAR(50) NOT NULL, \n\ttype VARCHAR(50) NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\tpath VARCHAR(500) NOT NULL, \n\tsha256 VARCHAR(64) NOT NULL, \n\tsize_bytes INTEGER, \n\tmime_type VARCHAR(100), \n\trestricted BOOLEAN, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(job_id) REFERENCES job (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_artifact_id ON artifact (id)"
+      ],
+      "defaults": {
+        "id": null,
+        "job_id": null,
+        "type": null,
+        "name": null,
+        "path": null,
+        "sha256": null,
+        "size_bytes": null,
+        "mime_type": "'text/plain'",
+        "restricted": "False",
+        "created_at": "utcnow"
+      }
+    }
+  },
+  "relationships": {
+    "EpitopePrediction": {
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "UploadFile": {
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "Structure": {
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "Sequence": {
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "PathogenProfile": {
+      "projects": {
+        "target": "Project",
+        "uselist": true,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "Approval": {
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "Job": {
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      },
+      "artifacts": {
+        "target": "Artifact",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      }
+    },
+    "AnalysisRun": {
+      "project": {
+        "target": "Project",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      },
+      "jobs": {
+        "target": "Job",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "sequences": {
+        "target": "Sequence",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "structures": {
+        "target": "Structure",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "approvals": {
+        "target": "Approval",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "uploads": {
+        "target": "UploadFile",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "epitopes": {
+        "target": "EpitopePrediction",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      }
+    },
+    "Project": {
+      "profile": {
+        "target": "PathogenProfile",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      },
+      "runs": {
+        "target": "AnalysisRun",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      }
+    },
+    "Artifact": {
+      "job": {
+        "target": "Job",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    }
+  }
+}

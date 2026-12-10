@@ -1,0 +1,13 @@
+{
+  "revision": "20261020_01",
+  "statements": [
+    "ALTER TABLE session_presence ADD COLUMN login_ip varchar(45), ADD COLUMN last_ip varchar(45), ADD COLUMN user_agent varchar(256), ADD COLUMN session_ref varchar(32)",
+    "CREATE TABLE access_event (id SERIAL PRIMARY KEY, request_id varchar(64) NOT NULL UNIQUE, user_id integer REFERENCES app_user(id), username varchar(64), attempted_username varchar(64), session_ref varchar(32), client_ip varchar(45), ip_source varchar(12) NOT NULL, user_agent varchar(256), method varchar(12) NOT NULL, route varchar(255) NOT NULL, status_code integer NOT NULL, duration_ms double precision NOT NULL, event_type varchar(40) NOT NULL, reason varchar(40), created_at timestamp without time zone NOT NULL)",
+    "CREATE INDEX ix_access_event_user_id ON access_event(user_id)",
+    "CREATE INDEX ix_access_event_username ON access_event(username)",
+    "CREATE INDEX ix_access_event_session_ref ON access_event(session_ref)",
+    "CREATE INDEX ix_access_event_client_ip ON access_event(client_ip)",
+    "CREATE INDEX ix_access_event_event_type ON access_event(event_type)",
+    "CREATE INDEX ix_access_event_created_at ON access_event(created_at)"
+  ]
+}

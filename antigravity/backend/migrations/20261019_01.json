@@ -1,0 +1,2048 @@
+{
+  "revision": "20261019_01",
+  "tables": [
+    {
+      "name": "app_user",
+      "create": "\nCREATE TABLE app_user (\n\tid SERIAL NOT NULL, \n\tusername VARCHAR(64) NOT NULL, \n\tpassword_hash VARCHAR(255) NOT NULL, \n\trole VARCHAR(20) NOT NULL, \n\tactive BOOLEAN NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (username)\n,\n\tCONSTRAINT ck_user_role CHECK (role IN ('admin','researcher'))\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"app_user\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "username",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"app_user\" ADD COLUMN \"username\" VARCHAR(64)"
+        },
+        {
+          "name": "password_hash",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"app_user\" ADD COLUMN \"password_hash\" VARCHAR(255)"
+        },
+        {
+          "name": "role",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"app_user\" ADD COLUMN \"role\" VARCHAR(20)"
+        },
+        {
+          "name": "active",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"app_user\" ADD COLUMN \"active\" BOOLEAN"
+        },
+        {
+          "name": "created_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"app_user\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_user_role",
+          "foreign": false,
+          "sql": "ALTER TABLE app_user ADD CONSTRAINT ck_user_role CHECK (role IN ('admin','researcher'))"
+        }
+      ],
+      "indexes": []
+    },
+    {
+      "name": "data_import",
+      "create": "\nCREATE TABLE data_import (\n\tid SERIAL NOT NULL, \n\tsource_sha256 VARCHAR(64) NOT NULL, \n\tmanifest_json JSON NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (source_sha256)\n)\n\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"data_import\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "source_sha256",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"data_import\" ADD COLUMN \"source_sha256\" VARCHAR(64)"
+        },
+        {
+          "name": "manifest_json",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"data_import\" ADD COLUMN \"manifest_json\" JSON"
+        },
+        {
+          "name": "created_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"data_import\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [],
+      "indexes": []
+    },
+    {
+      "name": "login_throttle",
+      "create": "\nCREATE TABLE login_throttle (\n\tkey VARCHAR(64) NOT NULL, \n\tfailed_count INTEGER NOT NULL, \n\twindow_started_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (key)\n,\n\tCONSTRAINT ck_throttle_count CHECK (failed_count >= 0)\n)\n",
+      "columns": [
+        {
+          "name": "key",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"login_throttle\" ADD COLUMN \"key\" VARCHAR(64)"
+        },
+        {
+          "name": "failed_count",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"login_throttle\" ADD COLUMN \"failed_count\" INTEGER"
+        },
+        {
+          "name": "window_started_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"login_throttle\" ADD COLUMN \"window_started_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_throttle_count",
+          "foreign": false,
+          "sql": "ALTER TABLE login_throttle ADD CONSTRAINT ck_throttle_count CHECK (failed_count >= 0)"
+        }
+      ],
+      "indexes": []
+    },
+    {
+      "name": "pathogen_profile",
+      "create": "\nCREATE TABLE pathogen_profile (\n\tid SERIAL NOT NULL, \n\tname VARCHAR(100) NOT NULL, \n\tcode VARCHAR(50) NOT NULL, \n\tversion VARCHAR(20), \n\ttarget_protein VARCHAR(100) NOT NULL, \n\tcollection_rules_json JSON, \n\tstructure_rules_json JSON, \n\thost_categories_json JSON, \n\tcvv_config_json JSON, \n\thla_json JSON, \n\tclustering_json JSON, \n\tactive BOOLEAN, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tUNIQUE (name), \n\tUNIQUE (code)\n)\n\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "name",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"name\" VARCHAR(100)"
+        },
+        {
+          "name": "code",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"code\" VARCHAR(50)"
+        },
+        {
+          "name": "version",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"version\" VARCHAR(20)"
+        },
+        {
+          "name": "target_protein",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"target_protein\" VARCHAR(100)"
+        },
+        {
+          "name": "collection_rules_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"collection_rules_json\" JSON"
+        },
+        {
+          "name": "structure_rules_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"structure_rules_json\" JSON"
+        },
+        {
+          "name": "host_categories_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"host_categories_json\" JSON"
+        },
+        {
+          "name": "cvv_config_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"cvv_config_json\" JSON"
+        },
+        {
+          "name": "hla_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"hla_json\" JSON"
+        },
+        {
+          "name": "clustering_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"clustering_json\" JSON"
+        },
+        {
+          "name": "active",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"active\" BOOLEAN"
+        },
+        {
+          "name": "created_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"pathogen_profile\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [],
+      "indexes": []
+    },
+    {
+      "name": "tool_version",
+      "create": "\nCREATE TABLE tool_version (\n\tid SERIAL NOT NULL, \n\tfingerprint VARCHAR(64) NOT NULL, \n\tname VARCHAR(100) NOT NULL, \n\tcategory VARCHAR(30) NOT NULL, \n\tversion VARCHAR(255), \n\tstatus VARCHAR(30) NOT NULL, \n\tsource VARCHAR(80) NOT NULL, \n\tdetails_json JSON NOT NULL, \n\trecorded_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (fingerprint)\n)\n\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"tool_version\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "fingerprint",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"tool_version\" ADD COLUMN \"fingerprint\" VARCHAR(64)"
+        },
+        {
+          "name": "name",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"tool_version\" ADD COLUMN \"name\" VARCHAR(100)"
+        },
+        {
+          "name": "category",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"tool_version\" ADD COLUMN \"category\" VARCHAR(30)"
+        },
+        {
+          "name": "version",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"tool_version\" ADD COLUMN \"version\" VARCHAR(255)"
+        },
+        {
+          "name": "status",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"tool_version\" ADD COLUMN \"status\" VARCHAR(30)"
+        },
+        {
+          "name": "source",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"tool_version\" ADD COLUMN \"source\" VARCHAR(80)"
+        },
+        {
+          "name": "details_json",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"tool_version\" ADD COLUMN \"details_json\" JSON"
+        },
+        {
+          "name": "recorded_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"tool_version\" ADD COLUMN \"recorded_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [],
+      "indexes": []
+    },
+    {
+      "name": "account_request",
+      "create": "\nCREATE TABLE account_request (\n\tid SERIAL NOT NULL, \n\tkind VARCHAR(30) NOT NULL, \n\tstatus VARCHAR(20) NOT NULL, \n\tusername VARCHAR(64) NOT NULL, \n\trequested_username VARCHAR(64), \n\tpassword_hash VARCHAR(255), \n\trequested_by_user_id INTEGER, \n\ttarget_user_id INTEGER, \n\tprocessed_by_user_id INTEGER, \n\tadmin_note VARCHAR(1000), \n\tverification_confirmed BOOLEAN NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tprocessed_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id)\n,\n\tCONSTRAINT ck_request_kind CHECK (kind IN ('signup','username_change','password_reset'))\n,\n\tCONSTRAINT ck_request_status CHECK (status IN ('pending','approved','rejected'))\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "kind",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"kind\" VARCHAR(30)"
+        },
+        {
+          "name": "status",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"status\" VARCHAR(20)"
+        },
+        {
+          "name": "username",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"username\" VARCHAR(64)"
+        },
+        {
+          "name": "requested_username",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"requested_username\" VARCHAR(64)"
+        },
+        {
+          "name": "password_hash",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"password_hash\" VARCHAR(255)"
+        },
+        {
+          "name": "requested_by_user_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"requested_by_user_id\" INTEGER"
+        },
+        {
+          "name": "target_user_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"target_user_id\" INTEGER"
+        },
+        {
+          "name": "processed_by_user_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"processed_by_user_id\" INTEGER"
+        },
+        {
+          "name": "admin_note",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"admin_note\" VARCHAR(1000)"
+        },
+        {
+          "name": "verification_confirmed",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"verification_confirmed\" BOOLEAN"
+        },
+        {
+          "name": "created_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "processed_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"account_request\" ADD COLUMN \"processed_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_request_kind",
+          "foreign": false,
+          "sql": "ALTER TABLE account_request ADD CONSTRAINT ck_request_kind CHECK (kind IN ('signup','username_change','password_reset'))"
+        },
+        {
+          "name": "ck_request_status",
+          "foreign": false,
+          "sql": "ALTER TABLE account_request ADD CONSTRAINT ck_request_status CHECK (status IN ('pending','approved','rejected'))"
+        }
+      ],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_account_request_kind ON account_request (kind)",
+        "CREATE INDEX IF NOT EXISTS ix_account_request_status ON account_request (status)",
+        "CREATE INDEX IF NOT EXISTS ix_account_request_username ON account_request (username)"
+      ]
+    },
+    {
+      "name": "audit_event",
+      "create": "\nCREATE TABLE audit_event (\n\tid SERIAL NOT NULL, \n\tuser_id INTEGER, \n\tusername VARCHAR(64), \n\tmethod VARCHAR(12) NOT NULL, \n\troute VARCHAR(255) NOT NULL, \n\ttarget_json JSON NOT NULL, \n\tstatus_code INTEGER NOT NULL, \n\trequest_id VARCHAR(64) NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id)\n,\n\tCONSTRAINT ck_audit_status CHECK (status_code BETWEEN 100 AND 599)\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"audit_event\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "user_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"audit_event\" ADD COLUMN \"user_id\" INTEGER"
+        },
+        {
+          "name": "username",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"audit_event\" ADD COLUMN \"username\" VARCHAR(64)"
+        },
+        {
+          "name": "method",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"audit_event\" ADD COLUMN \"method\" VARCHAR(12)"
+        },
+        {
+          "name": "route",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"audit_event\" ADD COLUMN \"route\" VARCHAR(255)"
+        },
+        {
+          "name": "target_json",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"audit_event\" ADD COLUMN \"target_json\" JSON"
+        },
+        {
+          "name": "status_code",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"audit_event\" ADD COLUMN \"status_code\" INTEGER"
+        },
+        {
+          "name": "request_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"audit_event\" ADD COLUMN \"request_id\" VARCHAR(64)"
+        },
+        {
+          "name": "created_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"audit_event\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_audit_status",
+          "foreign": false,
+          "sql": "ALTER TABLE audit_event ADD CONSTRAINT ck_audit_status CHECK (status_code BETWEEN 100 AND 599)"
+        }
+      ],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_audit_event_created_at ON audit_event (created_at)",
+        "CREATE INDEX IF NOT EXISTS ix_audit_event_user_id ON audit_event (user_id)"
+      ]
+    },
+    {
+      "name": "auth_session",
+      "create": "\nCREATE TABLE auth_session (\n\ttoken_hash VARCHAR(64) NOT NULL, \n\tuser_id INTEGER NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\texpires_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (token_hash)\n)\n\n",
+      "columns": [
+        {
+          "name": "token_hash",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"auth_session\" ADD COLUMN \"token_hash\" VARCHAR(64)"
+        },
+        {
+          "name": "user_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"auth_session\" ADD COLUMN \"user_id\" INTEGER"
+        },
+        {
+          "name": "created_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"auth_session\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "expires_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"auth_session\" ADD COLUMN \"expires_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_auth_session_expires_at ON auth_session (expires_at)",
+        "CREATE INDEX IF NOT EXISTS ix_auth_session_user_id ON auth_session (user_id)"
+      ]
+    },
+    {
+      "name": "notice",
+      "create": "\nCREATE TABLE notice (\n\tid SERIAL NOT NULL, \n\ttitle VARCHAR(160) NOT NULL, \n\tbody TEXT NOT NULL, \n\tpinned BOOLEAN NOT NULL, \n\tpublished_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tupdated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tdeleted_at TIMESTAMP WITHOUT TIME ZONE, \n\tcreated_by_user_id INTEGER NOT NULL, \n\tupdated_by_user_id INTEGER NOT NULL, \n\tPRIMARY KEY (id)\n)\n\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"notice\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "title",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"notice\" ADD COLUMN \"title\" VARCHAR(160)"
+        },
+        {
+          "name": "body",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"notice\" ADD COLUMN \"body\" TEXT"
+        },
+        {
+          "name": "pinned",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"notice\" ADD COLUMN \"pinned\" BOOLEAN"
+        },
+        {
+          "name": "published_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"notice\" ADD COLUMN \"published_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "updated_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"notice\" ADD COLUMN \"updated_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "deleted_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"notice\" ADD COLUMN \"deleted_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "created_by_user_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"notice\" ADD COLUMN \"created_by_user_id\" INTEGER"
+        },
+        {
+          "name": "updated_by_user_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"notice\" ADD COLUMN \"updated_by_user_id\" INTEGER"
+        }
+      ],
+      "constraints": [],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_notice_deleted_at ON notice (deleted_at)",
+        "CREATE INDEX IF NOT EXISTS ix_notice_published_at ON notice (published_at)"
+      ]
+    },
+    {
+      "name": "project",
+      "create": "\nCREATE TABLE project (\n\tid SERIAL NOT NULL, \n\tname VARCHAR(150) NOT NULL, \n\tpathogen_profile_id INTEGER NOT NULL, \n\tdescription TEXT, \n\towner_name VARCHAR(100), \n\towner_user_id INTEGER, \n\tstatus VARCHAR(50) DEFAULT 'ACTIVE' NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id)\n,\n\tCONSTRAINT ck_project_status CHECK (status IN ('ACTIVE','ARCHIVED'))\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"project\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "name",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"project\" ADD COLUMN \"name\" VARCHAR(150)"
+        },
+        {
+          "name": "pathogen_profile_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"project\" ADD COLUMN \"pathogen_profile_id\" INTEGER"
+        },
+        {
+          "name": "description",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"project\" ADD COLUMN \"description\" TEXT"
+        },
+        {
+          "name": "owner_name",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"project\" ADD COLUMN \"owner_name\" VARCHAR(100)"
+        },
+        {
+          "name": "owner_user_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"project\" ADD COLUMN \"owner_user_id\" INTEGER"
+        },
+        {
+          "name": "status",
+          "nullable": false,
+          "default": "'ACTIVE'",
+          "add": "ALTER TABLE \"project\" ADD COLUMN \"status\" VARCHAR(50)"
+        },
+        {
+          "name": "created_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"project\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_project_status",
+          "foreign": false,
+          "sql": "ALTER TABLE project ADD CONSTRAINT ck_project_status CHECK (status IN ('ACTIVE','ARCHIVED'))"
+        }
+      ],
+      "indexes": []
+    },
+    {
+      "name": "analysis_run",
+      "create": "\nCREATE TABLE analysis_run (\n\tid SERIAL NOT NULL, \n\tproject_id INTEGER NOT NULL, \n\tprofile_snapshot_json JSON NOT NULL, \n\tparameters_json JSON, \n\tstatus VARCHAR(50) DEFAULT 'INITIALIZED' NOT NULL, \n\tstarted_at TIMESTAMP WITHOUT TIME ZONE, \n\tcompleted_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id)\n,\n\tCONSTRAINT ck_run_status CHECK (status IN ('INITIALIZED','STEP1_COMPLETED','STEP2_COMPLETED','STEP3_COMPLETED','STEP4_COMPLETED'))\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"analysis_run\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "project_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"analysis_run\" ADD COLUMN \"project_id\" INTEGER"
+        },
+        {
+          "name": "profile_snapshot_json",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"analysis_run\" ADD COLUMN \"profile_snapshot_json\" JSON"
+        },
+        {
+          "name": "parameters_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"analysis_run\" ADD COLUMN \"parameters_json\" JSON"
+        },
+        {
+          "name": "status",
+          "nullable": false,
+          "default": "'INITIALIZED'",
+          "add": "ALTER TABLE \"analysis_run\" ADD COLUMN \"status\" VARCHAR(50)"
+        },
+        {
+          "name": "started_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"analysis_run\" ADD COLUMN \"started_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "completed_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"analysis_run\" ADD COLUMN \"completed_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_run_status",
+          "foreign": false,
+          "sql": "ALTER TABLE analysis_run ADD CONSTRAINT ck_run_status CHECK (status IN ('INITIALIZED','STEP1_COMPLETED','STEP2_COMPLETED','STEP3_COMPLETED','STEP4_COMPLETED'))"
+        }
+      ],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_analysis_run_scope ON analysis_run (project_id, id)"
+      ]
+    },
+    {
+      "name": "session_presence",
+      "create": "\nCREATE TABLE session_presence (\n\tid SERIAL NOT NULL, \n\ttoken_hash VARCHAR(64) NOT NULL, \n\tlast_seen_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (token_hash)\n)\n\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"session_presence\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "token_hash",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"session_presence\" ADD COLUMN \"token_hash\" VARCHAR(64)"
+        },
+        {
+          "name": "last_seen_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"session_presence\" ADD COLUMN \"last_seen_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [],
+      "indexes": []
+    },
+    {
+      "name": "approval",
+      "create": "\nCREATE TABLE approval (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tapproval_type VARCHAR(50) NOT NULL, \n\tobject_type VARCHAR(50) NOT NULL, \n\tobject_id VARCHAR(255) NOT NULL, \n\tdecision VARCHAR(20) DEFAULT 'APPROVED' NOT NULL, \n\tcomment TEXT, \n\tuser_name VARCHAR(100), \n\tuser_id INTEGER, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id)\n,\n\tCONSTRAINT ck_approval_decision CHECK (decision IN ('APPROVED','REJECTED','REVOKED'))\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"approval\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "run_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"approval\" ADD COLUMN \"run_id\" INTEGER"
+        },
+        {
+          "name": "approval_type",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"approval\" ADD COLUMN \"approval_type\" VARCHAR(50)"
+        },
+        {
+          "name": "object_type",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"approval\" ADD COLUMN \"object_type\" VARCHAR(50)"
+        },
+        {
+          "name": "object_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"approval\" ADD COLUMN \"object_id\" VARCHAR(255)"
+        },
+        {
+          "name": "decision",
+          "nullable": false,
+          "default": "'APPROVED'",
+          "add": "ALTER TABLE \"approval\" ADD COLUMN \"decision\" VARCHAR(20)"
+        },
+        {
+          "name": "comment",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"approval\" ADD COLUMN \"comment\" TEXT"
+        },
+        {
+          "name": "user_name",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"approval\" ADD COLUMN \"user_name\" VARCHAR(100)"
+        },
+        {
+          "name": "user_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"approval\" ADD COLUMN \"user_id\" INTEGER"
+        },
+        {
+          "name": "created_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"approval\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_approval_decision",
+          "foreign": false,
+          "sql": "ALTER TABLE approval ADD CONSTRAINT ck_approval_decision CHECK (decision IN ('APPROVED','REJECTED','REVOKED'))"
+        }
+      ],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_approval_scope ON approval (run_id, created_at, id)"
+      ]
+    },
+    {
+      "name": "job",
+      "create": "\nCREATE TABLE job (\n\tid VARCHAR(50) NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tjob_type VARCHAR(50) NOT NULL, \n\tstatus VARCHAR(30) DEFAULT 'QUEUED' NOT NULL, \n\tprogress INTEGER DEFAULT 0 NOT NULL, \n\tworker VARCHAR(255), \n\theartbeat_at TIMESTAMP WITHOUT TIME ZONE, \n\tgpu_id VARCHAR(50), \n\tqueued_at TIMESTAMP WITHOUT TIME ZONE, \n\tstarted_at TIMESTAMP WITHOUT TIME ZONE, \n\tended_at TIMESTAMP WITHOUT TIME ZONE, \n\terror_class VARCHAR(100), \n\terror_message TEXT, \n\tparams_json JSON, \n\tresult_json JSON, \n\tretry_of VARCHAR(50), \n\tPRIMARY KEY (id)\n,\n\tCONSTRAINT uq_job_id_run UNIQUE (id, run_id)\n,\n\tCONSTRAINT ck_job_progress CHECK (progress BETWEEN 0 AND 100)\n,\n\tCONSTRAINT ck_job_status CHECK (status IN ('QUEUED','RUNNING','SUCCEEDED','FAILED','CANCEL_REQUESTED','CANCELLED'))\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"id\" VARCHAR(50)"
+        },
+        {
+          "name": "run_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"run_id\" INTEGER"
+        },
+        {
+          "name": "job_type",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"job_type\" VARCHAR(50)"
+        },
+        {
+          "name": "status",
+          "nullable": false,
+          "default": "'QUEUED'",
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"status\" VARCHAR(30)"
+        },
+        {
+          "name": "progress",
+          "nullable": false,
+          "default": "0",
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"progress\" INTEGER"
+        },
+        {
+          "name": "worker",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"worker\" VARCHAR(255)"
+        },
+        {
+          "name": "heartbeat_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"heartbeat_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "gpu_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"gpu_id\" VARCHAR(50)"
+        },
+        {
+          "name": "queued_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"queued_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "started_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"started_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "ended_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"ended_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "error_class",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"error_class\" VARCHAR(100)"
+        },
+        {
+          "name": "error_message",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"error_message\" TEXT"
+        },
+        {
+          "name": "params_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"params_json\" JSON"
+        },
+        {
+          "name": "result_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"result_json\" JSON"
+        },
+        {
+          "name": "retry_of",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"job\" ADD COLUMN \"retry_of\" VARCHAR(50)"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_job_progress",
+          "foreign": false,
+          "sql": "ALTER TABLE job ADD CONSTRAINT ck_job_progress CHECK (progress BETWEEN 0 AND 100)"
+        },
+        {
+          "name": "ck_job_status",
+          "foreign": false,
+          "sql": "ALTER TABLE job ADD CONSTRAINT ck_job_status CHECK (status IN ('QUEUED','RUNNING','SUCCEEDED','FAILED','CANCEL_REQUESTED','CANCELLED'))"
+        },
+        {
+          "name": "uq_job_id_run",
+          "foreign": false,
+          "sql": "ALTER TABLE job ADD CONSTRAINT uq_job_id_run UNIQUE (id, run_id)"
+        }
+      ],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_job_scope ON job (run_id, queued_at, id)"
+      ]
+    },
+    {
+      "name": "run_tool_version",
+      "create": "\nCREATE TABLE run_tool_version (\n\trun_id INTEGER NOT NULL, \n\ttool_version_id INTEGER NOT NULL, \n\tcaptured_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tadapter_mode VARCHAR(20) NOT NULL, \n\tPRIMARY KEY (run_id, tool_version_id)\n)\n\n",
+      "columns": [
+        {
+          "name": "run_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"run_tool_version\" ADD COLUMN \"run_id\" INTEGER"
+        },
+        {
+          "name": "tool_version_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"run_tool_version\" ADD COLUMN \"tool_version_id\" INTEGER"
+        },
+        {
+          "name": "captured_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"run_tool_version\" ADD COLUMN \"captured_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "adapter_mode",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"run_tool_version\" ADD COLUMN \"adapter_mode\" VARCHAR(20)"
+        }
+      ],
+      "constraints": [],
+      "indexes": []
+    },
+    {
+      "name": "upload_file",
+      "create": "\nCREATE TABLE upload_file (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\ttype VARCHAR(50), \n\toriginal_name VARCHAR(255) NOT NULL, \n\tsaved_path VARCHAR(500) NOT NULL, \n\tsha256 VARCHAR(64) NOT NULL, \n\tsize_bytes INTEGER, \n\trestricted BOOLEAN DEFAULT true NOT NULL, \n\tvalidation_status VARCHAR(50) DEFAULT 'PENDING' NOT NULL, \n\ttotal_rows INTEGER DEFAULT 0 NOT NULL, \n\tvalid_rows INTEGER DEFAULT 0 NOT NULL, \n\twarning_rows INTEGER DEFAULT 0 NOT NULL, \n\tvalidation_report_json JSON, \n\tuploaded_by VARCHAR(100), \n\tuploaded_by_user_id INTEGER, \n\tuploaded_at TIMESTAMP WITHOUT TIME ZONE, \n\tcommitted_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id)\n,\n\tCONSTRAINT ck_upload_counts CHECK (total_rows >= 0 AND valid_rows >= 0 AND warning_rows >= 0 AND valid_rows <= total_rows AND warning_rows <= total_rows)\n,\n\tCONSTRAINT ck_upload_size CHECK (size_bytes >= 0)\n,\n\tCONSTRAINT uq_upload_file_id_run UNIQUE (id, run_id)\n,\n\tCONSTRAINT ck_upload_status CHECK (validation_status IN ('PENDING','VALIDATED','COMMITTED','FAILED','DISCARDED'))\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "run_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"run_id\" INTEGER"
+        },
+        {
+          "name": "type",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"type\" VARCHAR(50)"
+        },
+        {
+          "name": "original_name",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"original_name\" VARCHAR(255)"
+        },
+        {
+          "name": "saved_path",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"saved_path\" VARCHAR(500)"
+        },
+        {
+          "name": "sha256",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"sha256\" VARCHAR(64)"
+        },
+        {
+          "name": "size_bytes",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"size_bytes\" INTEGER"
+        },
+        {
+          "name": "restricted",
+          "nullable": false,
+          "default": "true",
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"restricted\" BOOLEAN"
+        },
+        {
+          "name": "validation_status",
+          "nullable": false,
+          "default": "'PENDING'",
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"validation_status\" VARCHAR(50)"
+        },
+        {
+          "name": "total_rows",
+          "nullable": false,
+          "default": "0",
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"total_rows\" INTEGER"
+        },
+        {
+          "name": "valid_rows",
+          "nullable": false,
+          "default": "0",
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"valid_rows\" INTEGER"
+        },
+        {
+          "name": "warning_rows",
+          "nullable": false,
+          "default": "0",
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"warning_rows\" INTEGER"
+        },
+        {
+          "name": "validation_report_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"validation_report_json\" JSON"
+        },
+        {
+          "name": "uploaded_by",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"uploaded_by\" VARCHAR(100)"
+        },
+        {
+          "name": "uploaded_by_user_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"uploaded_by_user_id\" INTEGER"
+        },
+        {
+          "name": "uploaded_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"uploaded_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "committed_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"upload_file\" ADD COLUMN \"committed_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_upload_counts",
+          "foreign": false,
+          "sql": "ALTER TABLE upload_file ADD CONSTRAINT ck_upload_counts CHECK (total_rows >= 0 AND valid_rows >= 0 AND warning_rows >= 0 AND valid_rows <= total_rows AND warning_rows <= total_rows)"
+        },
+        {
+          "name": "ck_upload_size",
+          "foreign": false,
+          "sql": "ALTER TABLE upload_file ADD CONSTRAINT ck_upload_size CHECK (size_bytes >= 0)"
+        },
+        {
+          "name": "ck_upload_status",
+          "foreign": false,
+          "sql": "ALTER TABLE upload_file ADD CONSTRAINT ck_upload_status CHECK (validation_status IN ('PENDING','VALIDATED','COMMITTED','FAILED','DISCARDED'))"
+        },
+        {
+          "name": "uq_upload_file_id_run",
+          "foreign": false,
+          "sql": "ALTER TABLE upload_file ADD CONSTRAINT uq_upload_file_id_run UNIQUE (id, run_id)"
+        }
+      ],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_upload_file_scope ON upload_file (run_id, id)"
+      ]
+    },
+    {
+      "name": "artifact",
+      "create": "\nCREATE TABLE artifact (\n\tid SERIAL NOT NULL, \n\tjob_id VARCHAR(50) NOT NULL, \n\ttype VARCHAR(50) NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\tpath VARCHAR(500) NOT NULL, \n\tsha256 VARCHAR(64) NOT NULL, \n\toriginal_sha256 VARCHAR(64), \n\tintegrity_status VARCHAR(30) DEFAULT 'VERIFIED' NOT NULL, \n\tsize_bytes INTEGER, \n\tmime_type VARCHAR(100), \n\trestricted BOOLEAN DEFAULT true NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id)\n,\n\tCONSTRAINT ck_artifact_integrity CHECK (integrity_status IN ('VERIFIED','LEGACY_MISMATCH'))\n,\n\tCONSTRAINT ck_artifact_size CHECK (size_bytes >= 0)\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "job_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"job_id\" VARCHAR(50)"
+        },
+        {
+          "name": "type",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"type\" VARCHAR(50)"
+        },
+        {
+          "name": "name",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"name\" VARCHAR(200)"
+        },
+        {
+          "name": "path",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"path\" VARCHAR(500)"
+        },
+        {
+          "name": "sha256",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"sha256\" VARCHAR(64)"
+        },
+        {
+          "name": "original_sha256",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"original_sha256\" VARCHAR(64)"
+        },
+        {
+          "name": "integrity_status",
+          "nullable": false,
+          "default": "'VERIFIED'",
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"integrity_status\" VARCHAR(30)"
+        },
+        {
+          "name": "size_bytes",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"size_bytes\" INTEGER"
+        },
+        {
+          "name": "mime_type",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"mime_type\" VARCHAR(100)"
+        },
+        {
+          "name": "restricted",
+          "nullable": false,
+          "default": "true",
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"restricted\" BOOLEAN"
+        },
+        {
+          "name": "created_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"artifact\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_artifact_integrity",
+          "foreign": false,
+          "sql": "ALTER TABLE artifact ADD CONSTRAINT ck_artifact_integrity CHECK (integrity_status IN ('VERIFIED','LEGACY_MISMATCH'))"
+        },
+        {
+          "name": "ck_artifact_size",
+          "foreign": false,
+          "sql": "ALTER TABLE artifact ADD CONSTRAINT ck_artifact_size CHECK (size_bytes >= 0)"
+        }
+      ],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_artifact_scope ON artifact (job_id, created_at, id)"
+      ]
+    },
+    {
+      "name": "job_log",
+      "create": "\nCREATE TABLE job_log (\n\tid SERIAL NOT NULL, \n\tjob_id VARCHAR(50) NOT NULL, \n\tmessage TEXT NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id)\n)\n\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"job_log\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "job_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"job_log\" ADD COLUMN \"job_id\" VARCHAR(50)"
+        },
+        {
+          "name": "message",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"job_log\" ADD COLUMN \"message\" TEXT"
+        },
+        {
+          "name": "created_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"job_log\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_job_log_cursor ON job_log (job_id, id)"
+      ]
+    },
+    {
+      "name": "job_tool_version",
+      "create": "\nCREATE TABLE job_tool_version (\n\tjob_id VARCHAR(50) NOT NULL, \n\ttool_version_id INTEGER NOT NULL, \n\tcaptured_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tadapter_mode VARCHAR(20) NOT NULL, \n\tPRIMARY KEY (job_id, tool_version_id)\n)\n\n",
+      "columns": [
+        {
+          "name": "job_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"job_tool_version\" ADD COLUMN \"job_id\" VARCHAR(50)"
+        },
+        {
+          "name": "tool_version_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"job_tool_version\" ADD COLUMN \"tool_version_id\" INTEGER"
+        },
+        {
+          "name": "captured_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"job_tool_version\" ADD COLUMN \"captured_at\" TIMESTAMP WITHOUT TIME ZONE"
+        },
+        {
+          "name": "adapter_mode",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"job_tool_version\" ADD COLUMN \"adapter_mode\" VARCHAR(20)"
+        }
+      ],
+      "constraints": [],
+      "indexes": []
+    },
+    {
+      "name": "sequence",
+      "create": "\nCREATE TABLE sequence (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\taccession VARCHAR(100), \n\tsource VARCHAR(50) NOT NULL, \n\tsequence TEXT NOT NULL, \n\tsequence_hash VARCHAR(64) NOT NULL, \n\thost_raw VARCHAR(255), \n\thost_normalized VARCHAR(100) NOT NULL, \n\thost_match VARCHAR(20), \n\tcollection_date VARCHAR(50), \n\tcountry VARCHAR(100), \n\tmetadata_json JSON, \n\trestricted BOOLEAN DEFAULT true NOT NULL, \n\tis_mock BOOLEAN, \n\torigin_job_id VARCHAR(50), \n\tupload_id INTEGER, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id)\n,\n\tCONSTRAINT uq_sequence_run_hash UNIQUE (run_id, sequence_hash)\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "run_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"run_id\" INTEGER"
+        },
+        {
+          "name": "accession",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"accession\" VARCHAR(100)"
+        },
+        {
+          "name": "source",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"source\" VARCHAR(50)"
+        },
+        {
+          "name": "sequence",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"sequence\" TEXT"
+        },
+        {
+          "name": "sequence_hash",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"sequence_hash\" VARCHAR(64)"
+        },
+        {
+          "name": "host_raw",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"host_raw\" VARCHAR(255)"
+        },
+        {
+          "name": "host_normalized",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"host_normalized\" VARCHAR(100)"
+        },
+        {
+          "name": "host_match",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"host_match\" VARCHAR(20)"
+        },
+        {
+          "name": "collection_date",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"collection_date\" VARCHAR(50)"
+        },
+        {
+          "name": "country",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"country\" VARCHAR(100)"
+        },
+        {
+          "name": "metadata_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"metadata_json\" JSON"
+        },
+        {
+          "name": "restricted",
+          "nullable": false,
+          "default": "true",
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"restricted\" BOOLEAN"
+        },
+        {
+          "name": "is_mock",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"is_mock\" BOOLEAN"
+        },
+        {
+          "name": "origin_job_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"origin_job_id\" VARCHAR(50)"
+        },
+        {
+          "name": "upload_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"upload_id\" INTEGER"
+        },
+        {
+          "name": "created_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"sequence\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "uq_sequence_run_hash",
+          "foreign": false,
+          "sql": "ALTER TABLE sequence ADD CONSTRAINT uq_sequence_run_hash UNIQUE (run_id, sequence_hash)"
+        }
+      ],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_sequence_accession ON sequence (accession)",
+        "CREATE INDEX IF NOT EXISTS ix_sequence_scope ON sequence (run_id, id)",
+        "CREATE INDEX IF NOT EXISTS ix_sequence_sequence_hash ON sequence (sequence_hash)"
+      ]
+    },
+    {
+      "name": "result_batch",
+      "create": "\nCREATE TABLE result_batch (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tepitope_type VARCHAR(20) NOT NULL, \n\tjob_id VARCHAR(50), \n\tupload_id INTEGER, \n\tartifact_id INTEGER, \n\tis_current BOOLEAN DEFAULT true NOT NULL, \n\tprovenance_json JSON NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id)\n,\n\tCONSTRAINT ck_batch_type CHECK (epitope_type IN ('B_CELL','T_CELL'))\n,\n\tCONSTRAINT uq_batch_run_type UNIQUE (id, run_id, epitope_type)\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"result_batch\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "run_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"result_batch\" ADD COLUMN \"run_id\" INTEGER"
+        },
+        {
+          "name": "epitope_type",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"result_batch\" ADD COLUMN \"epitope_type\" VARCHAR(20)"
+        },
+        {
+          "name": "job_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"result_batch\" ADD COLUMN \"job_id\" VARCHAR(50)"
+        },
+        {
+          "name": "upload_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"result_batch\" ADD COLUMN \"upload_id\" INTEGER"
+        },
+        {
+          "name": "artifact_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"result_batch\" ADD COLUMN \"artifact_id\" INTEGER"
+        },
+        {
+          "name": "is_current",
+          "nullable": false,
+          "default": "true",
+          "add": "ALTER TABLE \"result_batch\" ADD COLUMN \"is_current\" BOOLEAN"
+        },
+        {
+          "name": "provenance_json",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"result_batch\" ADD COLUMN \"provenance_json\" JSON"
+        },
+        {
+          "name": "created_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"result_batch\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_batch_type",
+          "foreign": false,
+          "sql": "ALTER TABLE result_batch ADD CONSTRAINT ck_batch_type CHECK (epitope_type IN ('B_CELL','T_CELL'))"
+        },
+        {
+          "name": "uq_batch_run_type",
+          "foreign": false,
+          "sql": "ALTER TABLE result_batch ADD CONSTRAINT uq_batch_run_type UNIQUE (id, run_id, epitope_type)"
+        }
+      ],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_batch_history ON result_batch (run_id, epitope_type, id)",
+        "CREATE UNIQUE INDEX IF NOT EXISTS uq_batch_current ON result_batch (run_id, epitope_type) WHERE is_current = true"
+      ]
+    },
+    {
+      "name": "sequence_occurrence",
+      "create": "\nCREATE TABLE sequence_occurrence (\n\tid SERIAL NOT NULL, \n\tsequence_id INTEGER NOT NULL, \n\tevidence_json JSON NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id)\n)\n\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"sequence_occurrence\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "sequence_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"sequence_occurrence\" ADD COLUMN \"sequence_id\" INTEGER"
+        },
+        {
+          "name": "evidence_json",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"sequence_occurrence\" ADD COLUMN \"evidence_json\" JSON"
+        },
+        {
+          "name": "created_at",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"sequence_occurrence\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_sequence_occurrence_sequence ON sequence_occurrence (sequence_id, id)"
+      ]
+    },
+    {
+      "name": "structure",
+      "create": "\nCREATE TABLE structure (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tsource VARCHAR(50), \n\tpdb_id VARCHAR(20) NOT NULL, \n\ttitle TEXT, \n\tresolution FLOAT, \n\texperimental_method VARCHAR(100), \n\tchain_id VARCHAR(10), \n\tis_representative BOOLEAN DEFAULT false NOT NULL, \n\tartifact_path VARCHAR(500), \n\tartifact_id INTEGER, \n\tfile_format VARCHAR(10), \n\tis_mock BOOLEAN, \n\tmetadata_json JSON, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id)\n)\n\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "run_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"run_id\" INTEGER"
+        },
+        {
+          "name": "source",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"source\" VARCHAR(50)"
+        },
+        {
+          "name": "pdb_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"pdb_id\" VARCHAR(20)"
+        },
+        {
+          "name": "title",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"title\" TEXT"
+        },
+        {
+          "name": "resolution",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"resolution\" FLOAT"
+        },
+        {
+          "name": "experimental_method",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"experimental_method\" VARCHAR(100)"
+        },
+        {
+          "name": "chain_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"chain_id\" VARCHAR(10)"
+        },
+        {
+          "name": "is_representative",
+          "nullable": false,
+          "default": "false",
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"is_representative\" BOOLEAN"
+        },
+        {
+          "name": "artifact_path",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"artifact_path\" VARCHAR(500)"
+        },
+        {
+          "name": "artifact_id",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"artifact_id\" INTEGER"
+        },
+        {
+          "name": "file_format",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"file_format\" VARCHAR(10)"
+        },
+        {
+          "name": "is_mock",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"is_mock\" BOOLEAN"
+        },
+        {
+          "name": "metadata_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"metadata_json\" JSON"
+        },
+        {
+          "name": "created_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"structure\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_structure_pdb_id ON structure (pdb_id)",
+        "CREATE INDEX IF NOT EXISTS ix_structure_scope ON structure (run_id, id)",
+        "CREATE UNIQUE INDEX IF NOT EXISTS uq_structure_representative ON structure (run_id) WHERE is_representative IS true"
+      ]
+    },
+    {
+      "name": "epitope_prediction",
+      "create": "\nCREATE TABLE epitope_prediction (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tepitope_type VARCHAR(20) NOT NULL, \n\tbatch_id INTEGER NOT NULL, \n\tmethod VARCHAR(50) NOT NULL, \n\tresidue_number INTEGER NOT NULL, \n\tresidue_code_1 VARCHAR(5) NOT NULL, \n\tscore FLOAT NOT NULL, \n\tis_epitope BOOLEAN, \n\tmetadata_json JSON, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id)\n,\n\tCONSTRAINT ck_prediction_type CHECK (epitope_type IN ('B_CELL','T_CELL'))\n)\n",
+      "columns": [
+        {
+          "name": "id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"epitope_prediction\" ADD COLUMN \"id\" INTEGER"
+        },
+        {
+          "name": "run_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"epitope_prediction\" ADD COLUMN \"run_id\" INTEGER"
+        },
+        {
+          "name": "epitope_type",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"epitope_prediction\" ADD COLUMN \"epitope_type\" VARCHAR(20)"
+        },
+        {
+          "name": "batch_id",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"epitope_prediction\" ADD COLUMN \"batch_id\" INTEGER"
+        },
+        {
+          "name": "method",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"epitope_prediction\" ADD COLUMN \"method\" VARCHAR(50)"
+        },
+        {
+          "name": "residue_number",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"epitope_prediction\" ADD COLUMN \"residue_number\" INTEGER"
+        },
+        {
+          "name": "residue_code_1",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"epitope_prediction\" ADD COLUMN \"residue_code_1\" VARCHAR(5)"
+        },
+        {
+          "name": "score",
+          "nullable": false,
+          "default": null,
+          "add": "ALTER TABLE \"epitope_prediction\" ADD COLUMN \"score\" FLOAT"
+        },
+        {
+          "name": "is_epitope",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"epitope_prediction\" ADD COLUMN \"is_epitope\" BOOLEAN"
+        },
+        {
+          "name": "metadata_json",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"epitope_prediction\" ADD COLUMN \"metadata_json\" JSON"
+        },
+        {
+          "name": "created_at",
+          "nullable": true,
+          "default": null,
+          "add": "ALTER TABLE \"epitope_prediction\" ADD COLUMN \"created_at\" TIMESTAMP WITHOUT TIME ZONE"
+        }
+      ],
+      "constraints": [
+        {
+          "name": "ck_prediction_type",
+          "foreign": false,
+          "sql": "ALTER TABLE epitope_prediction ADD CONSTRAINT ck_prediction_type CHECK (epitope_type IN ('B_CELL','T_CELL'))"
+        }
+      ],
+      "indexes": [
+        "CREATE INDEX IF NOT EXISTS ix_epitope_prediction_scope ON epitope_prediction (batch_id, residue_number, id)"
+      ]
+    }
+  ],
+  "foreign_keys": [
+    {
+      "table": "account_request",
+      "columns": [
+        "processed_by_user_id"
+      ],
+      "parent": "app_user",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE account_request ADD CONSTRAINT fk_account_request_processed_by_user_id FOREIGN KEY(processed_by_user_id) REFERENCES app_user (id)"
+    },
+    {
+      "table": "account_request",
+      "columns": [
+        "requested_by_user_id"
+      ],
+      "parent": "app_user",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE account_request ADD CONSTRAINT fk_account_request_requested_by_user_id FOREIGN KEY(requested_by_user_id) REFERENCES app_user (id)"
+    },
+    {
+      "table": "account_request",
+      "columns": [
+        "target_user_id"
+      ],
+      "parent": "app_user",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE account_request ADD CONSTRAINT fk_account_request_target_user_id FOREIGN KEY(target_user_id) REFERENCES app_user (id)"
+    },
+    {
+      "table": "analysis_run",
+      "columns": [
+        "project_id"
+      ],
+      "parent": "project",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE analysis_run ADD CONSTRAINT fk_analysis_run_project_id FOREIGN KEY(project_id) REFERENCES project (id)"
+    },
+    {
+      "table": "approval",
+      "columns": [
+        "run_id"
+      ],
+      "parent": "analysis_run",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE approval ADD CONSTRAINT fk_approval_run_id FOREIGN KEY(run_id) REFERENCES analysis_run (id)"
+    },
+    {
+      "table": "approval",
+      "columns": [
+        "user_id"
+      ],
+      "parent": "app_user",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE approval ADD CONSTRAINT fk_approval_user_id FOREIGN KEY(user_id) REFERENCES app_user (id)"
+    },
+    {
+      "table": "artifact",
+      "columns": [
+        "job_id"
+      ],
+      "parent": "job",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE artifact ADD CONSTRAINT fk_artifact_job_id FOREIGN KEY(job_id) REFERENCES job (id)"
+    },
+    {
+      "table": "audit_event",
+      "columns": [
+        "user_id"
+      ],
+      "parent": "app_user",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE audit_event ADD CONSTRAINT fk_audit_event_user_id FOREIGN KEY(user_id) REFERENCES app_user (id)"
+    },
+    {
+      "table": "auth_session",
+      "columns": [
+        "user_id"
+      ],
+      "parent": "app_user",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE auth_session ADD CONSTRAINT fk_auth_session_user_id FOREIGN KEY(user_id) REFERENCES app_user (id)"
+    },
+    {
+      "table": "epitope_prediction",
+      "columns": [
+        "batch_id"
+      ],
+      "parent": "result_batch",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE epitope_prediction ADD CONSTRAINT fk_epitope_prediction_batch_id FOREIGN KEY(batch_id) REFERENCES result_batch (id)"
+    },
+    {
+      "table": "epitope_prediction",
+      "columns": [
+        "run_id"
+      ],
+      "parent": "analysis_run",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE epitope_prediction ADD CONSTRAINT fk_epitope_prediction_run_id FOREIGN KEY(run_id) REFERENCES analysis_run (id)"
+    },
+    {
+      "table": "epitope_prediction",
+      "columns": [
+        "batch_id",
+        "run_id",
+        "epitope_type"
+      ],
+      "parent": "result_batch",
+      "parent_columns": [
+        "id",
+        "run_id",
+        "epitope_type"
+      ],
+      "sql": "ALTER TABLE epitope_prediction ADD CONSTRAINT fk_prediction_batch_scope FOREIGN KEY(batch_id, run_id, epitope_type) REFERENCES result_batch (id, run_id, epitope_type)"
+    },
+    {
+      "table": "job",
+      "columns": [
+        "retry_of",
+        "run_id"
+      ],
+      "parent": "job",
+      "parent_columns": [
+        "id",
+        "run_id"
+      ],
+      "sql": "ALTER TABLE job ADD CONSTRAINT fk_job_retry_of_run FOREIGN KEY(retry_of, run_id) REFERENCES job (id, run_id)"
+    },
+    {
+      "table": "job",
+      "columns": [
+        "run_id"
+      ],
+      "parent": "analysis_run",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE job ADD CONSTRAINT fk_job_run_id FOREIGN KEY(run_id) REFERENCES analysis_run (id)"
+    },
+    {
+      "table": "job_log",
+      "columns": [
+        "job_id"
+      ],
+      "parent": "job",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE job_log ADD CONSTRAINT fk_job_log_job_id FOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE"
+    },
+    {
+      "table": "job_tool_version",
+      "columns": [
+        "job_id"
+      ],
+      "parent": "job",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE job_tool_version ADD CONSTRAINT fk_job_tool_version_job_id FOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE"
+    },
+    {
+      "table": "job_tool_version",
+      "columns": [
+        "tool_version_id"
+      ],
+      "parent": "tool_version",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE job_tool_version ADD CONSTRAINT fk_job_tool_version_tool_version_id FOREIGN KEY(tool_version_id) REFERENCES tool_version (id)"
+    },
+    {
+      "table": "notice",
+      "columns": [
+        "created_by_user_id"
+      ],
+      "parent": "app_user",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE notice ADD CONSTRAINT fk_notice_created_by_user_id FOREIGN KEY(created_by_user_id) REFERENCES app_user (id)"
+    },
+    {
+      "table": "notice",
+      "columns": [
+        "updated_by_user_id"
+      ],
+      "parent": "app_user",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE notice ADD CONSTRAINT fk_notice_updated_by_user_id FOREIGN KEY(updated_by_user_id) REFERENCES app_user (id)"
+    },
+    {
+      "table": "project",
+      "columns": [
+        "owner_user_id"
+      ],
+      "parent": "app_user",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE project ADD CONSTRAINT fk_project_owner_user_id FOREIGN KEY(owner_user_id) REFERENCES app_user (id)"
+    },
+    {
+      "table": "project",
+      "columns": [
+        "pathogen_profile_id"
+      ],
+      "parent": "pathogen_profile",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE project ADD CONSTRAINT fk_project_pathogen_profile_id FOREIGN KEY(pathogen_profile_id) REFERENCES pathogen_profile (id)"
+    },
+    {
+      "table": "result_batch",
+      "columns": [
+        "artifact_id"
+      ],
+      "parent": "artifact",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE result_batch ADD CONSTRAINT fk_result_batch_artifact_id FOREIGN KEY(artifact_id) REFERENCES artifact (id)"
+    },
+    {
+      "table": "result_batch",
+      "columns": [
+        "job_id",
+        "run_id"
+      ],
+      "parent": "job",
+      "parent_columns": [
+        "id",
+        "run_id"
+      ],
+      "sql": "ALTER TABLE result_batch ADD CONSTRAINT fk_result_batch_job_id_run FOREIGN KEY(job_id, run_id) REFERENCES job (id, run_id)"
+    },
+    {
+      "table": "result_batch",
+      "columns": [
+        "run_id"
+      ],
+      "parent": "analysis_run",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE result_batch ADD CONSTRAINT fk_result_batch_run_id FOREIGN KEY(run_id) REFERENCES analysis_run (id)"
+    },
+    {
+      "table": "result_batch",
+      "columns": [
+        "upload_id",
+        "run_id"
+      ],
+      "parent": "upload_file",
+      "parent_columns": [
+        "id",
+        "run_id"
+      ],
+      "sql": "ALTER TABLE result_batch ADD CONSTRAINT fk_result_batch_upload_id_run FOREIGN KEY(upload_id, run_id) REFERENCES upload_file (id, run_id)"
+    },
+    {
+      "table": "run_tool_version",
+      "columns": [
+        "run_id"
+      ],
+      "parent": "analysis_run",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE run_tool_version ADD CONSTRAINT fk_run_tool_version_run_id FOREIGN KEY(run_id) REFERENCES analysis_run (id) ON DELETE CASCADE"
+    },
+    {
+      "table": "run_tool_version",
+      "columns": [
+        "tool_version_id"
+      ],
+      "parent": "tool_version",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE run_tool_version ADD CONSTRAINT fk_run_tool_version_tool_version_id FOREIGN KEY(tool_version_id) REFERENCES tool_version (id)"
+    },
+    {
+      "table": "sequence",
+      "columns": [
+        "origin_job_id",
+        "run_id"
+      ],
+      "parent": "job",
+      "parent_columns": [
+        "id",
+        "run_id"
+      ],
+      "sql": "ALTER TABLE sequence ADD CONSTRAINT fk_sequence_origin_job_id_run FOREIGN KEY(origin_job_id, run_id) REFERENCES job (id, run_id)"
+    },
+    {
+      "table": "sequence",
+      "columns": [
+        "run_id"
+      ],
+      "parent": "analysis_run",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE sequence ADD CONSTRAINT fk_sequence_run_id FOREIGN KEY(run_id) REFERENCES analysis_run (id)"
+    },
+    {
+      "table": "sequence",
+      "columns": [
+        "upload_id",
+        "run_id"
+      ],
+      "parent": "upload_file",
+      "parent_columns": [
+        "id",
+        "run_id"
+      ],
+      "sql": "ALTER TABLE sequence ADD CONSTRAINT fk_sequence_upload_id_run FOREIGN KEY(upload_id, run_id) REFERENCES upload_file (id, run_id)"
+    },
+    {
+      "table": "sequence_occurrence",
+      "columns": [
+        "sequence_id"
+      ],
+      "parent": "sequence",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE sequence_occurrence ADD CONSTRAINT fk_sequence_occurrence_sequence_id FOREIGN KEY(sequence_id) REFERENCES sequence (id)"
+    },
+    {
+      "table": "session_presence",
+      "columns": [
+        "token_hash"
+      ],
+      "parent": "auth_session",
+      "parent_columns": [
+        "token_hash"
+      ],
+      "sql": "ALTER TABLE session_presence ADD CONSTRAINT fk_session_presence_token_hash FOREIGN KEY(token_hash) REFERENCES auth_session (token_hash) ON DELETE CASCADE"
+    },
+    {
+      "table": "structure",
+      "columns": [
+        "artifact_id"
+      ],
+      "parent": "artifact",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE structure ADD CONSTRAINT fk_structure_artifact FOREIGN KEY(artifact_id) REFERENCES artifact (id)"
+    },
+    {
+      "table": "structure",
+      "columns": [
+        "run_id"
+      ],
+      "parent": "analysis_run",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE structure ADD CONSTRAINT fk_structure_run_id FOREIGN KEY(run_id) REFERENCES analysis_run (id)"
+    },
+    {
+      "table": "upload_file",
+      "columns": [
+        "run_id"
+      ],
+      "parent": "analysis_run",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE upload_file ADD CONSTRAINT fk_upload_file_run_id FOREIGN KEY(run_id) REFERENCES analysis_run (id)"
+    },
+    {
+      "table": "upload_file",
+      "columns": [
+        "uploaded_by_user_id"
+      ],
+      "parent": "app_user",
+      "parent_columns": [
+        "id"
+      ],
+      "sql": "ALTER TABLE upload_file ADD CONSTRAINT fk_upload_file_uploaded_by_user_id FOREIGN KEY(uploaded_by_user_id) REFERENCES app_user (id)"
+    }
+  ],
+  "guards": [
+    "CREATE OR REPLACE FUNCTION kavad_snapshot_guard() RETURNS trigger LANGUAGE plpgsql AS $$\n    BEGIN IF NEW.profile_snapshot_json::jsonb IS DISTINCT FROM OLD.profile_snapshot_json::jsonb\n          OR NEW.project_id IS DISTINCT FROM OLD.project_id THEN\n      RAISE EXCEPTION '기존 분석 스냅샷 및 프로젝트 변경 금지'; END IF; RETURN NEW; END $$",
+    "CREATE TRIGGER immutable_run_snapshot BEFORE UPDATE ON analysis_run FOR EACH ROW EXECUTE FUNCTION kavad_snapshot_guard()",
+    "CREATE OR REPLACE FUNCTION kavad_scope_guard() RETURNS trigger LANGUAGE plpgsql AS $$\n    BEGIN IF to_jsonb(NEW)->TG_ARGV[0] IS DISTINCT FROM to_jsonb(OLD)->TG_ARGV[0] THEN\n      RAISE EXCEPTION '기존 레코드 소속 변경 금지'; END IF; RETURN NEW; END $$",
+    "CREATE OR REPLACE FUNCTION kavad_artifact_scope_guard() RETURNS trigger LANGUAGE plpgsql AS $$\n    BEGIN IF NEW.artifact_id IS NOT NULL AND NOT EXISTS\n      (SELECT 1 FROM artifact a JOIN job j ON j.id=a.job_id WHERE a.id=NEW.artifact_id AND j.run_id=NEW.run_id)\n      THEN RAISE EXCEPTION '다른 분석의 산출물 참조 금지'; END IF; RETURN NEW; END $$",
+    "CREATE OR REPLACE FUNCTION kavad_audit_guard() RETURNS trigger LANGUAGE plpgsql AS $$\n    BEGIN RAISE EXCEPTION '감사 기록 수정 및 삭제 금지'; END $$",
+    "CREATE TRIGGER audit_append_only BEFORE UPDATE OR DELETE OR TRUNCATE ON audit_event FOR EACH STATEMENT EXECUTE FUNCTION kavad_audit_guard()",
+    "CREATE TRIGGER immutable_job_run_id BEFORE UPDATE ON job FOR EACH ROW EXECUTE FUNCTION kavad_scope_guard('run_id')",
+    "CREATE TRIGGER immutable_upload_file_run_id BEFORE UPDATE ON upload_file FOR EACH ROW EXECUTE FUNCTION kavad_scope_guard('run_id')",
+    "CREATE TRIGGER immutable_artifact_job_id BEFORE UPDATE ON artifact FOR EACH ROW EXECUTE FUNCTION kavad_scope_guard('job_id')",
+    "CREATE TRIGGER immutable_result_batch_run_id BEFORE UPDATE ON result_batch FOR EACH ROW EXECUTE FUNCTION kavad_scope_guard('run_id')",
+    "CREATE TRIGGER immutable_result_batch_epitope_type BEFORE UPDATE ON result_batch FOR EACH ROW EXECUTE FUNCTION kavad_scope_guard('epitope_type')",
+    "CREATE TRIGGER scoped_structure_artifact BEFORE INSERT OR UPDATE ON structure FOR EACH ROW EXECUTE FUNCTION kavad_artifact_scope_guard()",
+    "CREATE TRIGGER scoped_result_batch_artifact BEFORE INSERT OR UPDATE ON result_batch FOR EACH ROW EXECUTE FUNCTION kavad_artifact_scope_guard()"
+  ]
+}

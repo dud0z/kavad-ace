@@ -1,0 +1,269 @@
+@import "tailwindcss";
+
+/*
+ * KRDS(디지털 정부서비스 UI/UX 가이드라인) 디자인 토큰
+ * 출처: KRDS-uiux/krds-uiux resources/css/token/krds_tokens.css (2024-12-09 생성본)
+ * KRDS는 html font-size 62.5%(1rem=10px)를 쓰지만 이 앱은 Tailwind 기본(1rem=16px)이므로 px 기준으로 환산했다.
+ * 상세 매핑과 의도적 차이는 docs/KRDS_UI_적용.md 참고.
+ */
+@theme static {
+  /* Tailwind 기본 팔레트를 제거해 KRDS 토큰 외 색상이 쓰이지 않게 한다 */
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* ── PRIMITIVE (light) ───────────────────────── */
+  --color-primary-5: #ecf2fe;
+  --color-primary-10: #d8e5fd;
+  --color-primary-20: #b1cefb;
+  --color-primary-30: #86aff9;
+  --color-primary-40: #4c87f6;
+  --color-primary-50: #256ef4;
+  --color-primary-60: #0b50d0;
+  --color-primary-70: #083891;
+  --color-primary-80: #052561;
+  --color-primary-90: #03163a;
+
+  --color-secondary-5: #eef2f7;
+  --color-secondary-10: #d6e0eb;
+  --color-secondary-20: #bacbde;
+  --color-secondary-30: #90b0d5;
+  --color-secondary-40: #6b96c7;
+  --color-secondary-50: #346fb2;
+  --color-secondary-60: #1c589c;
+  --color-secondary-70: #063a74;
+  --color-secondary-80: #052b57;
+  --color-secondary-90: #031f3f;
+
+  --color-gray-0: #ffffff;
+  --color-gray-5: #f4f5f6;
+  --color-gray-10: #e6e8ea;
+  --color-gray-20: #cdd1d5;
+  --color-gray-30: #b1b8be;
+  --color-gray-40: #8a949e;
+  --color-gray-50: #6d7882;
+  --color-gray-60: #58616a;
+  --color-gray-70: #464c53;
+  --color-gray-80: #33363d;
+  --color-gray-90: #1e2124;
+  --color-gray-95: #131416;
+  --color-gray-100: #000000;
+
+  --color-danger-5: #fdefec;
+  --color-danger-10: #fcdfd9;
+  --color-danger-20: #f7afa1;
+  --color-danger-30: #f48771;
+  --color-danger-40: #f05f42;
+  --color-danger-50: #de3412;
+  --color-danger-60: #bd2c0f;
+  --color-danger-70: #8a240f;
+
+  --color-warning-5: #fff3db;
+  --color-warning-10: #ffe0a3;
+  --color-warning-20: #ffc95c;
+  --color-warning-30: #ffb114;
+  --color-warning-40: #c78500;
+  --color-warning-50: #9e6a00;
+  --color-warning-60: #8a5c00;
+  --color-warning-70: #614100;
+
+  --color-success-5: #eaf6ec;
+  --color-success-10: #d8eedd;
+  --color-success-20: #a9dab4;
+  --color-success-30: #7ec88e;
+  --color-success-40: #3fa654;
+  --color-success-50: #228738;
+  --color-success-60: #267337;
+  --color-success-70: #285d33;
+
+  /* KRDS 'information' 계열. 클래스명이 길어 info로 줄였다 */
+  --color-info-5: #e7f4fe;
+  --color-info-10: #d3ebfd;
+  --color-info-20: #9ed2fa;
+  --color-info-30: #5fb5f7;
+  --color-info-40: #2098f3;
+  --color-info-50: #0b78cb;
+  --color-info-60: #096ab3;
+  --color-info-70: #085691;
+
+  /* ── SEMANTIC (light) — 고대비 모드 도입 시 이 값만 재정의한다 ─── */
+  --color-surface: var(--color-gray-0);           /* surface-white */
+  --color-surface-subtle: var(--color-gray-5);    /* background-gray-subtler */
+  --color-surface-muted: var(--color-gray-10);    /* background-gray-subtle */
+  --color-surface-disabled: var(--color-gray-20); /* surface-disabled / input-surface-disabled */
+  --color-surface-inverse: var(--color-gray-90);
+  --color-dim: #000000bf;                         /* background-dim (alpha-black75) */
+
+  --color-fg-bolder: var(--color-gray-95);        /* text-bolder */
+  --color-fg: var(--color-gray-90);               /* text-basic */
+  --color-fg-subtle: var(--color-gray-70);        /* text-subtle */
+  --color-fg-muted: var(--color-gray-60);         /* 보조 메타 정보 (흰 배경 대비 6.4:1) */
+  --color-fg-disabled: var(--color-gray-50);      /* text-disabled-on */
+  --color-fg-inverse: var(--color-gray-0);
+  --color-fg-primary: var(--color-primary-60);    /* text-primary */
+  --color-fg-secondary: var(--color-secondary-80);
+  --color-fg-danger: var(--color-danger-60);
+  --color-fg-warning: var(--color-warning-60);
+  --color-fg-success: var(--color-success-60);
+  --color-fg-info: var(--color-info-60);
+  --color-link: var(--color-primary-60);
+
+  --color-line: var(--color-gray-20);             /* border-gray-light / divider-gray-light */
+  --color-line-strong: var(--color-gray-30);      /* border-gray */
+  --color-line-dark: var(--color-gray-60);        /* border-gray-dark / input-border */
+  --color-focus: var(--color-primary-50);         /* border-primary (포커스 링) */
+
+  /* ── TYPOGRAPHY — PC 기준, 모바일 축소값은 아래 미디어쿼리 ─── */
+  --font-sans: "Pretendard GOV Variable", "Pretendard GOV", -apple-system, BlinkMacSystemFont, system-ui,
+    "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", sans-serif;
+  /* 고정폭 글꼴에 한글이 없으므로 Pretendard GOV를 한글 대체 글꼴로 둔다 */
+  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, "D2Coding", "Pretendard GOV Variable", monospace;
+
+  --text-*: initial;
+  --text-heading-lg: 2rem;        /* 32 */
+  --text-heading-lg--line-height: 1.5;
+  --text-heading-md: 1.5rem;      /* 24 */
+  --text-heading-md--line-height: 1.5;
+  --text-heading-sm: 1.1875rem;   /* 19 */
+  --text-heading-sm--line-height: 1.5;
+  --text-heading-xs: 1.0625rem;   /* 17 */
+  --text-heading-xs--line-height: 1.5;
+  --text-heading-xxs: 0.9375rem;  /* 15 */
+  --text-heading-xxs--line-height: 1.5;
+  --text-body-lg: 1.1875rem;      /* 19 */
+  --text-body-lg--line-height: 1.5;
+  --text-body-md: 1.0625rem;      /* 17 */
+  --text-body-md--line-height: 1.5;
+  --text-body-sm: 0.9375rem;      /* 15 */
+  --text-body-sm--line-height: 1.5;
+  --text-body-xs: 0.8125rem;      /* 13 — KRDS 최소 본문 크기 */
+  --text-body-xs--line-height: 1.5;
+  --text-label-md: 1.0625rem;     /* 17 */
+  --text-label-md--line-height: 1.5;
+  --text-label-sm: 0.9375rem;     /* 15 */
+  --text-label-sm--line-height: 1.5;
+  --text-label-xs: 0.8125rem;     /* 13 */
+  --text-label-xs--line-height: 1.5;
+
+  /* ── RADIUS (KRDS radius-*) ─── */
+  --radius-*: initial;
+  --radius-xs: 2px;   /* xsmall */
+  --radius-sm: 4px;   /* small */
+  --radius-md: 6px;   /* medium1·2 */
+  --radius-lg: 8px;   /* medium3·4 */
+  --radius-xl: 10px;  /* large */
+  --radius-2xl: 12px; /* xlarge */
+
+  /* ── SHADOW (alpha-shadow1~3) ─── */
+  --shadow-*: initial;
+  --shadow-sm: 0 0 2px 0 #0000000d, 0 2px 4px 0 #00000014;
+  --shadow-md: 0 0 2px 0 #0000000d, 0 4px 8px 0 #00000014;
+  --shadow-lg: 0 0 2px 0 #00000014, 0 16px 24px 0 #0000001f;
+}
+
+/* KRDS RESPONSIVE-MOBILE: 제목 계열만 축소된다 */
+@media (max-width: 767px) {
+  :root {
+    --text-heading-lg: 1.5rem;     /* 24 */
+    --text-heading-md: 1.375rem;   /* 22 */
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    min-height: 100vh;
+    background-color: var(--color-surface-subtle);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-size: var(--text-body-sm);
+    line-height: 1.5;
+    /* 한국어 어절 단위 줄바꿈 (KRDS 권장) */
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* KRDS 포커스: 흰 outline + primary 4px 링. 마우스 클릭에는 표시하지 않도록 :focus-visible 사용 */
+  :focus-visible {
+    outline: 2px solid var(--color-white);
+    outline-offset: 0;
+    box-shadow: 0 0 0 4px var(--color-focus);
+  }
+
+  ::selection {
+    background: var(--color-secondary-50);
+    color: var(--color-white);
+  }
+
+  ::placeholder {
+    color: var(--color-gray-50);
+    opacity: 1;
+  }
+
+  /* 체크박스·라디오는 KRDS primary 색으로 */
+  input[type="checkbox"],
+  input[type="radio"] {
+    accent-color: var(--color-primary-50);
+  }
+}
+
+/* 스크롤 영역 안쪽 요소는 바깥 링이 잘리므로 안쪽 링을 쓴다 (KRDS box-shadow-outline-inset) */
+@utility focus-inset {
+  &:focus-visible {
+    outline: none;
+    box-shadow: inset 0 0 0 2px var(--color-focus);
+  }
+}
+
+/* 가로 탭 줄처럼 스와이프·키보드로 이동 가능한 영역의 스크롤바 숨김 */
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* 진행률을 측정할 수 없는 단계의 막대. 수치를 만들어 내지 않고 진행 중임만 알린다. */
+@keyframes progress-indeterminate {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(300%); }
+}
+@utility progress-indeterminate {
+  animation: progress-indeterminate 1.6s ease-in-out infinite;
+}
+
+/* 움직임 줄이기 설정 존중 (WCAG 2.3.3) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  /* 움직이지 않는 1/3 막대는 33% 진행으로 읽힌다. 전체 폭의 옅은 막대로 "진행 중·수치 없음"을 나타낸다. */
+  .progress-indeterminate {
+    width: 100%;
+    opacity: 0.45;
+  }
+}
+
+/* 데이터 표·로그 스크롤바 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-gray-5);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gray-30);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gray-40);
+}

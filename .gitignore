@@ -1,0 +1,45 @@
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ── 비밀 정보 (SEC-02) ────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── 사용자 데이터: 개발 DB · 산출물 · 업로드 ──────────────
+# restricted(GISAID 유래) 데이터가 포함될 수 있으므로 절대 커밋하지 않는다.
+*.db
+*.db-wal
+*.db-shm
+storage/
+
+# ── Node / 프론트엔드 ─────────────────────────────────────
+node_modules/
+dist/
+.vite/
+.vitest/
+.ruff_cache/
+.mypy_cache/
+coverage/
+*.tsbuildinfo
+
+# ── 로컬 백업 · 파생 산출물 (git 이력이 대신한다) ─────────
+# backup_stack.ps1의 기본 출력은 backup/이지만, -OutputDirectory로 저장소 안의
+# 다른 경로를 지정할 수 있어 산출물 파일명 자체도 함께 차단한다.
+backup/
+*.dump
+storage.tar
+docs/pdf_pages/
+
+# ── 에디터 · OS ───────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="heading" lang="ko" font-family="Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="17" fill="#C7D2DE">
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1B2A"/>
+      <stop offset="100%" stop-color="#0A1628"/>
+    </linearGradient>
+    <linearGradient id="panel-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#142A3C"/>
+      <stop offset="100%" stop-color="#102032"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#B8D9EF" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <g id="panel" aria-hidden="true">
+      <rect width="276" height="444" rx="18" fill="none" stroke="currentColor" stroke-width="10" stroke-opacity="0.025"/>
+      <rect width="276" height="444" rx="18" fill="none" stroke="currentColor" stroke-width="5" stroke-opacity="0.065"/>
+      <rect width="276" height="444" rx="18" fill="url(#panel-fill)"/>
+      <path d="M18 0H258Q276 0 276 18V116H0V18Q0 0 18 0Z" fill="currentColor" fill-opacity="0.075"/>
+      <path d="M1 116H275" fill="none" stroke="currentColor" stroke-opacity="0.48"/>
+      <rect width="276" height="444" rx="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.85"/>
+      <rect x="118" y="12" width="40" height="40" rx="11" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.32"/>
+      <path d="M89 32H108M168 32H187" fill="none" stroke="currentColor" stroke-opacity="0.35"/>
+    </g>
+    <path id="four-row-rules" d="M19 206H257M19 281H257M19 356H257" fill="none" stroke="#B1CDDF" stroke-opacity="0.12"/>
+    <path id="three-row-rules" d="M19 231H257M19 331H257" fill="none" stroke="#B1CDDF" stroke-opacity="0.12"/>
+    <circle id="bullet" cx="21" cy="0" r="2.8" fill="currentColor"/>
+    <rect id="via" x="-3.5" y="-3.5" width="7" height="7" rx="0.8" fill="#102233" stroke="currentColor" stroke-width="1.4"/>
+    <path id="arrow" d="M-9 0H8M2-5L8 0 2 5" fill="none" stroke="#76D9F4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#background)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <g fill="#67D4EF" aria-hidden="true">
+    <rect x="48" y="66" width="60" height="4" rx="2"/>
+    <rect x="115" y="66" width="15" height="4" rx="2" opacity="0.48"/>
+    <rect x="137" y="66" width="5" height="4" rx="2" opacity="0.24"/>
+  </g>
+  <text id="heading" x="48" y="134" fill="#F5F9FD" font-size="47" font-weight="750">4단계의 핵심 파이프라인과 검증 단계</text>
+
+  <g color="#5EC8E5" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 6" stroke-linecap="round" stroke-linejoin="round" opacity="0.60">
+      <path d="M52 212H129L147 194H452L470 212H751L769 194H1066L1084 212H1396L1414 194H1548"/>
+      <path d="M186 194V248M493 212V248M800 194V248M1107 212V248M1414 194V248"/>
+    </g>
+    <g opacity="0.82">
+      <use href="#via" x="52" y="212"/>
+      <use href="#via" x="186" y="194"/>
+      <use href="#via" x="493" y="212"/>
+      <use href="#via" x="800" y="194"/>
+      <use href="#via" x="1107" y="212"/>
+      <use href="#via" x="1414" y="194"/>
+      <use href="#via" x="1548" y="194"/>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round" opacity="0.46">
+      <path d="M52 766H148L175 739H459L485 765H755L781 739H1066L1092 765H1152"/>
+      <path d="M186 692V739M493 692V765M800 692V739M1107 692V765"/>
+    </g>
+    <g opacity="0.66">
+      <use href="#via" x="52" y="766"/>
+      <use href="#via" x="186" y="739"/>
+      <use href="#via" x="493" y="765"/>
+      <use href="#via" x="800" y="739"/>
+      <use href="#via" x="1107" y="765"/>
+      <use href="#via" x="1152" y="765"/>
+    </g>
+  </g>
+
+  <g transform="translate(48 248)" color="#65CCE9">
+    <use href="#panel"/>
+    <g transform="translate(138 32)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+      <path d="M-9-13C-9-5 9-4 9 3S-9 10-9 13M9-13C9-5-9-4-9 3S9 10 9 13"/>
+      <path d="M-7-10H7M-5 0H5M-8 4H8M-4 8H4" stroke-width="1.3"/>
+    </g>
+    <text x="138" y="80" text-anchor="middle" font-size="21" font-weight="700" fill="#C6F1FF">Step 1 · 서열 <tspan x="138" dy="23" font-size="16.5" font-weight="600" fill="#ACCDDC">(Sequence)</tspan></text>
+    <use href="#four-row-rules"/>
+    <use href="#bullet" y="168"/>
+    <text x="35" y="174">NCBI E-utilities 자동 수집</text>
+    <use href="#bullet" y="232"/>
+    <text x="35" y="238">GISAID 청크 업로드 · <tspan x="35" dy="23">행 검증</tspan></text>
+    <use href="#bullet" y="307"/>
+    <text x="35" y="313">17개 표준 숙주 <tspan x="35" dy="23">카테고리 정규화</tspan></text>
+    <use href="#bullet" y="382"/>
+    <text x="35" y="388">MAFFT 정렬 · <tspan x="35" dy="23">기준 서열(CVV) 비교</tspan></text>
+  </g>
+
+  <g transform="translate(355 248)" color="#65CCE9">
+    <use href="#panel"/>
+    <g transform="translate(138 32)" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+      <path d="M-11 5L-5-10 5-4 11 8-1 11Z M-11 5L5-4" fill="none"/>
+      <g fill="#193548">
+        <circle cx="-11" cy="5" r="2.5"/>
+        <circle cx="-5" cy="-10" r="2.5"/>
+        <circle cx="5" cy="-4" r="2.5"/>
+        <circle cx="11" cy="8" r="2.5"/>
+        <circle cx="-1" cy="11" r="2.5"/>
+      </g>
+    </g>
+    <text x="138" y="80" text-anchor="middle" font-size="21" font-weight="700" fill="#C6F1FF">Step 2 · 구조 <tspan x="138" dy="23" font-size="16.5" font-weight="600" fill="#ACCDDC">(Structure)</tspan></text>
+    <use href="#four-row-rules"/>
+    <use href="#bullet" y="157"/>
+    <text x="35" y="163">RCSB PDB REST/GraphQL <tspan x="35" dy="23">후보 검색</tspan></text>
+    <use href="#bullet" y="243"/>
+    <text x="35" y="249">연구자 대표구조 승인</text>
+    <use href="#bullet" y="318"/>
+    <text x="35" y="324">단백질 체인(Chain) 추출</text>
+    <use href="#bullet" y="393"/>
+    <text x="35" y="399">Mol* 5.13.1 3D 시각화</text>
+  </g>
+
+  <g transform="translate(662 248)" color="#65CCE9">
+    <use href="#panel"/>
+    <g transform="translate(138 32)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M-12-10V10H13" stroke-width="1.4" opacity="0.65"/>
+      <path d="M-9 4H-6L-2-4 2 5 6-9 9-1H12" stroke-width="1.9"/>
+    </g>
+    <text x="138" y="80" text-anchor="middle" font-size="21" font-weight="700" fill="#C6F1FF">Step 3 · 예측 · MD <tspan x="138" dy="23" font-size="16.5" font-weight="600" fill="#ACCDDC">(Prediction)</tspan></text>
+    <use href="#four-row-rules"/>
+    <use href="#bullet" y="168"/>
+    <text x="35" y="174">OpenMM MD 시뮬레이션</text>
+    <use href="#bullet" y="232"/>
+    <text x="35" y="238">최소화 → NVT → NPT <tspan x="35" dy="23">→ 본 계산</tspan></text>
+    <use href="#bullet" y="307"/>
+    <text x="35" y="313">RMSD · RMSF <tspan x="35" dy="23">인터랙티브 차트</tspan></text>
+    <use href="#bullet" y="382"/>
+    <text x="35" y="388">ColabFold 구조 파일 <tspan x="35" dy="23">입출력 · pLDDT</tspan></text>
+  </g>
+
+  <g transform="translate(969 248)" color="#65CCE9">
+    <use href="#panel"/>
+    <g transform="translate(138 32)" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M-12 1Q-13-5-7-6Q-6-13 0-10Q3-8 2-5Q1-1 5 0Q11-1 12 5Q11 11 5 10Q1 14-4 10Q-11 11-12 5Z" fill="none"/>
+      <path d="M6-5L11-10" fill="none"/>
+      <circle cx="6" cy="-5" r="2.1" fill="currentColor"/>
+      <circle cx="11" cy="-10" r="2.1" fill="currentColor"/>
+    </g>
+    <text x="138" y="80" text-anchor="middle" font-size="21" font-weight="700" fill="#C6F1FF">Step 4 · 에피토프 <tspan x="138" dy="23" font-size="16.5" font-weight="600" fill="#ACCDDC">(Epitope)</tspan></text>
+    <use href="#three-row-rules"/>
+    <use href="#bullet" y="170"/>
+    <text x="35" y="176">B세포: 내장 <tspan x="35" dy="23">DiscoTope-3.0 예측</tspan></text>
+    <use href="#bullet" y="270"/>
+    <text x="35" y="276">T세포: MHCFlurry <tspan x="35" dy="23">결합 친화도</tspan></text>
+    <use href="#bullet" y="370"/>
+    <text x="35" y="376">잔기 표 ↔ 3D 뷰어 <tspan x="35" dy="23">양방향 선택</tspan></text>
+  </g>
+
+  <g transform="translate(1276 248)" color="#4ADE80">
+    <use href="#panel"/>
+    <g transform="translate(138 32)" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M0-13Q5-9 11-8V0Q11 8 0 14Q-11 8-11 0V-8Q-5-9 0-13Z"/>
+      <path d="M-5 0L-1 4 6-4"/>
+    </g>
+    <text x="138" y="91" text-anchor="middle" font-size="24" font-weight="700" fill="#86EBAA">검증 · 재현성</text>
+    <use href="#four-row-rules"/>
+    <use href="#bullet" y="157"/>
+    <text x="35" y="163">프로파일 스냅샷 <tspan x="35" dy="23">DB 트리거 고정</tspan></text>
+    <use href="#bullet" y="232"/>
+    <text x="35" y="238">산출물 SHA-256 <tspan x="35" dy="23">무결성 검증</tspan></text>
+    <use href="#bullet" y="318"/>
+    <text x="35" y="324">추가 전용 감사 기록</text>
+    <use href="#bullet" y="393"/>
+    <text x="35" y="399">restricted 데이터 반출 차단</text>
+  </g>
+
+  <g aria-hidden="true">
+    <use href="#arrow" x="339.5" y="470"/>
+    <use href="#arrow" x="646.5" y="470"/>
+    <use href="#arrow" x="953.5" y="470"/>
+    <use href="#arrow" x="1260.5" y="470"/>
+  </g>
+</svg>

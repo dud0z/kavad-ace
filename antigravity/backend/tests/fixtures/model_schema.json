@@ -1,0 +1,1207 @@
+{
+  "postgresql": {
+    "app_user": {
+      "ddl": "\nCREATE TABLE app_user (\n\tid SERIAL NOT NULL, \n\tusername VARCHAR(64) NOT NULL, \n\tpassword_hash VARCHAR(255) NOT NULL, \n\trole VARCHAR(20) NOT NULL, \n\tactive BOOLEAN NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (username), \n\tCONSTRAINT ck_user_role CHECK (role IN ('admin','researcher'))\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "username": null,
+        "password_hash": null,
+        "role": "'researcher'",
+        "active": "True",
+        "created_at": "utcnow"
+      }
+    },
+    "data_import": {
+      "ddl": "\nCREATE TABLE data_import (\n\tid SERIAL NOT NULL, \n\tsource_sha256 VARCHAR(64) NOT NULL, \n\tmanifest_json JSON NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (source_sha256)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "source_sha256": null,
+        "manifest_json": null,
+        "created_at": "utcnow"
+      }
+    },
+    "login_throttle": {
+      "ddl": "\nCREATE TABLE login_throttle (\n\tkey VARCHAR(64) NOT NULL, \n\tfailed_count INTEGER NOT NULL, \n\twindow_started_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (key), \n\tCONSTRAINT ck_throttle_count CHECK (failed_count >= 0)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "key": null,
+        "failed_count": "0",
+        "window_started_at": "utcnow"
+      }
+    },
+    "pathogen_profile": {
+      "ddl": "\nCREATE TABLE pathogen_profile (\n\tid SERIAL NOT NULL, \n\tname VARCHAR(100) NOT NULL, \n\tcode VARCHAR(50) NOT NULL, \n\tversion VARCHAR(20), \n\ttarget_protein VARCHAR(100) NOT NULL, \n\tcollection_rules_json JSON, \n\tstructure_rules_json JSON, \n\thost_categories_json JSON, \n\tcvv_config_json JSON, \n\thla_json JSON, \n\tclustering_json JSON, \n\tactive BOOLEAN, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tUNIQUE (name), \n\tUNIQUE (code)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "name": null,
+        "code": null,
+        "version": "'1.0.0'",
+        "target_protein": null,
+        "collection_rules_json": "dict",
+        "structure_rules_json": "dict",
+        "host_categories_json": "dict",
+        "cvv_config_json": "dict",
+        "hla_json": "dict",
+        "clustering_json": "dict",
+        "active": "True",
+        "created_at": "utcnow"
+      }
+    },
+    "resource_pool": {
+      "ddl": "\nCREATE TABLE resource_pool (\n\tid VARCHAR(32) DEFAULT 'default' NOT NULL, \n\tram_capacity_bytes BIGINT NOT NULL, \n\tram_reserved_bytes BIGINT DEFAULT 0 NOT NULL, \n\tslot_capacity INTEGER NOT NULL, \n\tslots_reserved INTEGER DEFAULT 0 NOT NULL, \n\tgrades_json JSON NOT NULL, \n\tdefault_grade VARCHAR(32) NOT NULL, \n\tpaused BOOLEAN DEFAULT false NOT NULL, \n\tpolicy_version INTEGER DEFAULT 1 NOT NULL, \n\truntime_json JSON DEFAULT '{}' NOT NULL, \n\tupdated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tCONSTRAINT ck_resource_pool_singleton CHECK (id = 'default'), \n\tCONSTRAINT ck_resource_pool_ram_capacity CHECK (ram_capacity_bytes > 0), \n\tCONSTRAINT ck_resource_pool_ram_reserved CHECK (ram_reserved_bytes >= 0 AND ram_reserved_bytes <= ram_capacity_bytes), \n\tCONSTRAINT ck_resource_pool_slot_capacity CHECK (slot_capacity > 0), \n\tCONSTRAINT ck_resource_pool_slots_reserved CHECK (slots_reserved >= 0 AND slots_reserved <= slot_capacity), \n\tCONSTRAINT ck_resource_pool_policy_version CHECK (policy_version >= 1)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": "'default'",
+        "ram_capacity_bytes": null,
+        "ram_reserved_bytes": "0",
+        "slot_capacity": null,
+        "slots_reserved": "0",
+        "grades_json": null,
+        "default_grade": null,
+        "paused": "False",
+        "policy_version": "1",
+        "runtime_json": "dict",
+        "updated_at": "utcnow"
+      }
+    },
+    "tool_version": {
+      "ddl": "\nCREATE TABLE tool_version (\n\tid SERIAL NOT NULL, \n\tfingerprint VARCHAR(64) NOT NULL, \n\tname VARCHAR(100) NOT NULL, \n\tcategory VARCHAR(30) NOT NULL, \n\tversion VARCHAR(255), \n\tstatus VARCHAR(30) NOT NULL, \n\tsource VARCHAR(80) NOT NULL, \n\tdetails_json JSON NOT NULL, \n\trecorded_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (fingerprint)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "fingerprint": null,
+        "name": null,
+        "category": null,
+        "version": null,
+        "status": null,
+        "source": null,
+        "details_json": "dict",
+        "recorded_at": "utcnow"
+      }
+    },
+    "access_event": {
+      "ddl": "\nCREATE TABLE access_event (\n\tid SERIAL NOT NULL, \n\trequest_id VARCHAR(64) NOT NULL, \n\tuser_id INTEGER, \n\tusername VARCHAR(64), \n\tattempted_username VARCHAR(64), \n\tsession_ref VARCHAR(32), \n\tclient_ip VARCHAR(45), \n\tip_source VARCHAR(12) NOT NULL, \n\tuser_agent VARCHAR(256), \n\tmethod VARCHAR(12) NOT NULL, \n\troute VARCHAR(255) NOT NULL, \n\tstatus_code INTEGER NOT NULL, \n\tduration_ms FLOAT NOT NULL, \n\tevent_type VARCHAR(40) NOT NULL, \n\treason VARCHAR(40), \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (request_id), \n\tFOREIGN KEY(user_id) REFERENCES app_user (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_access_event_client_ip ON access_event (client_ip)",
+        "CREATE INDEX ix_access_event_created_at ON access_event (created_at)",
+        "CREATE INDEX ix_access_event_event_type ON access_event (event_type)",
+        "CREATE INDEX ix_access_event_session_ref ON access_event (session_ref)",
+        "CREATE INDEX ix_access_event_user_id ON access_event (user_id)",
+        "CREATE INDEX ix_access_event_username ON access_event (username)"
+      ],
+      "defaults": {
+        "id": null,
+        "request_id": null,
+        "user_id": null,
+        "username": null,
+        "attempted_username": null,
+        "session_ref": null,
+        "client_ip": null,
+        "ip_source": null,
+        "user_agent": null,
+        "method": null,
+        "route": null,
+        "status_code": null,
+        "duration_ms": null,
+        "event_type": null,
+        "reason": null,
+        "created_at": "utcnow"
+      }
+    },
+    "account_request": {
+      "ddl": "\nCREATE TABLE account_request (\n\tid SERIAL NOT NULL, \n\tkind VARCHAR(30) NOT NULL, \n\tstatus VARCHAR(20) NOT NULL, \n\tusername VARCHAR(64) NOT NULL, \n\trequested_username VARCHAR(64), \n\tpassword_hash VARCHAR(255), \n\trequested_by_user_id INTEGER, \n\ttarget_user_id INTEGER, \n\tprocessed_by_user_id INTEGER, \n\tadmin_note VARCHAR(1000), \n\tverification_confirmed BOOLEAN NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tprocessed_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(requested_by_user_id) REFERENCES app_user (id), \n\tFOREIGN KEY(target_user_id) REFERENCES app_user (id), \n\tFOREIGN KEY(processed_by_user_id) REFERENCES app_user (id), \n\tCONSTRAINT ck_request_kind CHECK (kind IN ('signup','username_change','password_reset')), \n\tCONSTRAINT ck_request_status CHECK (status IN ('pending','approved','rejected'))\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_account_request_kind ON account_request (kind)",
+        "CREATE INDEX ix_account_request_status ON account_request (status)",
+        "CREATE INDEX ix_account_request_username ON account_request (username)"
+      ],
+      "defaults": {
+        "id": null,
+        "kind": null,
+        "status": "'pending'",
+        "username": null,
+        "requested_username": null,
+        "password_hash": null,
+        "requested_by_user_id": null,
+        "target_user_id": null,
+        "processed_by_user_id": null,
+        "admin_note": null,
+        "verification_confirmed": "False",
+        "created_at": "utcnow",
+        "processed_at": null
+      }
+    },
+    "audit_event": {
+      "ddl": "\nCREATE TABLE audit_event (\n\tid SERIAL NOT NULL, \n\tuser_id INTEGER, \n\tusername VARCHAR(64), \n\tmethod VARCHAR(12) NOT NULL, \n\troute VARCHAR(255) NOT NULL, \n\ttarget_json JSON NOT NULL, \n\tstatus_code INTEGER NOT NULL, \n\trequest_id VARCHAR(64) NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(user_id) REFERENCES app_user (id), \n\tCONSTRAINT ck_audit_status CHECK (status_code BETWEEN 100 AND 599)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_audit_event_created_at ON audit_event (created_at)",
+        "CREATE INDEX ix_audit_event_user_id ON audit_event (user_id)"
+      ],
+      "defaults": {
+        "id": null,
+        "user_id": null,
+        "username": null,
+        "method": null,
+        "route": null,
+        "target_json": "dict",
+        "status_code": null,
+        "request_id": null,
+        "created_at": "utcnow"
+      }
+    },
+    "auth_session": {
+      "ddl": "\nCREATE TABLE auth_session (\n\ttoken_hash VARCHAR(64) NOT NULL, \n\tuser_id INTEGER NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\texpires_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (token_hash), \n\tFOREIGN KEY(user_id) REFERENCES app_user (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_auth_session_expires_at ON auth_session (expires_at)",
+        "CREATE INDEX ix_auth_session_user_id ON auth_session (user_id)"
+      ],
+      "defaults": {
+        "token_hash": null,
+        "user_id": null,
+        "created_at": "utcnow",
+        "expires_at": null
+      }
+    },
+    "notice": {
+      "ddl": "\nCREATE TABLE notice (\n\tid SERIAL NOT NULL, \n\ttitle VARCHAR(160) NOT NULL, \n\tbody TEXT NOT NULL, \n\tpinned BOOLEAN NOT NULL, \n\tpublished_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tupdated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tdeleted_at TIMESTAMP WITHOUT TIME ZONE, \n\tcreated_by_user_id INTEGER NOT NULL, \n\tupdated_by_user_id INTEGER NOT NULL, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(created_by_user_id) REFERENCES app_user (id), \n\tFOREIGN KEY(updated_by_user_id) REFERENCES app_user (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_notice_deleted_at ON notice (deleted_at)",
+        "CREATE INDEX ix_notice_published_at ON notice (published_at)"
+      ],
+      "defaults": {
+        "id": null,
+        "title": null,
+        "body": null,
+        "pinned": "False",
+        "published_at": "utcnow",
+        "updated_at": "utcnow",
+        "deleted_at": null,
+        "created_by_user_id": null,
+        "updated_by_user_id": null
+      }
+    },
+    "project": {
+      "ddl": "\nCREATE TABLE project (\n\tid SERIAL NOT NULL, \n\tname VARCHAR(150) NOT NULL, \n\tpathogen_profile_id INTEGER NOT NULL, \n\tdescription TEXT, \n\towner_name VARCHAR(100), \n\towner_user_id INTEGER, \n\tstatus VARCHAR(50) DEFAULT 'ACTIVE' NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(pathogen_profile_id) REFERENCES pathogen_profile (id), \n\tFOREIGN KEY(owner_user_id) REFERENCES app_user (id), \n\tCONSTRAINT ck_project_status CHECK (status IN ('ACTIVE','ARCHIVED'))\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "name": null,
+        "pathogen_profile_id": null,
+        "description": null,
+        "owner_name": "'Researcher'",
+        "owner_user_id": null,
+        "status": "'ACTIVE'",
+        "created_at": "utcnow"
+      }
+    },
+    "resource_device": {
+      "ddl": "\nCREATE TABLE resource_device (\n\tuuid VARCHAR(80) NOT NULL, \n\tpool_id VARCHAR(32) NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\tenabled BOOLEAN DEFAULT false NOT NULL, \n\treserved_slots INTEGER DEFAULT 0 NOT NULL, \n\ttelemetry_json JSON DEFAULT '{}' NOT NULL, \n\tobserved_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (uuid), \n\tCONSTRAINT ck_resource_device_reserved_slots CHECK (reserved_slots >= 0 AND reserved_slots <= 1), \n\tFOREIGN KEY(pool_id) REFERENCES resource_pool (id) ON DELETE RESTRICT\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "uuid": null,
+        "pool_id": null,
+        "name": null,
+        "enabled": "False",
+        "reserved_slots": "0",
+        "telemetry_json": "dict",
+        "observed_at": null
+      }
+    },
+    "analysis_run": {
+      "ddl": "\nCREATE TABLE analysis_run (\n\tid SERIAL NOT NULL, \n\tproject_id INTEGER NOT NULL, \n\tprofile_snapshot_json JSON NOT NULL, \n\tparameters_json JSON, \n\tstatus VARCHAR(50) DEFAULT 'INITIALIZED' NOT NULL, \n\tstarted_at TIMESTAMP WITHOUT TIME ZONE, \n\tcompleted_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(project_id) REFERENCES project (id), \n\tCONSTRAINT ck_run_status CHECK (status IN ('INITIALIZED','STEP1_COMPLETED','STEP2_COMPLETED','STEP3_COMPLETED','STEP4_COMPLETED'))\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_analysis_run_scope ON analysis_run (project_id, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "project_id": null,
+        "profile_snapshot_json": null,
+        "parameters_json": "dict",
+        "status": "'INITIALIZED'",
+        "started_at": "utcnow",
+        "completed_at": null
+      }
+    },
+    "session_presence": {
+      "ddl": "\nCREATE TABLE session_presence (\n\tid SERIAL NOT NULL, \n\ttoken_hash VARCHAR(64) NOT NULL, \n\tlast_seen_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tlogin_ip VARCHAR(45), \n\tlast_ip VARCHAR(45), \n\tuser_agent VARCHAR(256), \n\tsession_ref VARCHAR(32), \n\tPRIMARY KEY (id), \n\tUNIQUE (token_hash), \n\tFOREIGN KEY(token_hash) REFERENCES auth_session (token_hash) ON DELETE CASCADE\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "token_hash": null,
+        "last_seen_at": "utcnow",
+        "login_ip": null,
+        "last_ip": null,
+        "user_agent": null,
+        "session_ref": null
+      }
+    },
+    "approval": {
+      "ddl": "\nCREATE TABLE approval (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tapproval_type VARCHAR(50) NOT NULL, \n\tobject_type VARCHAR(50) NOT NULL, \n\tobject_id VARCHAR(255) NOT NULL, \n\tdecision VARCHAR(20) DEFAULT 'APPROVED' NOT NULL, \n\tcomment TEXT, \n\tuser_name VARCHAR(100), \n\tuser_id INTEGER, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tFOREIGN KEY(user_id) REFERENCES app_user (id), \n\tCONSTRAINT ck_approval_decision CHECK (decision IN ('APPROVED','REJECTED','REVOKED'))\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_approval_scope ON approval (run_id, created_at, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "approval_type": null,
+        "object_type": null,
+        "object_id": null,
+        "decision": "'APPROVED'",
+        "comment": null,
+        "user_name": "'Researcher'",
+        "user_id": null,
+        "created_at": "utcnow"
+      }
+    },
+    "job": {
+      "ddl": "\nCREATE TABLE job (\n\tid VARCHAR(50) NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tjob_type VARCHAR(50) NOT NULL, \n\tstatus VARCHAR(30) DEFAULT 'QUEUED' NOT NULL, \n\tprogress INTEGER DEFAULT 0 NOT NULL, \n\tworker VARCHAR(255), \n\theartbeat_at TIMESTAMP WITHOUT TIME ZONE, \n\tgpu_id VARCHAR(50), \n\tqueued_at TIMESTAMP WITHOUT TIME ZONE, \n\tstarted_at TIMESTAMP WITHOUT TIME ZONE, \n\tended_at TIMESTAMP WITHOUT TIME ZONE, \n\terror_class VARCHAR(100), \n\terror_message TEXT, \n\tparams_json JSON, \n\tresult_json JSON, \n\tretry_of VARCHAR(50), \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tCONSTRAINT ck_job_status CHECK (status IN ('QUEUED','RUNNING','SUCCEEDED','FAILED','CANCEL_REQUESTED','CANCELLED')), \n\tCONSTRAINT ck_job_progress CHECK (progress BETWEEN 0 AND 100), \n\tCONSTRAINT uq_job_id_run UNIQUE (id, run_id), \n\tCONSTRAINT fk_job_retry_of_run FOREIGN KEY(retry_of, run_id) REFERENCES job (id, run_id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_job_scope ON job (run_id, queued_at, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "job_type": null,
+        "status": "'QUEUED'",
+        "progress": "0",
+        "worker": "'celery'",
+        "heartbeat_at": null,
+        "gpu_id": null,
+        "queued_at": "utcnow",
+        "started_at": null,
+        "ended_at": null,
+        "error_class": null,
+        "error_message": null,
+        "params_json": "dict",
+        "result_json": "dict",
+        "retry_of": null
+      }
+    },
+    "run_tool_version": {
+      "ddl": "\nCREATE TABLE run_tool_version (\n\trun_id INTEGER NOT NULL, \n\ttool_version_id INTEGER NOT NULL, \n\tcaptured_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tadapter_mode VARCHAR(20) NOT NULL, \n\tPRIMARY KEY (run_id, tool_version_id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id) ON DELETE CASCADE, \n\tFOREIGN KEY(tool_version_id) REFERENCES tool_version (id)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "run_id": null,
+        "tool_version_id": null,
+        "captured_at": null,
+        "adapter_mode": null
+      }
+    },
+    "upload_file": {
+      "ddl": "\nCREATE TABLE upload_file (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\ttype VARCHAR(50), \n\toriginal_name VARCHAR(255) NOT NULL, \n\tsaved_path VARCHAR(500) NOT NULL, \n\tsha256 VARCHAR(64) NOT NULL, \n\tsize_bytes INTEGER, \n\trestricted BOOLEAN DEFAULT true NOT NULL, \n\tvalidation_status VARCHAR(50) DEFAULT 'PENDING' NOT NULL, \n\ttotal_rows INTEGER DEFAULT 0 NOT NULL, \n\tvalid_rows INTEGER DEFAULT 0 NOT NULL, \n\twarning_rows INTEGER DEFAULT 0 NOT NULL, \n\tvalidation_report_json JSON, \n\tuploaded_by VARCHAR(100), \n\tuploaded_by_user_id INTEGER, \n\tuploaded_at TIMESTAMP WITHOUT TIME ZONE, \n\tcommitted_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tFOREIGN KEY(uploaded_by_user_id) REFERENCES app_user (id), \n\tCONSTRAINT ck_upload_status CHECK (validation_status IN ('PENDING','VALIDATED','COMMITTED','FAILED','DISCARDED')), \n\tCONSTRAINT ck_upload_counts CHECK (total_rows >= 0 AND valid_rows >= 0 AND warning_rows >= 0 AND valid_rows <= total_rows AND warning_rows <= total_rows), \n\tCONSTRAINT ck_upload_size CHECK (size_bytes >= 0), \n\tCONSTRAINT uq_upload_file_id_run UNIQUE (id, run_id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_upload_file_scope ON upload_file (run_id, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "type": "'GISAID'",
+        "original_name": null,
+        "saved_path": null,
+        "sha256": null,
+        "size_bytes": null,
+        "restricted": "True",
+        "validation_status": "'PENDING'",
+        "total_rows": "0",
+        "valid_rows": "0",
+        "warning_rows": "0",
+        "validation_report_json": "dict",
+        "uploaded_by": "'Researcher'",
+        "uploaded_by_user_id": null,
+        "uploaded_at": "utcnow",
+        "committed_at": null
+      }
+    },
+    "artifact": {
+      "ddl": "\nCREATE TABLE artifact (\n\tid SERIAL NOT NULL, \n\tjob_id VARCHAR(50) NOT NULL, \n\ttype VARCHAR(50) NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\tpath VARCHAR(500) NOT NULL, \n\tsha256 VARCHAR(64) NOT NULL, \n\toriginal_sha256 VARCHAR(64), \n\tintegrity_status VARCHAR(30) DEFAULT 'VERIFIED' NOT NULL, \n\tsize_bytes INTEGER, \n\tmime_type VARCHAR(100), \n\trestricted BOOLEAN DEFAULT true NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(job_id) REFERENCES job (id), \n\tCONSTRAINT ck_artifact_size CHECK (size_bytes >= 0), \n\tCONSTRAINT ck_artifact_integrity CHECK (integrity_status IN ('VERIFIED','LEGACY_MISMATCH'))\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_artifact_scope ON artifact (job_id, created_at, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "job_id": null,
+        "type": null,
+        "name": null,
+        "path": null,
+        "sha256": null,
+        "original_sha256": null,
+        "integrity_status": "'VERIFIED'",
+        "size_bytes": null,
+        "mime_type": "'text/plain'",
+        "restricted": "False",
+        "created_at": "utcnow"
+      }
+    },
+    "job_dispatch": {
+      "ddl": "\nCREATE TABLE job_dispatch (\n\tjob_id VARCHAR(50) NOT NULL, \n\tattempts INTEGER DEFAULT 0 NOT NULL, \n\tnext_attempt_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tsent_at TIMESTAMP WITHOUT TIME ZONE, \n\tlast_error_code VARCHAR(64), \n\tPRIMARY KEY (job_id), \n\tCONSTRAINT ck_job_dispatch_attempts CHECK (attempts >= 0), \n\tFOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_job_dispatch_pending ON job_dispatch (sent_at, next_attempt_at)"
+      ],
+      "defaults": {
+        "job_id": null,
+        "attempts": "0",
+        "next_attempt_at": "utcnow",
+        "sent_at": null,
+        "last_error_code": null
+      }
+    },
+    "job_execution": {
+      "ddl": "\nCREATE TABLE job_execution (\n\tjob_id VARCHAR(50) NOT NULL, \n\tattempt_token VARCHAR(64) NOT NULL, \n\tstate VARCHAR(30) DEFAULT 'STARTING' NOT NULL, \n\tworker_instance VARCHAR(64) NOT NULL, \n\tworker_hostname VARCHAR(255), \n\tstarted_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\theartbeat_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tended_at TIMESTAMP WITHOUT TIME ZONE, \n\tstop_reason VARCHAR(64), \n\texit_code INTEGER, \n\tidentity_json JSON NOT NULL, \n\tlimits_json JSON NOT NULL, \n\tresult_json JSON NOT NULL, \n\tPRIMARY KEY (job_id), \n\tCONSTRAINT ck_job_execution_state CHECK (state IN ('STARTING','RUNNING','STOPPING','EXITED','UNVERIFIED')), \n\tCONSTRAINT ck_job_execution_ended_at CHECK ((state = 'EXITED' AND ended_at IS NOT NULL) OR (state <> 'EXITED' AND ended_at IS NULL)), \n\tFOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE, \n\tUNIQUE (attempt_token)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_job_execution_state ON job_execution (state)"
+      ],
+      "defaults": {
+        "job_id": null,
+        "attempt_token": null,
+        "state": "'STARTING'",
+        "worker_instance": null,
+        "worker_hostname": null,
+        "started_at": "utcnow",
+        "heartbeat_at": "utcnow",
+        "ended_at": null,
+        "stop_reason": null,
+        "exit_code": null,
+        "identity_json": "dict",
+        "limits_json": "dict",
+        "result_json": "dict"
+      }
+    },
+    "job_log": {
+      "ddl": "\nCREATE TABLE job_log (\n\tid SERIAL NOT NULL, \n\tjob_id VARCHAR(50) NOT NULL, \n\tmessage TEXT NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_job_log_cursor ON job_log (job_id, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "job_id": null,
+        "message": null,
+        "created_at": "utcnow"
+      }
+    },
+    "job_tool_version": {
+      "ddl": "\nCREATE TABLE job_tool_version (\n\tjob_id VARCHAR(50) NOT NULL, \n\ttool_version_id INTEGER NOT NULL, \n\tcaptured_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tadapter_mode VARCHAR(20) NOT NULL, \n\tPRIMARY KEY (job_id, tool_version_id), \n\tFOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE, \n\tFOREIGN KEY(tool_version_id) REFERENCES tool_version (id)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "job_id": null,
+        "tool_version_id": null,
+        "captured_at": null,
+        "adapter_mode": null
+      }
+    },
+    "resource_reservation": {
+      "ddl": "\nCREATE TABLE resource_reservation (\n\tjob_id VARCHAR(50) NOT NULL, \n\tpool_id VARCHAR(32) NOT NULL, \n\tram_grade VARCHAR(32) NOT NULL, \n\tram_bytes BIGINT NOT NULL, \n\tgpu_required BOOLEAN NOT NULL, \n\tresolved_platform VARCHAR(16) NOT NULL, \n\tpolicy_version INTEGER NOT NULL, \n\tstate VARCHAR(16) DEFAULT 'WAITING' NOT NULL, \n\twait_reason VARCHAR(64), \n\treason_since TIMESTAMP WITHOUT TIME ZONE, \n\tgpu_uuid VARCHAR(80), \n\tattempt_token VARCHAR(64), \n\trequested_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\treserved_at TIMESTAMP WITHOUT TIME ZONE, \n\treleased_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (job_id), \n\tCONSTRAINT ck_resource_reservation_ram_bytes CHECK (ram_bytes > 0), \n\tCONSTRAINT ck_resource_reservation_policy_version CHECK (policy_version >= 1), \n\tCONSTRAINT ck_resource_reservation_platform CHECK (resolved_platform IN ('CPU','Reference','CUDA')), \n\tCONSTRAINT ck_resource_reservation_state CHECK (state IN ('WAITING','HELD','RELEASED','UNRUNNABLE')), \n\tCONSTRAINT ck_resource_reservation_gpu_requirement CHECK (gpu_required OR gpu_uuid IS NULL), \n\tCONSTRAINT ck_resource_reservation_held CHECK (state <> 'HELD' OR (reserved_at IS NOT NULL AND released_at IS NULL AND (NOT gpu_required OR gpu_uuid IS NOT NULL))), \n\tCONSTRAINT ck_resource_reservation_released CHECK (state <> 'RELEASED' OR released_at IS NOT NULL), \n\tCONSTRAINT ck_resource_reservation_attempt_token CHECK (attempt_token IS NULL OR state IN ('HELD','RELEASED')), \n\tFOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE, \n\tFOREIGN KEY(pool_id) REFERENCES resource_pool (id) ON DELETE RESTRICT, \n\tFOREIGN KEY(gpu_uuid) REFERENCES resource_device (uuid) ON DELETE RESTRICT\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_resource_reservation_queue ON resource_reservation (state, requested_at, job_id)",
+        "CREATE UNIQUE INDEX uq_resource_reservation_held_gpu ON resource_reservation (gpu_uuid) WHERE state = 'HELD' AND gpu_uuid IS NOT NULL"
+      ],
+      "defaults": {
+        "job_id": null,
+        "pool_id": null,
+        "ram_grade": null,
+        "ram_bytes": null,
+        "gpu_required": null,
+        "resolved_platform": null,
+        "policy_version": null,
+        "state": "'WAITING'",
+        "wait_reason": null,
+        "reason_since": null,
+        "gpu_uuid": null,
+        "attempt_token": null,
+        "requested_at": "utcnow",
+        "reserved_at": null,
+        "released_at": null
+      }
+    },
+    "sequence": {
+      "ddl": "\nCREATE TABLE sequence (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\taccession VARCHAR(100), \n\tsource VARCHAR(50) NOT NULL, \n\tsequence TEXT NOT NULL, \n\tsequence_hash VARCHAR(64) NOT NULL, \n\thost_raw VARCHAR(255), \n\thost_normalized VARCHAR(100) NOT NULL, \n\thost_match VARCHAR(20), \n\tcollection_date VARCHAR(50), \n\tcountry VARCHAR(100), \n\tmetadata_json JSON, \n\trestricted BOOLEAN DEFAULT true NOT NULL, \n\tis_mock BOOLEAN, \n\torigin_job_id VARCHAR(50), \n\tupload_id INTEGER, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tCONSTRAINT fk_sequence_origin_job_id_run FOREIGN KEY(origin_job_id, run_id) REFERENCES job (id, run_id), \n\tCONSTRAINT fk_sequence_upload_id_run FOREIGN KEY(upload_id, run_id) REFERENCES upload_file (id, run_id), \n\tCONSTRAINT uq_sequence_run_hash UNIQUE (run_id, sequence_hash)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_sequence_accession ON sequence (accession)",
+        "CREATE INDEX ix_sequence_scope ON sequence (run_id, id)",
+        "CREATE INDEX ix_sequence_sequence_hash ON sequence (sequence_hash)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "accession": null,
+        "source": null,
+        "sequence": null,
+        "sequence_hash": null,
+        "host_raw": null,
+        "host_normalized": null,
+        "host_match": "'unmapped'",
+        "collection_date": null,
+        "country": null,
+        "metadata_json": "dict",
+        "restricted": "False",
+        "is_mock": "False",
+        "origin_job_id": null,
+        "upload_id": null,
+        "created_at": "utcnow"
+      }
+    },
+    "result_batch": {
+      "ddl": "\nCREATE TABLE result_batch (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tepitope_type VARCHAR(20) NOT NULL, \n\tjob_id VARCHAR(50), \n\tupload_id INTEGER, \n\tartifact_id INTEGER, \n\tis_current BOOLEAN DEFAULT true NOT NULL, \n\tprovenance_json JSON NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tCONSTRAINT ck_batch_type CHECK (epitope_type IN ('B_CELL','T_CELL')), \n\tCONSTRAINT uq_batch_run_type UNIQUE (id, run_id, epitope_type), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tFOREIGN KEY(artifact_id) REFERENCES artifact (id), \n\tCONSTRAINT fk_result_batch_job_id_run FOREIGN KEY(job_id, run_id) REFERENCES job (id, run_id), \n\tCONSTRAINT fk_result_batch_upload_id_run FOREIGN KEY(upload_id, run_id) REFERENCES upload_file (id, run_id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_batch_history ON result_batch (run_id, epitope_type, id)",
+        "CREATE UNIQUE INDEX uq_batch_current ON result_batch (run_id, epitope_type) WHERE is_current = true"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "epitope_type": null,
+        "job_id": null,
+        "upload_id": null,
+        "artifact_id": null,
+        "is_current": "True",
+        "provenance_json": "dict",
+        "created_at": "utcnow"
+      }
+    },
+    "sequence_occurrence": {
+      "ddl": "\nCREATE TABLE sequence_occurrence (\n\tid SERIAL NOT NULL, \n\tsequence_id INTEGER NOT NULL, \n\tevidence_json JSON NOT NULL, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(sequence_id) REFERENCES sequence (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_sequence_occurrence_sequence ON sequence_occurrence (sequence_id, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "sequence_id": null,
+        "evidence_json": null,
+        "created_at": "utcnow"
+      }
+    },
+    "structure": {
+      "ddl": "\nCREATE TABLE structure (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tsource VARCHAR(50), \n\tpdb_id VARCHAR(20) NOT NULL, \n\ttitle TEXT, \n\tresolution FLOAT, \n\texperimental_method VARCHAR(100), \n\tchain_id VARCHAR(10), \n\tis_representative BOOLEAN DEFAULT false NOT NULL, \n\tartifact_path VARCHAR(500), \n\tartifact_id INTEGER, \n\tfile_format VARCHAR(10), \n\tis_mock BOOLEAN, \n\tmetadata_json JSON, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tCONSTRAINT fk_structure_artifact FOREIGN KEY(artifact_id) REFERENCES artifact (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_structure_pdb_id ON structure (pdb_id)",
+        "CREATE INDEX ix_structure_scope ON structure (run_id, id)",
+        "CREATE UNIQUE INDEX uq_structure_representative ON structure (run_id) WHERE is_representative IS true"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "source": "'RCSB'",
+        "pdb_id": null,
+        "title": null,
+        "resolution": null,
+        "experimental_method": null,
+        "chain_id": null,
+        "is_representative": "False",
+        "artifact_path": null,
+        "artifact_id": null,
+        "file_format": "'pdb'",
+        "is_mock": "False",
+        "metadata_json": "dict",
+        "created_at": "utcnow"
+      }
+    },
+    "epitope_prediction": {
+      "ddl": "\nCREATE TABLE epitope_prediction (\n\tid SERIAL NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tepitope_type VARCHAR(20) NOT NULL, \n\tbatch_id INTEGER NOT NULL, \n\tmethod VARCHAR(50) NOT NULL, \n\tresidue_number INTEGER NOT NULL, \n\tresidue_code_1 VARCHAR(5) NOT NULL, \n\tscore FLOAT NOT NULL, \n\tis_epitope BOOLEAN, \n\tmetadata_json JSON, \n\tcreated_at TIMESTAMP WITHOUT TIME ZONE, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tFOREIGN KEY(batch_id) REFERENCES result_batch (id), \n\tCONSTRAINT ck_prediction_type CHECK (epitope_type IN ('B_CELL','T_CELL')), \n\tCONSTRAINT fk_prediction_batch_scope FOREIGN KEY(batch_id, run_id, epitope_type) REFERENCES result_batch (id, run_id, epitope_type)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_epitope_prediction_scope ON epitope_prediction (batch_id, residue_number, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "epitope_type": null,
+        "batch_id": null,
+        "method": null,
+        "residue_number": null,
+        "residue_code_1": null,
+        "score": null,
+        "is_epitope": "False",
+        "metadata_json": "dict",
+        "created_at": "utcnow"
+      }
+    }
+  },
+  "sqlite": {
+    "app_user": {
+      "ddl": "\nCREATE TABLE app_user (\n\tid INTEGER NOT NULL, \n\tusername VARCHAR(64) NOT NULL, \n\tpassword_hash VARCHAR(255) NOT NULL, \n\trole VARCHAR(20) NOT NULL, \n\tactive BOOLEAN NOT NULL, \n\tcreated_at DATETIME NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (username), \n\tCONSTRAINT ck_user_role CHECK (role IN ('admin','researcher'))\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "username": null,
+        "password_hash": null,
+        "role": "'researcher'",
+        "active": "True",
+        "created_at": "utcnow"
+      }
+    },
+    "data_import": {
+      "ddl": "\nCREATE TABLE data_import (\n\tid INTEGER NOT NULL, \n\tsource_sha256 VARCHAR(64) NOT NULL, \n\tmanifest_json JSON NOT NULL, \n\tcreated_at DATETIME NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (source_sha256)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "source_sha256": null,
+        "manifest_json": null,
+        "created_at": "utcnow"
+      }
+    },
+    "login_throttle": {
+      "ddl": "\nCREATE TABLE login_throttle (\n\t\"key\" VARCHAR(64) NOT NULL, \n\tfailed_count INTEGER NOT NULL, \n\twindow_started_at DATETIME NOT NULL, \n\tPRIMARY KEY (\"key\"), \n\tCONSTRAINT ck_throttle_count CHECK (failed_count >= 0)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "key": null,
+        "failed_count": "0",
+        "window_started_at": "utcnow"
+      }
+    },
+    "pathogen_profile": {
+      "ddl": "\nCREATE TABLE pathogen_profile (\n\tid INTEGER NOT NULL, \n\tname VARCHAR(100) NOT NULL, \n\tcode VARCHAR(50) NOT NULL, \n\tversion VARCHAR(20), \n\ttarget_protein VARCHAR(100) NOT NULL, \n\tcollection_rules_json JSON, \n\tstructure_rules_json JSON, \n\thost_categories_json JSON, \n\tcvv_config_json JSON, \n\thla_json JSON, \n\tclustering_json JSON, \n\tactive BOOLEAN, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tUNIQUE (name), \n\tUNIQUE (code)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "name": null,
+        "code": null,
+        "version": "'1.0.0'",
+        "target_protein": null,
+        "collection_rules_json": "dict",
+        "structure_rules_json": "dict",
+        "host_categories_json": "dict",
+        "cvv_config_json": "dict",
+        "hla_json": "dict",
+        "clustering_json": "dict",
+        "active": "True",
+        "created_at": "utcnow"
+      }
+    },
+    "resource_pool": {
+      "ddl": "\nCREATE TABLE resource_pool (\n\tid VARCHAR(32) DEFAULT 'default' NOT NULL, \n\tram_capacity_bytes BIGINT NOT NULL, \n\tram_reserved_bytes BIGINT DEFAULT 0 NOT NULL, \n\tslot_capacity INTEGER NOT NULL, \n\tslots_reserved INTEGER DEFAULT 0 NOT NULL, \n\tgrades_json JSON NOT NULL, \n\tdefault_grade VARCHAR(32) NOT NULL, \n\tpaused BOOLEAN DEFAULT false NOT NULL, \n\tpolicy_version INTEGER DEFAULT 1 NOT NULL, \n\truntime_json JSON DEFAULT '{}' NOT NULL, \n\tupdated_at DATETIME NOT NULL, \n\tPRIMARY KEY (id), \n\tCONSTRAINT ck_resource_pool_singleton CHECK (id = 'default'), \n\tCONSTRAINT ck_resource_pool_ram_capacity CHECK (ram_capacity_bytes > 0), \n\tCONSTRAINT ck_resource_pool_ram_reserved CHECK (ram_reserved_bytes >= 0 AND ram_reserved_bytes <= ram_capacity_bytes), \n\tCONSTRAINT ck_resource_pool_slot_capacity CHECK (slot_capacity > 0), \n\tCONSTRAINT ck_resource_pool_slots_reserved CHECK (slots_reserved >= 0 AND slots_reserved <= slot_capacity), \n\tCONSTRAINT ck_resource_pool_policy_version CHECK (policy_version >= 1)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": "'default'",
+        "ram_capacity_bytes": null,
+        "ram_reserved_bytes": "0",
+        "slot_capacity": null,
+        "slots_reserved": "0",
+        "grades_json": null,
+        "default_grade": null,
+        "paused": "False",
+        "policy_version": "1",
+        "runtime_json": "dict",
+        "updated_at": "utcnow"
+      }
+    },
+    "tool_version": {
+      "ddl": "\nCREATE TABLE tool_version (\n\tid INTEGER NOT NULL, \n\tfingerprint VARCHAR(64) NOT NULL, \n\tname VARCHAR(100) NOT NULL, \n\tcategory VARCHAR(30) NOT NULL, \n\tversion VARCHAR(255), \n\tstatus VARCHAR(30) NOT NULL, \n\tsource VARCHAR(80) NOT NULL, \n\tdetails_json JSON NOT NULL, \n\trecorded_at DATETIME NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (fingerprint)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "fingerprint": null,
+        "name": null,
+        "category": null,
+        "version": null,
+        "status": null,
+        "source": null,
+        "details_json": "dict",
+        "recorded_at": "utcnow"
+      }
+    },
+    "access_event": {
+      "ddl": "\nCREATE TABLE access_event (\n\tid INTEGER NOT NULL, \n\trequest_id VARCHAR(64) NOT NULL, \n\tuser_id INTEGER, \n\tusername VARCHAR(64), \n\tattempted_username VARCHAR(64), \n\tsession_ref VARCHAR(32), \n\tclient_ip VARCHAR(45), \n\tip_source VARCHAR(12) NOT NULL, \n\tuser_agent VARCHAR(256), \n\tmethod VARCHAR(12) NOT NULL, \n\troute VARCHAR(255) NOT NULL, \n\tstatus_code INTEGER NOT NULL, \n\tduration_ms FLOAT NOT NULL, \n\tevent_type VARCHAR(40) NOT NULL, \n\treason VARCHAR(40), \n\tcreated_at DATETIME NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (request_id), \n\tFOREIGN KEY(user_id) REFERENCES app_user (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_access_event_client_ip ON access_event (client_ip)",
+        "CREATE INDEX ix_access_event_created_at ON access_event (created_at)",
+        "CREATE INDEX ix_access_event_event_type ON access_event (event_type)",
+        "CREATE INDEX ix_access_event_session_ref ON access_event (session_ref)",
+        "CREATE INDEX ix_access_event_user_id ON access_event (user_id)",
+        "CREATE INDEX ix_access_event_username ON access_event (username)"
+      ],
+      "defaults": {
+        "id": null,
+        "request_id": null,
+        "user_id": null,
+        "username": null,
+        "attempted_username": null,
+        "session_ref": null,
+        "client_ip": null,
+        "ip_source": null,
+        "user_agent": null,
+        "method": null,
+        "route": null,
+        "status_code": null,
+        "duration_ms": null,
+        "event_type": null,
+        "reason": null,
+        "created_at": "utcnow"
+      }
+    },
+    "account_request": {
+      "ddl": "\nCREATE TABLE account_request (\n\tid INTEGER NOT NULL, \n\tkind VARCHAR(30) NOT NULL, \n\tstatus VARCHAR(20) NOT NULL, \n\tusername VARCHAR(64) NOT NULL, \n\trequested_username VARCHAR(64), \n\tpassword_hash VARCHAR(255), \n\trequested_by_user_id INTEGER, \n\ttarget_user_id INTEGER, \n\tprocessed_by_user_id INTEGER, \n\tadmin_note VARCHAR(1000), \n\tverification_confirmed BOOLEAN NOT NULL, \n\tcreated_at DATETIME NOT NULL, \n\tprocessed_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(requested_by_user_id) REFERENCES app_user (id), \n\tFOREIGN KEY(target_user_id) REFERENCES app_user (id), \n\tFOREIGN KEY(processed_by_user_id) REFERENCES app_user (id), \n\tCONSTRAINT ck_request_kind CHECK (kind IN ('signup','username_change','password_reset')), \n\tCONSTRAINT ck_request_status CHECK (status IN ('pending','approved','rejected'))\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_account_request_kind ON account_request (kind)",
+        "CREATE INDEX ix_account_request_status ON account_request (status)",
+        "CREATE INDEX ix_account_request_username ON account_request (username)"
+      ],
+      "defaults": {
+        "id": null,
+        "kind": null,
+        "status": "'pending'",
+        "username": null,
+        "requested_username": null,
+        "password_hash": null,
+        "requested_by_user_id": null,
+        "target_user_id": null,
+        "processed_by_user_id": null,
+        "admin_note": null,
+        "verification_confirmed": "False",
+        "created_at": "utcnow",
+        "processed_at": null
+      }
+    },
+    "audit_event": {
+      "ddl": "\nCREATE TABLE audit_event (\n\tid INTEGER NOT NULL, \n\tuser_id INTEGER, \n\tusername VARCHAR(64), \n\tmethod VARCHAR(12) NOT NULL, \n\troute VARCHAR(255) NOT NULL, \n\ttarget_json JSON NOT NULL, \n\tstatus_code INTEGER NOT NULL, \n\trequest_id VARCHAR(64) NOT NULL, \n\tcreated_at DATETIME NOT NULL, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(user_id) REFERENCES app_user (id), \n\tCONSTRAINT ck_audit_status CHECK (status_code BETWEEN 100 AND 599)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_audit_event_created_at ON audit_event (created_at)",
+        "CREATE INDEX ix_audit_event_user_id ON audit_event (user_id)"
+      ],
+      "defaults": {
+        "id": null,
+        "user_id": null,
+        "username": null,
+        "method": null,
+        "route": null,
+        "target_json": "dict",
+        "status_code": null,
+        "request_id": null,
+        "created_at": "utcnow"
+      }
+    },
+    "auth_session": {
+      "ddl": "\nCREATE TABLE auth_session (\n\ttoken_hash VARCHAR(64) NOT NULL, \n\tuser_id INTEGER NOT NULL, \n\tcreated_at DATETIME NOT NULL, \n\texpires_at DATETIME NOT NULL, \n\tPRIMARY KEY (token_hash), \n\tFOREIGN KEY(user_id) REFERENCES app_user (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_auth_session_expires_at ON auth_session (expires_at)",
+        "CREATE INDEX ix_auth_session_user_id ON auth_session (user_id)"
+      ],
+      "defaults": {
+        "token_hash": null,
+        "user_id": null,
+        "created_at": "utcnow",
+        "expires_at": null
+      }
+    },
+    "notice": {
+      "ddl": "\nCREATE TABLE notice (\n\tid INTEGER NOT NULL, \n\ttitle VARCHAR(160) NOT NULL, \n\tbody TEXT NOT NULL, \n\tpinned BOOLEAN NOT NULL, \n\tpublished_at DATETIME NOT NULL, \n\tupdated_at DATETIME NOT NULL, \n\tdeleted_at DATETIME, \n\tcreated_by_user_id INTEGER NOT NULL, \n\tupdated_by_user_id INTEGER NOT NULL, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(created_by_user_id) REFERENCES app_user (id), \n\tFOREIGN KEY(updated_by_user_id) REFERENCES app_user (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_notice_deleted_at ON notice (deleted_at)",
+        "CREATE INDEX ix_notice_published_at ON notice (published_at)"
+      ],
+      "defaults": {
+        "id": null,
+        "title": null,
+        "body": null,
+        "pinned": "False",
+        "published_at": "utcnow",
+        "updated_at": "utcnow",
+        "deleted_at": null,
+        "created_by_user_id": null,
+        "updated_by_user_id": null
+      }
+    },
+    "project": {
+      "ddl": "\nCREATE TABLE project (\n\tid INTEGER NOT NULL, \n\tname VARCHAR(150) NOT NULL, \n\tpathogen_profile_id INTEGER NOT NULL, \n\tdescription TEXT, \n\towner_name VARCHAR(100), \n\towner_user_id INTEGER, \n\tstatus VARCHAR(50) DEFAULT 'ACTIVE' NOT NULL, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(pathogen_profile_id) REFERENCES pathogen_profile (id), \n\tFOREIGN KEY(owner_user_id) REFERENCES app_user (id), \n\tCONSTRAINT ck_project_status CHECK (status IN ('ACTIVE','ARCHIVED'))\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "name": null,
+        "pathogen_profile_id": null,
+        "description": null,
+        "owner_name": "'Researcher'",
+        "owner_user_id": null,
+        "status": "'ACTIVE'",
+        "created_at": "utcnow"
+      }
+    },
+    "resource_device": {
+      "ddl": "\nCREATE TABLE resource_device (\n\tuuid VARCHAR(80) NOT NULL, \n\tpool_id VARCHAR(32) NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\tenabled BOOLEAN DEFAULT false NOT NULL, \n\treserved_slots INTEGER DEFAULT 0 NOT NULL, \n\ttelemetry_json JSON DEFAULT '{}' NOT NULL, \n\tobserved_at DATETIME, \n\tPRIMARY KEY (uuid), \n\tCONSTRAINT ck_resource_device_reserved_slots CHECK (reserved_slots >= 0 AND reserved_slots <= 1), \n\tFOREIGN KEY(pool_id) REFERENCES resource_pool (id) ON DELETE RESTRICT\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "uuid": null,
+        "pool_id": null,
+        "name": null,
+        "enabled": "False",
+        "reserved_slots": "0",
+        "telemetry_json": "dict",
+        "observed_at": null
+      }
+    },
+    "analysis_run": {
+      "ddl": "\nCREATE TABLE analysis_run (\n\tid INTEGER NOT NULL, \n\tproject_id INTEGER NOT NULL, \n\tprofile_snapshot_json JSON NOT NULL, \n\tparameters_json JSON, \n\tstatus VARCHAR(50) DEFAULT 'INITIALIZED' NOT NULL, \n\tstarted_at DATETIME, \n\tcompleted_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(project_id) REFERENCES project (id), \n\tCONSTRAINT ck_run_status CHECK (status IN ('INITIALIZED','STEP1_COMPLETED','STEP2_COMPLETED','STEP3_COMPLETED','STEP4_COMPLETED'))\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_analysis_run_scope ON analysis_run (project_id, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "project_id": null,
+        "profile_snapshot_json": null,
+        "parameters_json": "dict",
+        "status": "'INITIALIZED'",
+        "started_at": "utcnow",
+        "completed_at": null
+      }
+    },
+    "session_presence": {
+      "ddl": "\nCREATE TABLE session_presence (\n\tid INTEGER NOT NULL, \n\ttoken_hash VARCHAR(64) NOT NULL, \n\tlast_seen_at DATETIME NOT NULL, \n\tlogin_ip VARCHAR(45), \n\tlast_ip VARCHAR(45), \n\tuser_agent VARCHAR(256), \n\tsession_ref VARCHAR(32), \n\tPRIMARY KEY (id), \n\tUNIQUE (token_hash), \n\tFOREIGN KEY(token_hash) REFERENCES auth_session (token_hash) ON DELETE CASCADE\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "id": null,
+        "token_hash": null,
+        "last_seen_at": "utcnow",
+        "login_ip": null,
+        "last_ip": null,
+        "user_agent": null,
+        "session_ref": null
+      }
+    },
+    "approval": {
+      "ddl": "\nCREATE TABLE approval (\n\tid INTEGER NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tapproval_type VARCHAR(50) NOT NULL, \n\tobject_type VARCHAR(50) NOT NULL, \n\tobject_id VARCHAR(255) NOT NULL, \n\tdecision VARCHAR(20) DEFAULT 'APPROVED' NOT NULL, \n\tcomment TEXT, \n\tuser_name VARCHAR(100), \n\tuser_id INTEGER, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tFOREIGN KEY(user_id) REFERENCES app_user (id), \n\tCONSTRAINT ck_approval_decision CHECK (decision IN ('APPROVED','REJECTED','REVOKED'))\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_approval_scope ON approval (run_id, created_at, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "approval_type": null,
+        "object_type": null,
+        "object_id": null,
+        "decision": "'APPROVED'",
+        "comment": null,
+        "user_name": "'Researcher'",
+        "user_id": null,
+        "created_at": "utcnow"
+      }
+    },
+    "job": {
+      "ddl": "\nCREATE TABLE job (\n\tid VARCHAR(50) NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tjob_type VARCHAR(50) NOT NULL, \n\tstatus VARCHAR(30) DEFAULT 'QUEUED' NOT NULL, \n\tprogress INTEGER DEFAULT 0 NOT NULL, \n\tworker VARCHAR(255), \n\theartbeat_at DATETIME, \n\tgpu_id VARCHAR(50), \n\tqueued_at DATETIME, \n\tstarted_at DATETIME, \n\tended_at DATETIME, \n\terror_class VARCHAR(100), \n\terror_message TEXT, \n\tparams_json JSON, \n\tresult_json JSON, \n\tretry_of VARCHAR(50), \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tCONSTRAINT ck_job_status CHECK (status IN ('QUEUED','RUNNING','SUCCEEDED','FAILED','CANCEL_REQUESTED','CANCELLED')), \n\tCONSTRAINT ck_job_progress CHECK (progress BETWEEN 0 AND 100), \n\tCONSTRAINT uq_job_id_run UNIQUE (id, run_id), \n\tCONSTRAINT fk_job_retry_of_run FOREIGN KEY(retry_of, run_id) REFERENCES job (id, run_id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_job_scope ON job (run_id, queued_at, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "job_type": null,
+        "status": "'QUEUED'",
+        "progress": "0",
+        "worker": "'celery'",
+        "heartbeat_at": null,
+        "gpu_id": null,
+        "queued_at": "utcnow",
+        "started_at": null,
+        "ended_at": null,
+        "error_class": null,
+        "error_message": null,
+        "params_json": "dict",
+        "result_json": "dict",
+        "retry_of": null
+      }
+    },
+    "run_tool_version": {
+      "ddl": "\nCREATE TABLE run_tool_version (\n\trun_id INTEGER NOT NULL, \n\ttool_version_id INTEGER NOT NULL, \n\tcaptured_at DATETIME NOT NULL, \n\tadapter_mode VARCHAR(20) NOT NULL, \n\tPRIMARY KEY (run_id, tool_version_id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id) ON DELETE CASCADE, \n\tFOREIGN KEY(tool_version_id) REFERENCES tool_version (id)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "run_id": null,
+        "tool_version_id": null,
+        "captured_at": null,
+        "adapter_mode": null
+      }
+    },
+    "upload_file": {
+      "ddl": "\nCREATE TABLE upload_file (\n\tid INTEGER NOT NULL, \n\trun_id INTEGER NOT NULL, \n\ttype VARCHAR(50), \n\toriginal_name VARCHAR(255) NOT NULL, \n\tsaved_path VARCHAR(500) NOT NULL, \n\tsha256 VARCHAR(64) NOT NULL, \n\tsize_bytes INTEGER, \n\trestricted BOOLEAN DEFAULT true NOT NULL, \n\tvalidation_status VARCHAR(50) DEFAULT 'PENDING' NOT NULL, \n\ttotal_rows INTEGER DEFAULT 0 NOT NULL, \n\tvalid_rows INTEGER DEFAULT 0 NOT NULL, \n\twarning_rows INTEGER DEFAULT 0 NOT NULL, \n\tvalidation_report_json JSON, \n\tuploaded_by VARCHAR(100), \n\tuploaded_by_user_id INTEGER, \n\tuploaded_at DATETIME, \n\tcommitted_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tFOREIGN KEY(uploaded_by_user_id) REFERENCES app_user (id), \n\tCONSTRAINT ck_upload_status CHECK (validation_status IN ('PENDING','VALIDATED','COMMITTED','FAILED','DISCARDED')), \n\tCONSTRAINT ck_upload_counts CHECK (total_rows >= 0 AND valid_rows >= 0 AND warning_rows >= 0 AND valid_rows <= total_rows AND warning_rows <= total_rows), \n\tCONSTRAINT ck_upload_size CHECK (size_bytes >= 0), \n\tCONSTRAINT uq_upload_file_id_run UNIQUE (id, run_id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_upload_file_scope ON upload_file (run_id, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "type": "'GISAID'",
+        "original_name": null,
+        "saved_path": null,
+        "sha256": null,
+        "size_bytes": null,
+        "restricted": "True",
+        "validation_status": "'PENDING'",
+        "total_rows": "0",
+        "valid_rows": "0",
+        "warning_rows": "0",
+        "validation_report_json": "dict",
+        "uploaded_by": "'Researcher'",
+        "uploaded_by_user_id": null,
+        "uploaded_at": "utcnow",
+        "committed_at": null
+      }
+    },
+    "artifact": {
+      "ddl": "\nCREATE TABLE artifact (\n\tid INTEGER NOT NULL, \n\tjob_id VARCHAR(50) NOT NULL, \n\ttype VARCHAR(50) NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\tpath VARCHAR(500) NOT NULL, \n\tsha256 VARCHAR(64) NOT NULL, \n\toriginal_sha256 VARCHAR(64), \n\tintegrity_status VARCHAR(30) DEFAULT 'VERIFIED' NOT NULL, \n\tsize_bytes INTEGER, \n\tmime_type VARCHAR(100), \n\trestricted BOOLEAN DEFAULT true NOT NULL, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(job_id) REFERENCES job (id), \n\tCONSTRAINT ck_artifact_size CHECK (size_bytes >= 0), \n\tCONSTRAINT ck_artifact_integrity CHECK (integrity_status IN ('VERIFIED','LEGACY_MISMATCH'))\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_artifact_scope ON artifact (job_id, created_at, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "job_id": null,
+        "type": null,
+        "name": null,
+        "path": null,
+        "sha256": null,
+        "original_sha256": null,
+        "integrity_status": "'VERIFIED'",
+        "size_bytes": null,
+        "mime_type": "'text/plain'",
+        "restricted": "False",
+        "created_at": "utcnow"
+      }
+    },
+    "job_dispatch": {
+      "ddl": "\nCREATE TABLE job_dispatch (\n\tjob_id VARCHAR(50) NOT NULL, \n\tattempts INTEGER DEFAULT 0 NOT NULL, \n\tnext_attempt_at DATETIME NOT NULL, \n\tsent_at DATETIME, \n\tlast_error_code VARCHAR(64), \n\tPRIMARY KEY (job_id), \n\tCONSTRAINT ck_job_dispatch_attempts CHECK (attempts >= 0), \n\tFOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_job_dispatch_pending ON job_dispatch (sent_at, next_attempt_at)"
+      ],
+      "defaults": {
+        "job_id": null,
+        "attempts": "0",
+        "next_attempt_at": "utcnow",
+        "sent_at": null,
+        "last_error_code": null
+      }
+    },
+    "job_execution": {
+      "ddl": "\nCREATE TABLE job_execution (\n\tjob_id VARCHAR(50) NOT NULL, \n\tattempt_token VARCHAR(64) NOT NULL, \n\tstate VARCHAR(30) DEFAULT 'STARTING' NOT NULL, \n\tworker_instance VARCHAR(64) NOT NULL, \n\tworker_hostname VARCHAR(255), \n\tstarted_at DATETIME NOT NULL, \n\theartbeat_at DATETIME NOT NULL, \n\tended_at DATETIME, \n\tstop_reason VARCHAR(64), \n\texit_code INTEGER, \n\tidentity_json JSON NOT NULL, \n\tlimits_json JSON NOT NULL, \n\tresult_json JSON NOT NULL, \n\tPRIMARY KEY (job_id), \n\tCONSTRAINT ck_job_execution_state CHECK (state IN ('STARTING','RUNNING','STOPPING','EXITED','UNVERIFIED')), \n\tCONSTRAINT ck_job_execution_ended_at CHECK ((state = 'EXITED' AND ended_at IS NOT NULL) OR (state <> 'EXITED' AND ended_at IS NULL)), \n\tFOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE, \n\tUNIQUE (attempt_token)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_job_execution_state ON job_execution (state)"
+      ],
+      "defaults": {
+        "job_id": null,
+        "attempt_token": null,
+        "state": "'STARTING'",
+        "worker_instance": null,
+        "worker_hostname": null,
+        "started_at": "utcnow",
+        "heartbeat_at": "utcnow",
+        "ended_at": null,
+        "stop_reason": null,
+        "exit_code": null,
+        "identity_json": "dict",
+        "limits_json": "dict",
+        "result_json": "dict"
+      }
+    },
+    "job_log": {
+      "ddl": "\nCREATE TABLE job_log (\n\tid INTEGER NOT NULL, \n\tjob_id VARCHAR(50) NOT NULL, \n\tmessage TEXT NOT NULL, \n\tcreated_at DATETIME NOT NULL, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_job_log_cursor ON job_log (job_id, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "job_id": null,
+        "message": null,
+        "created_at": "utcnow"
+      }
+    },
+    "job_tool_version": {
+      "ddl": "\nCREATE TABLE job_tool_version (\n\tjob_id VARCHAR(50) NOT NULL, \n\ttool_version_id INTEGER NOT NULL, \n\tcaptured_at DATETIME NOT NULL, \n\tadapter_mode VARCHAR(20) NOT NULL, \n\tPRIMARY KEY (job_id, tool_version_id), \n\tFOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE, \n\tFOREIGN KEY(tool_version_id) REFERENCES tool_version (id)\n)\n\n",
+      "indexes": [],
+      "defaults": {
+        "job_id": null,
+        "tool_version_id": null,
+        "captured_at": null,
+        "adapter_mode": null
+      }
+    },
+    "resource_reservation": {
+      "ddl": "\nCREATE TABLE resource_reservation (\n\tjob_id VARCHAR(50) NOT NULL, \n\tpool_id VARCHAR(32) NOT NULL, \n\tram_grade VARCHAR(32) NOT NULL, \n\tram_bytes BIGINT NOT NULL, \n\tgpu_required BOOLEAN NOT NULL, \n\tresolved_platform VARCHAR(16) NOT NULL, \n\tpolicy_version INTEGER NOT NULL, \n\tstate VARCHAR(16) DEFAULT 'WAITING' NOT NULL, \n\twait_reason VARCHAR(64), \n\treason_since DATETIME, \n\tgpu_uuid VARCHAR(80), \n\tattempt_token VARCHAR(64), \n\trequested_at DATETIME NOT NULL, \n\treserved_at DATETIME, \n\treleased_at DATETIME, \n\tPRIMARY KEY (job_id), \n\tCONSTRAINT ck_resource_reservation_ram_bytes CHECK (ram_bytes > 0), \n\tCONSTRAINT ck_resource_reservation_policy_version CHECK (policy_version >= 1), \n\tCONSTRAINT ck_resource_reservation_platform CHECK (resolved_platform IN ('CPU','Reference','CUDA')), \n\tCONSTRAINT ck_resource_reservation_state CHECK (state IN ('WAITING','HELD','RELEASED','UNRUNNABLE')), \n\tCONSTRAINT ck_resource_reservation_gpu_requirement CHECK (gpu_required OR gpu_uuid IS NULL), \n\tCONSTRAINT ck_resource_reservation_held CHECK (state <> 'HELD' OR (reserved_at IS NOT NULL AND released_at IS NULL AND (NOT gpu_required OR gpu_uuid IS NOT NULL))), \n\tCONSTRAINT ck_resource_reservation_released CHECK (state <> 'RELEASED' OR released_at IS NOT NULL), \n\tCONSTRAINT ck_resource_reservation_attempt_token CHECK (attempt_token IS NULL OR state IN ('HELD','RELEASED')), \n\tFOREIGN KEY(job_id) REFERENCES job (id) ON DELETE CASCADE, \n\tFOREIGN KEY(pool_id) REFERENCES resource_pool (id) ON DELETE RESTRICT, \n\tFOREIGN KEY(gpu_uuid) REFERENCES resource_device (uuid) ON DELETE RESTRICT\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_resource_reservation_queue ON resource_reservation (state, requested_at, job_id)",
+        "CREATE UNIQUE INDEX uq_resource_reservation_held_gpu ON resource_reservation (gpu_uuid) WHERE state = 'HELD' AND gpu_uuid IS NOT NULL"
+      ],
+      "defaults": {
+        "job_id": null,
+        "pool_id": null,
+        "ram_grade": null,
+        "ram_bytes": null,
+        "gpu_required": null,
+        "resolved_platform": null,
+        "policy_version": null,
+        "state": "'WAITING'",
+        "wait_reason": null,
+        "reason_since": null,
+        "gpu_uuid": null,
+        "attempt_token": null,
+        "requested_at": "utcnow",
+        "reserved_at": null,
+        "released_at": null
+      }
+    },
+    "sequence": {
+      "ddl": "\nCREATE TABLE sequence (\n\tid INTEGER NOT NULL, \n\trun_id INTEGER NOT NULL, \n\taccession VARCHAR(100), \n\tsource VARCHAR(50) NOT NULL, \n\tsequence TEXT NOT NULL, \n\tsequence_hash VARCHAR(64) NOT NULL, \n\thost_raw VARCHAR(255), \n\thost_normalized VARCHAR(100) NOT NULL, \n\thost_match VARCHAR(20), \n\tcollection_date VARCHAR(50), \n\tcountry VARCHAR(100), \n\tmetadata_json JSON, \n\trestricted BOOLEAN DEFAULT true NOT NULL, \n\tis_mock BOOLEAN, \n\torigin_job_id VARCHAR(50), \n\tupload_id INTEGER, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tCONSTRAINT fk_sequence_origin_job_id_run FOREIGN KEY(origin_job_id, run_id) REFERENCES job (id, run_id), \n\tCONSTRAINT fk_sequence_upload_id_run FOREIGN KEY(upload_id, run_id) REFERENCES upload_file (id, run_id), \n\tCONSTRAINT uq_sequence_run_hash UNIQUE (run_id, sequence_hash)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_sequence_accession ON sequence (accession)",
+        "CREATE INDEX ix_sequence_scope ON sequence (run_id, id)",
+        "CREATE INDEX ix_sequence_sequence_hash ON sequence (sequence_hash)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "accession": null,
+        "source": null,
+        "sequence": null,
+        "sequence_hash": null,
+        "host_raw": null,
+        "host_normalized": null,
+        "host_match": "'unmapped'",
+        "collection_date": null,
+        "country": null,
+        "metadata_json": "dict",
+        "restricted": "False",
+        "is_mock": "False",
+        "origin_job_id": null,
+        "upload_id": null,
+        "created_at": "utcnow"
+      }
+    },
+    "result_batch": {
+      "ddl": "\nCREATE TABLE result_batch (\n\tid INTEGER NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tepitope_type VARCHAR(20) NOT NULL, \n\tjob_id VARCHAR(50), \n\tupload_id INTEGER, \n\tartifact_id INTEGER, \n\tis_current BOOLEAN DEFAULT true NOT NULL, \n\tprovenance_json JSON NOT NULL, \n\tcreated_at DATETIME NOT NULL, \n\tPRIMARY KEY (id), \n\tCONSTRAINT ck_batch_type CHECK (epitope_type IN ('B_CELL','T_CELL')), \n\tCONSTRAINT uq_batch_run_type UNIQUE (id, run_id, epitope_type), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tFOREIGN KEY(artifact_id) REFERENCES artifact (id), \n\tCONSTRAINT fk_result_batch_job_id_run FOREIGN KEY(job_id, run_id) REFERENCES job (id, run_id), \n\tCONSTRAINT fk_result_batch_upload_id_run FOREIGN KEY(upload_id, run_id) REFERENCES upload_file (id, run_id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_batch_history ON result_batch (run_id, epitope_type, id)",
+        "CREATE UNIQUE INDEX uq_batch_current ON result_batch (run_id, epitope_type) WHERE is_current = 1"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "epitope_type": null,
+        "job_id": null,
+        "upload_id": null,
+        "artifact_id": null,
+        "is_current": "True",
+        "provenance_json": "dict",
+        "created_at": "utcnow"
+      }
+    },
+    "sequence_occurrence": {
+      "ddl": "\nCREATE TABLE sequence_occurrence (\n\tid INTEGER NOT NULL, \n\tsequence_id INTEGER NOT NULL, \n\tevidence_json JSON NOT NULL, \n\tcreated_at DATETIME NOT NULL, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(sequence_id) REFERENCES sequence (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_sequence_occurrence_sequence ON sequence_occurrence (sequence_id, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "sequence_id": null,
+        "evidence_json": null,
+        "created_at": "utcnow"
+      }
+    },
+    "structure": {
+      "ddl": "\nCREATE TABLE structure (\n\tid INTEGER NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tsource VARCHAR(50), \n\tpdb_id VARCHAR(20) NOT NULL, \n\ttitle TEXT, \n\tresolution FLOAT, \n\texperimental_method VARCHAR(100), \n\tchain_id VARCHAR(10), \n\tis_representative BOOLEAN DEFAULT false NOT NULL, \n\tartifact_path VARCHAR(500), \n\tartifact_id INTEGER, \n\tfile_format VARCHAR(10), \n\tis_mock BOOLEAN, \n\tmetadata_json JSON, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tCONSTRAINT fk_structure_artifact FOREIGN KEY(artifact_id) REFERENCES artifact (id)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_structure_pdb_id ON structure (pdb_id)",
+        "CREATE INDEX ix_structure_scope ON structure (run_id, id)",
+        "CREATE UNIQUE INDEX uq_structure_representative ON structure (run_id) WHERE is_representative IS 1"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "source": "'RCSB'",
+        "pdb_id": null,
+        "title": null,
+        "resolution": null,
+        "experimental_method": null,
+        "chain_id": null,
+        "is_representative": "False",
+        "artifact_path": null,
+        "artifact_id": null,
+        "file_format": "'pdb'",
+        "is_mock": "False",
+        "metadata_json": "dict",
+        "created_at": "utcnow"
+      }
+    },
+    "epitope_prediction": {
+      "ddl": "\nCREATE TABLE epitope_prediction (\n\tid INTEGER NOT NULL, \n\trun_id INTEGER NOT NULL, \n\tepitope_type VARCHAR(20) NOT NULL, \n\tbatch_id INTEGER NOT NULL, \n\tmethod VARCHAR(50) NOT NULL, \n\tresidue_number INTEGER NOT NULL, \n\tresidue_code_1 VARCHAR(5) NOT NULL, \n\tscore FLOAT NOT NULL, \n\tis_epitope BOOLEAN, \n\tmetadata_json JSON, \n\tcreated_at DATETIME, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(run_id) REFERENCES analysis_run (id), \n\tFOREIGN KEY(batch_id) REFERENCES result_batch (id), \n\tCONSTRAINT ck_prediction_type CHECK (epitope_type IN ('B_CELL','T_CELL')), \n\tCONSTRAINT fk_prediction_batch_scope FOREIGN KEY(batch_id, run_id, epitope_type) REFERENCES result_batch (id, run_id, epitope_type)\n)\n\n",
+      "indexes": [
+        "CREATE INDEX ix_epitope_prediction_scope ON epitope_prediction (batch_id, residue_number, id)"
+      ],
+      "defaults": {
+        "id": null,
+        "run_id": null,
+        "epitope_type": null,
+        "batch_id": null,
+        "method": null,
+        "residue_number": null,
+        "residue_code_1": null,
+        "score": null,
+        "is_epitope": "False",
+        "metadata_json": "dict",
+        "created_at": "utcnow"
+      }
+    }
+  },
+  "relationships": {
+    "Structure": {
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "ResourceReservation": {
+      "job": {
+        "target": "Job",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "Notice": {},
+    "AccountRequest": {},
+    "JobDispatch": {},
+    "AuthSession": {},
+    "RunToolVersion": {},
+    "UploadFile": {
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "DataImport": {},
+    "AnalysisRun": {
+      "project": {
+        "target": "Project",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      },
+      "jobs": {
+        "target": "Job",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "sequences": {
+        "target": "Sequence",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "structures": {
+        "target": "Structure",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "approvals": {
+        "target": "Approval",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "uploads": {
+        "target": "UploadFile",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "epitopes": {
+        "target": "EpitopePrediction",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      }
+    },
+    "Approval": {
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "JobLog": {},
+    "SessionPresence": {},
+    "ResourcePool": {},
+    "LoginThrottle": {},
+    "JobToolVersion": {},
+    "EpitopePrediction": {
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "Sequence": {
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "SequenceOccurrence": {},
+    "Artifact": {
+      "job": {
+        "target": "Job",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    },
+    "ResultBatch": {},
+    "AccessEvent": {},
+    "ResourceDevice": {},
+    "AuditEvent": {},
+    "JobExecution": {},
+    "AppUser": {},
+    "Job": {
+      "log_entries": {
+        "target": "JobLog",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "run": {
+        "target": "AnalysisRun",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      },
+      "artifacts": {
+        "target": "Artifact",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      },
+      "reservation": {
+        "target": "ResourceReservation",
+        "uselist": false,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      }
+    },
+    "ToolVersion": {},
+    "Project": {
+      "profile": {
+        "target": "PathogenProfile",
+        "uselist": false,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      },
+      "runs": {
+        "target": "AnalysisRun",
+        "uselist": true,
+        "cascade": "CascadeOptions('delete,delete-orphan,expunge,merge,refresh-expire,save-update')",
+        "lazy": "select"
+      }
+    },
+    "PathogenProfile": {
+      "projects": {
+        "target": "Project",
+        "uselist": true,
+        "cascade": "CascadeOptions('merge,save-update')",
+        "lazy": "select"
+      }
+    }
+  }
+}

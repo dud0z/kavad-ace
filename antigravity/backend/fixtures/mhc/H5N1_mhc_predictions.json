@@ -1,0 +1,8948 @@
+[
+  {
+    "pos": 1,
+    "length": 9,
+    "peptide": "MENIVLLLA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 64.1,
+    "percentile_rank": 5.1,
+    "is_binder": true
+  },
+  {
+    "pos": 1,
+    "length": 9,
+    "peptide": "MENIVLLLA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1125.9,
+    "percentile_rank": 63.83,
+    "is_binder": false
+  },
+  {
+    "pos": 1,
+    "length": 9,
+    "peptide": "MENIVLLLA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 93.0,
+    "percentile_rank": 12.72,
+    "is_binder": true
+  },
+  {
+    "pos": 2,
+    "length": 9,
+    "peptide": "ENIVLLLAI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1006.8,
+    "percentile_rank": 61.54,
+    "is_binder": false
+  },
+  {
+    "pos": 2,
+    "length": 9,
+    "peptide": "ENIVLLLAI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 53.2,
+    "percentile_rank": 1.28,
+    "is_binder": true
+  },
+  {
+    "pos": 2,
+    "length": 9,
+    "peptide": "ENIVLLLAI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 209.6,
+    "percentile_rank": 29.37,
+    "is_binder": true
+  },
+  {
+    "pos": 3,
+    "length": 9,
+    "peptide": "NIVLLLAIV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 132.3,
+    "percentile_rank": 19.95,
+    "is_binder": true
+  },
+  {
+    "pos": 3,
+    "length": 9,
+    "peptide": "NIVLLLAIV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 240.3,
+    "percentile_rank": 32.18,
+    "is_binder": true
+  },
+  {
+    "pos": 3,
+    "length": 9,
+    "peptide": "NIVLLLAIV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 320.4,
+    "percentile_rank": 38.07,
+    "is_binder": true
+  },
+  {
+    "pos": 4,
+    "length": 9,
+    "peptide": "IVLLLAIVS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2800.9,
+    "percentile_rank": 82.51,
+    "is_binder": false
+  },
+  {
+    "pos": 4,
+    "length": 9,
+    "peptide": "IVLLLAIVS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2430.2,
+    "percentile_rank": 79.6,
+    "is_binder": false
+  },
+  {
+    "pos": 4,
+    "length": 9,
+    "peptide": "IVLLLAIVS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 50.9,
+    "percentile_rank": 0.38,
+    "is_binder": true
+  },
+  {
+    "pos": 5,
+    "length": 9,
+    "peptide": "VLLLAIVSL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 68.2,
+    "percentile_rank": 6.36,
+    "is_binder": true
+  },
+  {
+    "pos": 5,
+    "length": 9,
+    "peptide": "VLLLAIVSL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2303.2,
+    "percentile_rank": 78.5,
+    "is_binder": false
+  },
+  {
+    "pos": 5,
+    "length": 9,
+    "peptide": "VLLLAIVSL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 4370.6,
+    "percentile_rank": 91.63,
+    "is_binder": false
+  },
+  {
+    "pos": 6,
+    "length": 9,
+    "peptide": "LLLAIVSLV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 4823.3,
+    "percentile_rank": 93.65,
+    "is_binder": false
+  },
+  {
+    "pos": 6,
+    "length": 9,
+    "peptide": "LLLAIVSLV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 155.8,
+    "percentile_rank": 23.29,
+    "is_binder": true
+  },
+  {
+    "pos": 6,
+    "length": 9,
+    "peptide": "LLLAIVSLV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 138.9,
+    "percentile_rank": 20.94,
+    "is_binder": true
+  },
+  {
+    "pos": 7,
+    "length": 9,
+    "peptide": "LLAIVSLVK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 752.4,
+    "percentile_rank": 55.57,
+    "is_binder": false
+  },
+  {
+    "pos": 7,
+    "length": 9,
+    "peptide": "LLAIVSLVK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 994.1,
+    "percentile_rank": 61.28,
+    "is_binder": false
+  },
+  {
+    "pos": 7,
+    "length": 9,
+    "peptide": "LLAIVSLVK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 515.8,
+    "percentile_rank": 47.83,
+    "is_binder": false
+  },
+  {
+    "pos": 8,
+    "length": 9,
+    "peptide": "LAIVSLVKS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 912.8,
+    "percentile_rank": 59.53,
+    "is_binder": false
+  },
+  {
+    "pos": 8,
+    "length": 9,
+    "peptide": "LAIVSLVKS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2695.0,
+    "percentile_rank": 81.72,
+    "is_binder": false
+  },
+  {
+    "pos": 8,
+    "length": 9,
+    "peptide": "LAIVSLVKS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 375.8,
+    "percentile_rank": 41.34,
+    "is_binder": true
+  },
+  {
+    "pos": 9,
+    "length": 9,
+    "peptide": "AIVSLVKSD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 125.4,
+    "percentile_rank": 18.85,
+    "is_binder": true
+  },
+  {
+    "pos": 9,
+    "length": 9,
+    "peptide": "AIVSLVKSD",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 565.3,
+    "percentile_rank": 49.71,
+    "is_binder": false
+  },
+  {
+    "pos": 9,
+    "length": 9,
+    "peptide": "AIVSLVKSD",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 3317.6,
+    "percentile_rank": 85.98,
+    "is_binder": false
+  },
+  {
+    "pos": 10,
+    "length": 9,
+    "peptide": "IVSLVKSDQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 412.3,
+    "percentile_rank": 43.24,
+    "is_binder": true
+  },
+  {
+    "pos": 10,
+    "length": 9,
+    "peptide": "IVSLVKSDQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 126.3,
+    "percentile_rank": 18.99,
+    "is_binder": true
+  },
+  {
+    "pos": 10,
+    "length": 9,
+    "peptide": "IVSLVKSDQ",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1913.4,
+    "percentile_rank": 74.7,
+    "is_binder": false
+  },
+  {
+    "pos": 11,
+    "length": 9,
+    "peptide": "VSLVKSDQI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 390.5,
+    "percentile_rank": 42.13,
+    "is_binder": true
+  },
+  {
+    "pos": 11,
+    "length": 9,
+    "peptide": "VSLVKSDQI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1997.4,
+    "percentile_rank": 75.58,
+    "is_binder": false
+  },
+  {
+    "pos": 11,
+    "length": 9,
+    "peptide": "VSLVKSDQI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1098.7,
+    "percentile_rank": 63.33,
+    "is_binder": false
+  },
+  {
+    "pos": 12,
+    "length": 9,
+    "peptide": "SLVKSDQIC",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2564.2,
+    "percentile_rank": 80.7,
+    "is_binder": false
+  },
+  {
+    "pos": 12,
+    "length": 9,
+    "peptide": "SLVKSDQIC",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 300.1,
+    "percentile_rank": 36.73,
+    "is_binder": true
+  },
+  {
+    "pos": 12,
+    "length": 9,
+    "peptide": "SLVKSDQIC",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 5225.1,
+    "percentile_rank": 95.29,
+    "is_binder": false
+  },
+  {
+    "pos": 13,
+    "length": 9,
+    "peptide": "LVKSDQICI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1654.5,
+    "percentile_rank": 71.72,
+    "is_binder": false
+  },
+  {
+    "pos": 13,
+    "length": 9,
+    "peptide": "LVKSDQICI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 271.9,
+    "percentile_rank": 34.71,
+    "is_binder": true
+  },
+  {
+    "pos": 13,
+    "length": 9,
+    "peptide": "LVKSDQICI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 430.6,
+    "percentile_rank": 44.13,
+    "is_binder": true
+  },
+  {
+    "pos": 14,
+    "length": 9,
+    "peptide": "VKSDQICIG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 412.1,
+    "percentile_rank": 43.23,
+    "is_binder": true
+  },
+  {
+    "pos": 14,
+    "length": 9,
+    "peptide": "VKSDQICIG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 59.8,
+    "percentile_rank": 3.67,
+    "is_binder": true
+  },
+  {
+    "pos": 14,
+    "length": 9,
+    "peptide": "VKSDQICIG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 78.0,
+    "percentile_rank": 9.12,
+    "is_binder": true
+  },
+  {
+    "pos": 15,
+    "length": 9,
+    "peptide": "KSDQICIGY",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 581.8,
+    "percentile_rank": 50.3,
+    "is_binder": false
+  },
+  {
+    "pos": 15,
+    "length": 9,
+    "peptide": "KSDQICIGY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 102.7,
+    "percentile_rank": 14.75,
+    "is_binder": true
+  },
+  {
+    "pos": 15,
+    "length": 9,
+    "peptide": "KSDQICIGY",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 217.7,
+    "percentile_rank": 30.15,
+    "is_binder": true
+  },
+  {
+    "pos": 16,
+    "length": 9,
+    "peptide": "SDQICIGYH",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 73.0,
+    "percentile_rank": 7.77,
+    "is_binder": true
+  },
+  {
+    "pos": 16,
+    "length": 9,
+    "peptide": "SDQICIGYH",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 125.1,
+    "percentile_rank": 18.79,
+    "is_binder": true
+  },
+  {
+    "pos": 16,
+    "length": 9,
+    "peptide": "SDQICIGYH",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 421.6,
+    "percentile_rank": 43.7,
+    "is_binder": true
+  },
+  {
+    "pos": 17,
+    "length": 9,
+    "peptide": "DQICIGYHA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1544.5,
+    "percentile_rank": 70.31,
+    "is_binder": false
+  },
+  {
+    "pos": 17,
+    "length": 9,
+    "peptide": "DQICIGYHA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 5972.5,
+    "percentile_rank": 98.03,
+    "is_binder": false
+  },
+  {
+    "pos": 17,
+    "length": 9,
+    "peptide": "DQICIGYHA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 142.1,
+    "percentile_rank": 21.41,
+    "is_binder": true
+  },
+  {
+    "pos": 18,
+    "length": 9,
+    "peptide": "QICIGYHAN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 102.0,
+    "percentile_rank": 14.61,
+    "is_binder": true
+  },
+  {
+    "pos": 18,
+    "length": 9,
+    "peptide": "QICIGYHAN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 264.1,
+    "percentile_rank": 34.11,
+    "is_binder": true
+  },
+  {
+    "pos": 18,
+    "length": 9,
+    "peptide": "QICIGYHAN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 55.9,
+    "percentile_rank": 2.27,
+    "is_binder": true
+  },
+  {
+    "pos": 19,
+    "length": 9,
+    "peptide": "ICIGYHANN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 259.9,
+    "percentile_rank": 33.78,
+    "is_binder": true
+  },
+  {
+    "pos": 19,
+    "length": 9,
+    "peptide": "ICIGYHANN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 106.6,
+    "percentile_rank": 15.51,
+    "is_binder": true
+  },
+  {
+    "pos": 19,
+    "length": 9,
+    "peptide": "ICIGYHANN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 659.9,
+    "percentile_rank": 52.88,
+    "is_binder": false
+  },
+  {
+    "pos": 20,
+    "length": 9,
+    "peptide": "CIGYHANNS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 112.3,
+    "percentile_rank": 16.59,
+    "is_binder": true
+  },
+  {
+    "pos": 20,
+    "length": 9,
+    "peptide": "CIGYHANNS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 371.4,
+    "percentile_rank": 41.1,
+    "is_binder": true
+  },
+  {
+    "pos": 20,
+    "length": 9,
+    "peptide": "CIGYHANNS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 197.3,
+    "percentile_rank": 28.13,
+    "is_binder": true
+  },
+  {
+    "pos": 21,
+    "length": 9,
+    "peptide": "IGYHANNST",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1732.1,
+    "percentile_rank": 72.66,
+    "is_binder": false
+  },
+  {
+    "pos": 21,
+    "length": 9,
+    "peptide": "IGYHANNST",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 76.7,
+    "percentile_rank": 8.78,
+    "is_binder": true
+  },
+  {
+    "pos": 21,
+    "length": 9,
+    "peptide": "IGYHANNST",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 3023.9,
+    "percentile_rank": 84.08,
+    "is_binder": false
+  },
+  {
+    "pos": 22,
+    "length": 9,
+    "peptide": "GYHANNSTE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2210.7,
+    "percentile_rank": 77.66,
+    "is_binder": false
+  },
+  {
+    "pos": 22,
+    "length": 9,
+    "peptide": "GYHANNSTE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1051.5,
+    "percentile_rank": 62.43,
+    "is_binder": false
+  },
+  {
+    "pos": 22,
+    "length": 9,
+    "peptide": "GYHANNSTE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 248.3,
+    "percentile_rank": 32.85,
+    "is_binder": true
+  },
+  {
+    "pos": 23,
+    "length": 9,
+    "peptide": "YHANNSTEQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 802.1,
+    "percentile_rank": 56.88,
+    "is_binder": false
+  },
+  {
+    "pos": 23,
+    "length": 9,
+    "peptide": "YHANNSTEQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 4152.4,
+    "percentile_rank": 90.58,
+    "is_binder": false
+  },
+  {
+    "pos": 23,
+    "length": 9,
+    "peptide": "YHANNSTEQ",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 480.8,
+    "percentile_rank": 46.39,
+    "is_binder": true
+  },
+  {
+    "pos": 24,
+    "length": 9,
+    "peptide": "HANNSTEQV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1018.2,
+    "percentile_rank": 61.77,
+    "is_binder": false
+  },
+  {
+    "pos": 24,
+    "length": 9,
+    "peptide": "HANNSTEQV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 935.8,
+    "percentile_rank": 60.04,
+    "is_binder": false
+  },
+  {
+    "pos": 24,
+    "length": 9,
+    "peptide": "HANNSTEQV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 3522.8,
+    "percentile_rank": 87.21,
+    "is_binder": false
+  },
+  {
+    "pos": 25,
+    "length": 9,
+    "peptide": "ANNSTEQVD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 430.0,
+    "percentile_rank": 44.1,
+    "is_binder": true
+  },
+  {
+    "pos": 25,
+    "length": 9,
+    "peptide": "ANNSTEQVD",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 255.8,
+    "percentile_rank": 33.46,
+    "is_binder": true
+  },
+  {
+    "pos": 25,
+    "length": 9,
+    "peptide": "ANNSTEQVD",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 347.4,
+    "percentile_rank": 39.73,
+    "is_binder": true
+  },
+  {
+    "pos": 26,
+    "length": 9,
+    "peptide": "NNSTEQVDT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 194.6,
+    "percentile_rank": 27.85,
+    "is_binder": true
+  },
+  {
+    "pos": 26,
+    "length": 9,
+    "peptide": "NNSTEQVDT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 176.5,
+    "percentile_rank": 25.85,
+    "is_binder": true
+  },
+  {
+    "pos": 26,
+    "length": 9,
+    "peptide": "NNSTEQVDT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 4461.1,
+    "percentile_rank": 92.05,
+    "is_binder": false
+  },
+  {
+    "pos": 27,
+    "length": 9,
+    "peptide": "NSTEQVDTI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 62.5,
+    "percentile_rank": 4.57,
+    "is_binder": true
+  },
+  {
+    "pos": 27,
+    "length": 9,
+    "peptide": "NSTEQVDTI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 808.4,
+    "percentile_rank": 57.04,
+    "is_binder": false
+  },
+  {
+    "pos": 27,
+    "length": 9,
+    "peptide": "NSTEQVDTI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 6057.6,
+    "percentile_rank": 98.32,
+    "is_binder": false
+  },
+  {
+    "pos": 28,
+    "length": 9,
+    "peptide": "STEQVDTIM",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2251.0,
+    "percentile_rank": 78.03,
+    "is_binder": false
+  },
+  {
+    "pos": 28,
+    "length": 9,
+    "peptide": "STEQVDTIM",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1574.2,
+    "percentile_rank": 70.7,
+    "is_binder": false
+  },
+  {
+    "pos": 28,
+    "length": 9,
+    "peptide": "STEQVDTIM",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 132.0,
+    "percentile_rank": 19.89,
+    "is_binder": true
+  },
+  {
+    "pos": 29,
+    "length": 9,
+    "peptide": "TEQVDTIME",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 128.3,
+    "percentile_rank": 19.32,
+    "is_binder": true
+  },
+  {
+    "pos": 29,
+    "length": 9,
+    "peptide": "TEQVDTIME",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 3595.7,
+    "percentile_rank": 87.63,
+    "is_binder": false
+  },
+  {
+    "pos": 29,
+    "length": 9,
+    "peptide": "TEQVDTIME",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2331.5,
+    "percentile_rank": 78.75,
+    "is_binder": false
+  },
+  {
+    "pos": 30,
+    "length": 9,
+    "peptide": "EQVDTIMEK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 547.4,
+    "percentile_rank": 49.05,
+    "is_binder": false
+  },
+  {
+    "pos": 30,
+    "length": 9,
+    "peptide": "EQVDTIMEK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 65.4,
+    "percentile_rank": 5.49,
+    "is_binder": true
+  },
+  {
+    "pos": 30,
+    "length": 9,
+    "peptide": "EQVDTIMEK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2555.4,
+    "percentile_rank": 80.63,
+    "is_binder": false
+  },
+  {
+    "pos": 31,
+    "length": 9,
+    "peptide": "QVDTIMEKN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 398.6,
+    "percentile_rank": 42.55,
+    "is_binder": true
+  },
+  {
+    "pos": 31,
+    "length": 9,
+    "peptide": "QVDTIMEKN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1241.3,
+    "percentile_rank": 65.83,
+    "is_binder": false
+  },
+  {
+    "pos": 31,
+    "length": 9,
+    "peptide": "QVDTIMEKN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 470.6,
+    "percentile_rank": 45.95,
+    "is_binder": true
+  },
+  {
+    "pos": 32,
+    "length": 9,
+    "peptide": "VDTIMEKNV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1392.1,
+    "percentile_rank": 68.18,
+    "is_binder": false
+  },
+  {
+    "pos": 32,
+    "length": 9,
+    "peptide": "VDTIMEKNV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1817.9,
+    "percentile_rank": 73.65,
+    "is_binder": false
+  },
+  {
+    "pos": 32,
+    "length": 9,
+    "peptide": "VDTIMEKNV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 5000.7,
+    "percentile_rank": 94.39,
+    "is_binder": false
+  },
+  {
+    "pos": 33,
+    "length": 9,
+    "peptide": "DTIMEKNVT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 344.4,
+    "percentile_rank": 39.55,
+    "is_binder": true
+  },
+  {
+    "pos": 33,
+    "length": 9,
+    "peptide": "DTIMEKNVT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 88.9,
+    "percentile_rank": 11.8,
+    "is_binder": true
+  },
+  {
+    "pos": 33,
+    "length": 9,
+    "peptide": "DTIMEKNVT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 82.2,
+    "percentile_rank": 10.19,
+    "is_binder": true
+  },
+  {
+    "pos": 34,
+    "length": 9,
+    "peptide": "TIMEKNVTV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1187.4,
+    "percentile_rank": 64.92,
+    "is_binder": false
+  },
+  {
+    "pos": 34,
+    "length": 9,
+    "peptide": "TIMEKNVTV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 435.9,
+    "percentile_rank": 44.38,
+    "is_binder": true
+  },
+  {
+    "pos": 34,
+    "length": 9,
+    "peptide": "TIMEKNVTV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 79.4,
+    "percentile_rank": 9.49,
+    "is_binder": true
+  },
+  {
+    "pos": 35,
+    "length": 9,
+    "peptide": "IMEKNVTVT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 635.9,
+    "percentile_rank": 52.12,
+    "is_binder": false
+  },
+  {
+    "pos": 35,
+    "length": 9,
+    "peptide": "IMEKNVTVT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 4647.8,
+    "percentile_rank": 92.89,
+    "is_binder": false
+  },
+  {
+    "pos": 35,
+    "length": 9,
+    "peptide": "IMEKNVTVT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 58.6,
+    "percentile_rank": 3.24,
+    "is_binder": true
+  },
+  {
+    "pos": 36,
+    "length": 9,
+    "peptide": "MEKNVTVTH",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 3253.5,
+    "percentile_rank": 85.58,
+    "is_binder": false
+  },
+  {
+    "pos": 36,
+    "length": 9,
+    "peptide": "MEKNVTVTH",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 5286.7,
+    "percentile_rank": 95.53,
+    "is_binder": false
+  },
+  {
+    "pos": 36,
+    "length": 9,
+    "peptide": "MEKNVTVTH",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 5575.5,
+    "percentile_rank": 96.62,
+    "is_binder": false
+  },
+  {
+    "pos": 37,
+    "length": 9,
+    "peptide": "EKNVTVTHA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 326.8,
+    "percentile_rank": 38.48,
+    "is_binder": true
+  },
+  {
+    "pos": 37,
+    "length": 9,
+    "peptide": "EKNVTVTHA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 4232.1,
+    "percentile_rank": 90.97,
+    "is_binder": false
+  },
+  {
+    "pos": 37,
+    "length": 9,
+    "peptide": "EKNVTVTHA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1384.6,
+    "percentile_rank": 68.07,
+    "is_binder": false
+  },
+  {
+    "pos": 38,
+    "length": 9,
+    "peptide": "KNVTVTHAQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 252.4,
+    "percentile_rank": 33.18,
+    "is_binder": true
+  },
+  {
+    "pos": 38,
+    "length": 9,
+    "peptide": "KNVTVTHAQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 704.1,
+    "percentile_rank": 54.21,
+    "is_binder": false
+  },
+  {
+    "pos": 38,
+    "length": 9,
+    "peptide": "KNVTVTHAQ",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 54.1,
+    "percentile_rank": 1.62,
+    "is_binder": true
+  },
+  {
+    "pos": 39,
+    "length": 9,
+    "peptide": "NVTVTHAQD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 147.6,
+    "percentile_rank": 22.19,
+    "is_binder": true
+  },
+  {
+    "pos": 39,
+    "length": 9,
+    "peptide": "NVTVTHAQD",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 409.9,
+    "percentile_rank": 43.12,
+    "is_binder": true
+  },
+  {
+    "pos": 39,
+    "length": 9,
+    "peptide": "NVTVTHAQD",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 613.6,
+    "percentile_rank": 51.39,
+    "is_binder": false
+  },
+  {
+    "pos": 40,
+    "length": 9,
+    "peptide": "VTVTHAQDI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2378.6,
+    "percentile_rank": 79.16,
+    "is_binder": false
+  },
+  {
+    "pos": 40,
+    "length": 9,
+    "peptide": "VTVTHAQDI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 858.4,
+    "percentile_rank": 58.27,
+    "is_binder": false
+  },
+  {
+    "pos": 40,
+    "length": 9,
+    "peptide": "VTVTHAQDI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 479.6,
+    "percentile_rank": 46.34,
+    "is_binder": true
+  },
+  {
+    "pos": 41,
+    "length": 9,
+    "peptide": "TVTHAQDIL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 449.5,
+    "percentile_rank": 45.01,
+    "is_binder": true
+  },
+  {
+    "pos": 41,
+    "length": 9,
+    "peptide": "TVTHAQDIL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 354.8,
+    "percentile_rank": 40.16,
+    "is_binder": true
+  },
+  {
+    "pos": 41,
+    "length": 9,
+    "peptide": "TVTHAQDIL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1860.0,
+    "percentile_rank": 74.12,
+    "is_binder": false
+  },
+  {
+    "pos": 42,
+    "length": 9,
+    "peptide": "VTHAQDILE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 3364.9,
+    "percentile_rank": 86.27,
+    "is_binder": false
+  },
+  {
+    "pos": 42,
+    "length": 9,
+    "peptide": "VTHAQDILE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 209.1,
+    "percentile_rank": 29.33,
+    "is_binder": true
+  },
+  {
+    "pos": 42,
+    "length": 9,
+    "peptide": "VTHAQDILE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1013.7,
+    "percentile_rank": 61.68,
+    "is_binder": false
+  },
+  {
+    "pos": 43,
+    "length": 9,
+    "peptide": "THAQDILEK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 448.2,
+    "percentile_rank": 44.95,
+    "is_binder": true
+  },
+  {
+    "pos": 43,
+    "length": 9,
+    "peptide": "THAQDILEK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 109.7,
+    "percentile_rank": 16.1,
+    "is_binder": true
+  },
+  {
+    "pos": 43,
+    "length": 9,
+    "peptide": "THAQDILEK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1508.8,
+    "percentile_rank": 69.83,
+    "is_binder": false
+  },
+  {
+    "pos": 44,
+    "length": 9,
+    "peptide": "HAQDILEKT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 176.6,
+    "percentile_rank": 25.86,
+    "is_binder": true
+  },
+  {
+    "pos": 44,
+    "length": 9,
+    "peptide": "HAQDILEKT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 62.2,
+    "percentile_rank": 4.47,
+    "is_binder": true
+  },
+  {
+    "pos": 44,
+    "length": 9,
+    "peptide": "HAQDILEKT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 65.3,
+    "percentile_rank": 5.48,
+    "is_binder": true
+  },
+  {
+    "pos": 45,
+    "length": 9,
+    "peptide": "AQDILEKTH",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2114.7,
+    "percentile_rank": 76.75,
+    "is_binder": false
+  },
+  {
+    "pos": 45,
+    "length": 9,
+    "peptide": "AQDILEKTH",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 178.2,
+    "percentile_rank": 26.05,
+    "is_binder": true
+  },
+  {
+    "pos": 45,
+    "length": 9,
+    "peptide": "AQDILEKTH",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 712.1,
+    "percentile_rank": 54.44,
+    "is_binder": false
+  },
+  {
+    "pos": 46,
+    "length": 9,
+    "peptide": "QDILEKTHN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 331.2,
+    "percentile_rank": 38.75,
+    "is_binder": true
+  },
+  {
+    "pos": 46,
+    "length": 9,
+    "peptide": "QDILEKTHN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 195.9,
+    "percentile_rank": 27.99,
+    "is_binder": true
+  },
+  {
+    "pos": 46,
+    "length": 9,
+    "peptide": "QDILEKTHN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2185.0,
+    "percentile_rank": 77.42,
+    "is_binder": false
+  },
+  {
+    "pos": 47,
+    "length": 9,
+    "peptide": "DILEKTHNG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 277.1,
+    "percentile_rank": 35.1,
+    "is_binder": true
+  },
+  {
+    "pos": 47,
+    "length": 9,
+    "peptide": "DILEKTHNG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 719.0,
+    "percentile_rank": 54.64,
+    "is_binder": false
+  },
+  {
+    "pos": 47,
+    "length": 9,
+    "peptide": "DILEKTHNG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 4753.3,
+    "percentile_rank": 93.35,
+    "is_binder": false
+  },
+  {
+    "pos": 48,
+    "length": 9,
+    "peptide": "ILEKTHNGK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2508.5,
+    "percentile_rank": 80.25,
+    "is_binder": false
+  },
+  {
+    "pos": 48,
+    "length": 9,
+    "peptide": "ILEKTHNGK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 776.3,
+    "percentile_rank": 56.21,
+    "is_binder": false
+  },
+  {
+    "pos": 48,
+    "length": 9,
+    "peptide": "ILEKTHNGK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2490.2,
+    "percentile_rank": 80.1,
+    "is_binder": false
+  },
+  {
+    "pos": 49,
+    "length": 9,
+    "peptide": "LEKTHNGKL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 700.3,
+    "percentile_rank": 54.1,
+    "is_binder": false
+  },
+  {
+    "pos": 49,
+    "length": 9,
+    "peptide": "LEKTHNGKL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 175.7,
+    "percentile_rank": 25.76,
+    "is_binder": true
+  },
+  {
+    "pos": 49,
+    "length": 9,
+    "peptide": "LEKTHNGKL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 415.9,
+    "percentile_rank": 43.42,
+    "is_binder": true
+  },
+  {
+    "pos": 50,
+    "length": 9,
+    "peptide": "EKTHNGKLC",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 590.7,
+    "percentile_rank": 50.61,
+    "is_binder": false
+  },
+  {
+    "pos": 50,
+    "length": 9,
+    "peptide": "EKTHNGKLC",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 130.3,
+    "percentile_rank": 19.63,
+    "is_binder": true
+  },
+  {
+    "pos": 50,
+    "length": 9,
+    "peptide": "EKTHNGKLC",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1225.6,
+    "percentile_rank": 65.57,
+    "is_binder": false
+  },
+  {
+    "pos": 51,
+    "length": 9,
+    "peptide": "KTHNGKLCD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 711.4,
+    "percentile_rank": 54.42,
+    "is_binder": false
+  },
+  {
+    "pos": 51,
+    "length": 9,
+    "peptide": "KTHNGKLCD",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 642.7,
+    "percentile_rank": 52.34,
+    "is_binder": false
+  },
+  {
+    "pos": 51,
+    "length": 9,
+    "peptide": "KTHNGKLCD",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2411.3,
+    "percentile_rank": 79.44,
+    "is_binder": false
+  },
+  {
+    "pos": 52,
+    "length": 9,
+    "peptide": "THNGKLCDL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1216.7,
+    "percentile_rank": 65.42,
+    "is_binder": false
+  },
+  {
+    "pos": 52,
+    "length": 9,
+    "peptide": "THNGKLCDL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 3412.8,
+    "percentile_rank": 86.56,
+    "is_binder": false
+  },
+  {
+    "pos": 52,
+    "length": 9,
+    "peptide": "THNGKLCDL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 120.4,
+    "percentile_rank": 18.02,
+    "is_binder": true
+  },
+  {
+    "pos": 53,
+    "length": 9,
+    "peptide": "HNGKLCDLN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 374.0,
+    "percentile_rank": 41.24,
+    "is_binder": true
+  },
+  {
+    "pos": 53,
+    "length": 9,
+    "peptide": "HNGKLCDLN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1973.1,
+    "percentile_rank": 75.33,
+    "is_binder": false
+  },
+  {
+    "pos": 53,
+    "length": 9,
+    "peptide": "HNGKLCDLN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 691.5,
+    "percentile_rank": 53.84,
+    "is_binder": false
+  },
+  {
+    "pos": 54,
+    "length": 9,
+    "peptide": "NGKLCDLNG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1184.5,
+    "percentile_rank": 64.87,
+    "is_binder": false
+  },
+  {
+    "pos": 54,
+    "length": 9,
+    "peptide": "NGKLCDLNG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1525.8,
+    "percentile_rank": 70.06,
+    "is_binder": false
+  },
+  {
+    "pos": 54,
+    "length": 9,
+    "peptide": "NGKLCDLNG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 83.9,
+    "percentile_rank": 10.6,
+    "is_binder": true
+  },
+  {
+    "pos": 55,
+    "length": 9,
+    "peptide": "GKLCDLNGV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 73.8,
+    "percentile_rank": 7.98,
+    "is_binder": true
+  },
+  {
+    "pos": 55,
+    "length": 9,
+    "peptide": "GKLCDLNGV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 3044.6,
+    "percentile_rank": 84.22,
+    "is_binder": false
+  },
+  {
+    "pos": 55,
+    "length": 9,
+    "peptide": "GKLCDLNGV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 3135.1,
+    "percentile_rank": 84.82,
+    "is_binder": false
+  },
+  {
+    "pos": 56,
+    "length": 9,
+    "peptide": "KLCDLNGVK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1199.0,
+    "percentile_rank": 65.12,
+    "is_binder": false
+  },
+  {
+    "pos": 56,
+    "length": 9,
+    "peptide": "KLCDLNGVK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1091.8,
+    "percentile_rank": 63.2,
+    "is_binder": false
+  },
+  {
+    "pos": 56,
+    "length": 9,
+    "peptide": "KLCDLNGVK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 206.4,
+    "percentile_rank": 29.06,
+    "is_binder": true
+  },
+  {
+    "pos": 57,
+    "length": 9,
+    "peptide": "LCDLNGVKP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1400.9,
+    "percentile_rank": 68.31,
+    "is_binder": false
+  },
+  {
+    "pos": 57,
+    "length": 9,
+    "peptide": "LCDLNGVKP",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 120.2,
+    "percentile_rank": 17.98,
+    "is_binder": true
+  },
+  {
+    "pos": 57,
+    "length": 9,
+    "peptide": "LCDLNGVKP",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 190.7,
+    "percentile_rank": 27.44,
+    "is_binder": true
+  },
+  {
+    "pos": 58,
+    "length": 9,
+    "peptide": "CDLNGVKPL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1350.6,
+    "percentile_rank": 67.56,
+    "is_binder": false
+  },
+  {
+    "pos": 58,
+    "length": 9,
+    "peptide": "CDLNGVKPL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 182.5,
+    "percentile_rank": 26.54,
+    "is_binder": true
+  },
+  {
+    "pos": 58,
+    "length": 9,
+    "peptide": "CDLNGVKPL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 125.7,
+    "percentile_rank": 18.89,
+    "is_binder": true
+  },
+  {
+    "pos": 59,
+    "length": 9,
+    "peptide": "DLNGVKPLI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 90.1,
+    "percentile_rank": 12.07,
+    "is_binder": true
+  },
+  {
+    "pos": 59,
+    "length": 9,
+    "peptide": "DLNGVKPLI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 77.2,
+    "percentile_rank": 8.91,
+    "is_binder": true
+  },
+  {
+    "pos": 59,
+    "length": 9,
+    "peptide": "DLNGVKPLI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2363.5,
+    "percentile_rank": 79.03,
+    "is_binder": false
+  },
+  {
+    "pos": 60,
+    "length": 9,
+    "peptide": "LNGVKPLIL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2842.2,
+    "percentile_rank": 82.81,
+    "is_binder": false
+  },
+  {
+    "pos": 60,
+    "length": 9,
+    "peptide": "LNGVKPLIL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 4279.9,
+    "percentile_rank": 91.2,
+    "is_binder": false
+  },
+  {
+    "pos": 60,
+    "length": 9,
+    "peptide": "LNGVKPLIL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 715.9,
+    "percentile_rank": 54.55,
+    "is_binder": false
+  },
+  {
+    "pos": 61,
+    "length": 9,
+    "peptide": "NGVKPLILK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 711.7,
+    "percentile_rank": 54.43,
+    "is_binder": false
+  },
+  {
+    "pos": 61,
+    "length": 9,
+    "peptide": "NGVKPLILK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 3055.0,
+    "percentile_rank": 84.29,
+    "is_binder": false
+  },
+  {
+    "pos": 61,
+    "length": 9,
+    "peptide": "NGVKPLILK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1656.9,
+    "percentile_rank": 71.75,
+    "is_binder": false
+  },
+  {
+    "pos": 62,
+    "length": 9,
+    "peptide": "GVKPLILKD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 323.3,
+    "percentile_rank": 38.26,
+    "is_binder": true
+  },
+  {
+    "pos": 62,
+    "length": 9,
+    "peptide": "GVKPLILKD",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1153.7,
+    "percentile_rank": 64.33,
+    "is_binder": false
+  },
+  {
+    "pos": 62,
+    "length": 9,
+    "peptide": "GVKPLILKD",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 270.1,
+    "percentile_rank": 34.57,
+    "is_binder": true
+  },
+  {
+    "pos": 63,
+    "length": 9,
+    "peptide": "VKPLILKDC",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 5894.3,
+    "percentile_rank": 97.76,
+    "is_binder": false
+  },
+  {
+    "pos": 63,
+    "length": 9,
+    "peptide": "VKPLILKDC",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1528.0,
+    "percentile_rank": 70.09,
+    "is_binder": false
+  },
+  {
+    "pos": 63,
+    "length": 9,
+    "peptide": "VKPLILKDC",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 57.0,
+    "percentile_rank": 2.67,
+    "is_binder": true
+  },
+  {
+    "pos": 64,
+    "length": 9,
+    "peptide": "KPLILKDCS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 832.0,
+    "percentile_rank": 57.63,
+    "is_binder": false
+  },
+  {
+    "pos": 64,
+    "length": 9,
+    "peptide": "KPLILKDCS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2942.4,
+    "percentile_rank": 83.52,
+    "is_binder": false
+  },
+  {
+    "pos": 64,
+    "length": 9,
+    "peptide": "KPLILKDCS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2118.8,
+    "percentile_rank": 76.79,
+    "is_binder": false
+  },
+  {
+    "pos": 65,
+    "length": 9,
+    "peptide": "PLILKDCSV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1899.5,
+    "percentile_rank": 74.55,
+    "is_binder": false
+  },
+  {
+    "pos": 65,
+    "length": 9,
+    "peptide": "PLILKDCSV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 84.9,
+    "percentile_rank": 10.86,
+    "is_binder": true
+  },
+  {
+    "pos": 65,
+    "length": 9,
+    "peptide": "PLILKDCSV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 96.3,
+    "percentile_rank": 13.43,
+    "is_binder": true
+  },
+  {
+    "pos": 66,
+    "length": 9,
+    "peptide": "LILKDCSVA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 491.7,
+    "percentile_rank": 46.85,
+    "is_binder": true
+  },
+  {
+    "pos": 66,
+    "length": 9,
+    "peptide": "LILKDCSVA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 408.5,
+    "percentile_rank": 43.05,
+    "is_binder": true
+  },
+  {
+    "pos": 66,
+    "length": 9,
+    "peptide": "LILKDCSVA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 207.7,
+    "percentile_rank": 29.19,
+    "is_binder": true
+  },
+  {
+    "pos": 67,
+    "length": 9,
+    "peptide": "ILKDCSVAG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 5663.2,
+    "percentile_rank": 96.94,
+    "is_binder": false
+  },
+  {
+    "pos": 67,
+    "length": 9,
+    "peptide": "ILKDCSVAG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 4261.2,
+    "percentile_rank": 91.11,
+    "is_binder": false
+  },
+  {
+    "pos": 67,
+    "length": 9,
+    "peptide": "ILKDCSVAG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 63.3,
+    "percentile_rank": 4.85,
+    "is_binder": true
+  },
+  {
+    "pos": 68,
+    "length": 9,
+    "peptide": "LKDCSVAGW",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 91.1,
+    "percentile_rank": 12.29,
+    "is_binder": true
+  },
+  {
+    "pos": 68,
+    "length": 9,
+    "peptide": "LKDCSVAGW",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 4448.1,
+    "percentile_rank": 91.99,
+    "is_binder": false
+  },
+  {
+    "pos": 68,
+    "length": 9,
+    "peptide": "LKDCSVAGW",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 401.0,
+    "percentile_rank": 42.67,
+    "is_binder": true
+  },
+  {
+    "pos": 69,
+    "length": 9,
+    "peptide": "KDCSVAGWL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 491.2,
+    "percentile_rank": 46.83,
+    "is_binder": true
+  },
+  {
+    "pos": 69,
+    "length": 9,
+    "peptide": "KDCSVAGWL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 894.7,
+    "percentile_rank": 59.12,
+    "is_binder": false
+  },
+  {
+    "pos": 69,
+    "length": 9,
+    "peptide": "KDCSVAGWL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 3937.3,
+    "percentile_rank": 89.49,
+    "is_binder": false
+  },
+  {
+    "pos": 70,
+    "length": 9,
+    "peptide": "DCSVAGWLL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 5328.1,
+    "percentile_rank": 95.69,
+    "is_binder": false
+  },
+  {
+    "pos": 70,
+    "length": 9,
+    "peptide": "DCSVAGWLL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 313.1,
+    "percentile_rank": 37.6,
+    "is_binder": true
+  },
+  {
+    "pos": 70,
+    "length": 9,
+    "peptide": "DCSVAGWLL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 208.3,
+    "percentile_rank": 29.25,
+    "is_binder": true
+  },
+  {
+    "pos": 71,
+    "length": 9,
+    "peptide": "CSVAGWLLG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1659.3,
+    "percentile_rank": 71.78,
+    "is_binder": false
+  },
+  {
+    "pos": 71,
+    "length": 9,
+    "peptide": "CSVAGWLLG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2364.7,
+    "percentile_rank": 79.04,
+    "is_binder": false
+  },
+  {
+    "pos": 71,
+    "length": 9,
+    "peptide": "CSVAGWLLG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 173.4,
+    "percentile_rank": 25.49,
+    "is_binder": true
+  },
+  {
+    "pos": 72,
+    "length": 9,
+    "peptide": "SVAGWLLGN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 598.5,
+    "percentile_rank": 50.88,
+    "is_binder": false
+  },
+  {
+    "pos": 72,
+    "length": 9,
+    "peptide": "SVAGWLLGN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 85.1,
+    "percentile_rank": 10.89,
+    "is_binder": true
+  },
+  {
+    "pos": 72,
+    "length": 9,
+    "peptide": "SVAGWLLGN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 305.9,
+    "percentile_rank": 37.12,
+    "is_binder": true
+  },
+  {
+    "pos": 73,
+    "length": 9,
+    "peptide": "VAGWLLGNP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 286.6,
+    "percentile_rank": 35.79,
+    "is_binder": true
+  },
+  {
+    "pos": 73,
+    "length": 9,
+    "peptide": "VAGWLLGNP",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 5273.8,
+    "percentile_rank": 95.48,
+    "is_binder": false
+  },
+  {
+    "pos": 73,
+    "length": 9,
+    "peptide": "VAGWLLGNP",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 86.8,
+    "percentile_rank": 11.3,
+    "is_binder": true
+  },
+  {
+    "pos": 74,
+    "length": 9,
+    "peptide": "AGWLLGNPM",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 163.6,
+    "percentile_rank": 24.29,
+    "is_binder": true
+  },
+  {
+    "pos": 74,
+    "length": 9,
+    "peptide": "AGWLLGNPM",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2492.6,
+    "percentile_rank": 80.12,
+    "is_binder": false
+  },
+  {
+    "pos": 74,
+    "length": 9,
+    "peptide": "AGWLLGNPM",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 70.4,
+    "percentile_rank": 7.0,
+    "is_binder": true
+  },
+  {
+    "pos": 75,
+    "length": 9,
+    "peptide": "GWLLGNPMC",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1986.7,
+    "percentile_rank": 75.47,
+    "is_binder": false
+  },
+  {
+    "pos": 75,
+    "length": 9,
+    "peptide": "GWLLGNPMC",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 614.5,
+    "percentile_rank": 51.42,
+    "is_binder": false
+  },
+  {
+    "pos": 75,
+    "length": 9,
+    "peptide": "GWLLGNPMC",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 787.0,
+    "percentile_rank": 56.49,
+    "is_binder": false
+  },
+  {
+    "pos": 76,
+    "length": 9,
+    "peptide": "WLLGNPMCD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 114.4,
+    "percentile_rank": 16.97,
+    "is_binder": true
+  },
+  {
+    "pos": 76,
+    "length": 9,
+    "peptide": "WLLGNPMCD",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 169.6,
+    "percentile_rank": 25.03,
+    "is_binder": true
+  },
+  {
+    "pos": 76,
+    "length": 9,
+    "peptide": "WLLGNPMCD",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2593.1,
+    "percentile_rank": 80.93,
+    "is_binder": false
+  },
+  {
+    "pos": 77,
+    "length": 9,
+    "peptide": "LLGNPMCDE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 126.2,
+    "percentile_rank": 18.98,
+    "is_binder": true
+  },
+  {
+    "pos": 77,
+    "length": 9,
+    "peptide": "LLGNPMCDE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1152.5,
+    "percentile_rank": 64.31,
+    "is_binder": false
+  },
+  {
+    "pos": 77,
+    "length": 9,
+    "peptide": "LLGNPMCDE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 254.0,
+    "percentile_rank": 33.31,
+    "is_binder": true
+  },
+  {
+    "pos": 78,
+    "length": 9,
+    "peptide": "LGNPMCDEF",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 705.8,
+    "percentile_rank": 54.26,
+    "is_binder": false
+  },
+  {
+    "pos": 78,
+    "length": 9,
+    "peptide": "LGNPMCDEF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 302.9,
+    "percentile_rank": 36.92,
+    "is_binder": true
+  },
+  {
+    "pos": 78,
+    "length": 9,
+    "peptide": "LGNPMCDEF",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1176.4,
+    "percentile_rank": 64.73,
+    "is_binder": false
+  },
+  {
+    "pos": 79,
+    "length": 9,
+    "peptide": "GNPMCDEFI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 58.2,
+    "percentile_rank": 3.11,
+    "is_binder": true
+  },
+  {
+    "pos": 79,
+    "length": 9,
+    "peptide": "GNPMCDEFI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 91.3,
+    "percentile_rank": 12.34,
+    "is_binder": true
+  },
+  {
+    "pos": 79,
+    "length": 9,
+    "peptide": "GNPMCDEFI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 5713.1,
+    "percentile_rank": 97.12,
+    "is_binder": false
+  },
+  {
+    "pos": 80,
+    "length": 9,
+    "peptide": "NPMCDEFIR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 432.9,
+    "percentile_rank": 44.24,
+    "is_binder": true
+  },
+  {
+    "pos": 80,
+    "length": 9,
+    "peptide": "NPMCDEFIR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 4923.2,
+    "percentile_rank": 94.07,
+    "is_binder": false
+  },
+  {
+    "pos": 80,
+    "length": 9,
+    "peptide": "NPMCDEFIR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 493.4,
+    "percentile_rank": 46.92,
+    "is_binder": true
+  },
+  {
+    "pos": 81,
+    "length": 9,
+    "peptide": "PMCDEFIRV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 103.7,
+    "percentile_rank": 14.96,
+    "is_binder": true
+  },
+  {
+    "pos": 81,
+    "length": 9,
+    "peptide": "PMCDEFIRV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 252.5,
+    "percentile_rank": 33.19,
+    "is_binder": true
+  },
+  {
+    "pos": 81,
+    "length": 9,
+    "peptide": "PMCDEFIRV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 196.9,
+    "percentile_rank": 28.09,
+    "is_binder": true
+  },
+  {
+    "pos": 82,
+    "length": 9,
+    "peptide": "MCDEFIRVP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 4830.4,
+    "percentile_rank": 93.68,
+    "is_binder": false
+  },
+  {
+    "pos": 82,
+    "length": 9,
+    "peptide": "MCDEFIRVP",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 929.4,
+    "percentile_rank": 59.9,
+    "is_binder": false
+  },
+  {
+    "pos": 82,
+    "length": 9,
+    "peptide": "MCDEFIRVP",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 265.6,
+    "percentile_rank": 34.23,
+    "is_binder": true
+  },
+  {
+    "pos": 83,
+    "length": 9,
+    "peptide": "CDEFIRVPE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 174.9,
+    "percentile_rank": 25.66,
+    "is_binder": true
+  },
+  {
+    "pos": 83,
+    "length": 9,
+    "peptide": "CDEFIRVPE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 157.1,
+    "percentile_rank": 23.46,
+    "is_binder": true
+  },
+  {
+    "pos": 83,
+    "length": 9,
+    "peptide": "CDEFIRVPE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 108.2,
+    "percentile_rank": 15.82,
+    "is_binder": true
+  },
+  {
+    "pos": 84,
+    "length": 9,
+    "peptide": "DEFIRVPEW",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 6326.5,
+    "percentile_rank": 99.21,
+    "is_binder": false
+  },
+  {
+    "pos": 84,
+    "length": 9,
+    "peptide": "DEFIRVPEW",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 264.5,
+    "percentile_rank": 34.14,
+    "is_binder": true
+  },
+  {
+    "pos": 84,
+    "length": 9,
+    "peptide": "DEFIRVPEW",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 481.7,
+    "percentile_rank": 46.43,
+    "is_binder": true
+  },
+  {
+    "pos": 85,
+    "length": 9,
+    "peptide": "EFIRVPEWS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 51.6,
+    "percentile_rank": 0.64,
+    "is_binder": true
+  },
+  {
+    "pos": 85,
+    "length": 9,
+    "peptide": "EFIRVPEWS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 85.5,
+    "percentile_rank": 10.99,
+    "is_binder": true
+  },
+  {
+    "pos": 85,
+    "length": 9,
+    "peptide": "EFIRVPEWS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1942.6,
+    "percentile_rank": 75.01,
+    "is_binder": false
+  },
+  {
+    "pos": 86,
+    "length": 9,
+    "peptide": "FIRVPEWSY",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2484.1,
+    "percentile_rank": 80.05,
+    "is_binder": false
+  },
+  {
+    "pos": 86,
+    "length": 9,
+    "peptide": "FIRVPEWSY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 774.4,
+    "percentile_rank": 56.16,
+    "is_binder": false
+  },
+  {
+    "pos": 86,
+    "length": 9,
+    "peptide": "FIRVPEWSY",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 810.3,
+    "percentile_rank": 57.09,
+    "is_binder": false
+  },
+  {
+    "pos": 87,
+    "length": 9,
+    "peptide": "IRVPEWSYI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 448.6,
+    "percentile_rank": 44.97,
+    "is_binder": true
+  },
+  {
+    "pos": 87,
+    "length": 9,
+    "peptide": "IRVPEWSYI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 821.1,
+    "percentile_rank": 57.36,
+    "is_binder": false
+  },
+  {
+    "pos": 87,
+    "length": 9,
+    "peptide": "IRVPEWSYI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 394.2,
+    "percentile_rank": 42.32,
+    "is_binder": true
+  },
+  {
+    "pos": 88,
+    "length": 9,
+    "peptide": "RVPEWSYIV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2070.8,
+    "percentile_rank": 76.32,
+    "is_binder": false
+  },
+  {
+    "pos": 88,
+    "length": 9,
+    "peptide": "RVPEWSYIV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1742.3,
+    "percentile_rank": 72.78,
+    "is_binder": false
+  },
+  {
+    "pos": 88,
+    "length": 9,
+    "peptide": "RVPEWSYIV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 86.6,
+    "percentile_rank": 11.25,
+    "is_binder": true
+  },
+  {
+    "pos": 89,
+    "length": 9,
+    "peptide": "VPEWSYIVE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 5885.7,
+    "percentile_rank": 97.73,
+    "is_binder": false
+  },
+  {
+    "pos": 89,
+    "length": 9,
+    "peptide": "VPEWSYIVE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2275.3,
+    "percentile_rank": 78.25,
+    "is_binder": false
+  },
+  {
+    "pos": 89,
+    "length": 9,
+    "peptide": "VPEWSYIVE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 253.2,
+    "percentile_rank": 33.25,
+    "is_binder": true
+  },
+  {
+    "pos": 90,
+    "length": 9,
+    "peptide": "PEWSYIVER",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 210.8,
+    "percentile_rank": 29.49,
+    "is_binder": true
+  },
+  {
+    "pos": 90,
+    "length": 9,
+    "peptide": "PEWSYIVER",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1439.7,
+    "percentile_rank": 68.87,
+    "is_binder": false
+  },
+  {
+    "pos": 90,
+    "length": 9,
+    "peptide": "PEWSYIVER",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 294.0,
+    "percentile_rank": 36.31,
+    "is_binder": true
+  },
+  {
+    "pos": 91,
+    "length": 9,
+    "peptide": "EWSYIVERA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 389.6,
+    "percentile_rank": 42.08,
+    "is_binder": true
+  },
+  {
+    "pos": 91,
+    "length": 9,
+    "peptide": "EWSYIVERA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2176.5,
+    "percentile_rank": 77.34,
+    "is_binder": false
+  },
+  {
+    "pos": 91,
+    "length": 9,
+    "peptide": "EWSYIVERA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 291.0,
+    "percentile_rank": 36.1,
+    "is_binder": true
+  },
+  {
+    "pos": 92,
+    "length": 9,
+    "peptide": "WSYIVERAN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 6025.2,
+    "percentile_rank": 98.21,
+    "is_binder": false
+  },
+  {
+    "pos": 92,
+    "length": 9,
+    "peptide": "WSYIVERAN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2945.3,
+    "percentile_rank": 83.54,
+    "is_binder": false
+  },
+  {
+    "pos": 92,
+    "length": 9,
+    "peptide": "WSYIVERAN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2984.3,
+    "percentile_rank": 83.81,
+    "is_binder": false
+  },
+  {
+    "pos": 93,
+    "length": 9,
+    "peptide": "SYIVERANP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 535.3,
+    "percentile_rank": 48.59,
+    "is_binder": false
+  },
+  {
+    "pos": 93,
+    "length": 9,
+    "peptide": "SYIVERANP",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 285.9,
+    "percentile_rank": 35.74,
+    "is_binder": true
+  },
+  {
+    "pos": 93,
+    "length": 9,
+    "peptide": "SYIVERANP",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1026.2,
+    "percentile_rank": 61.93,
+    "is_binder": false
+  },
+  {
+    "pos": 94,
+    "length": 9,
+    "peptide": "YIVERANPA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 438.2,
+    "percentile_rank": 44.49,
+    "is_binder": true
+  },
+  {
+    "pos": 94,
+    "length": 9,
+    "peptide": "YIVERANPA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 142.7,
+    "percentile_rank": 21.49,
+    "is_binder": true
+  },
+  {
+    "pos": 94,
+    "length": 9,
+    "peptide": "YIVERANPA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 214.6,
+    "percentile_rank": 29.86,
+    "is_binder": true
+  },
+  {
+    "pos": 95,
+    "length": 9,
+    "peptide": "IVERANPAN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 401.8,
+    "percentile_rank": 42.71,
+    "is_binder": true
+  },
+  {
+    "pos": 95,
+    "length": 9,
+    "peptide": "IVERANPAN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1546.8,
+    "percentile_rank": 70.34,
+    "is_binder": false
+  },
+  {
+    "pos": 95,
+    "length": 9,
+    "peptide": "IVERANPAN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 280.1,
+    "percentile_rank": 35.32,
+    "is_binder": true
+  },
+  {
+    "pos": 96,
+    "length": 9,
+    "peptide": "VERANPAND",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 4498.3,
+    "percentile_rank": 92.22,
+    "is_binder": false
+  },
+  {
+    "pos": 96,
+    "length": 9,
+    "peptide": "VERANPAND",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1357.2,
+    "percentile_rank": 67.66,
+    "is_binder": false
+  },
+  {
+    "pos": 96,
+    "length": 9,
+    "peptide": "VERANPAND",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 117.9,
+    "percentile_rank": 17.59,
+    "is_binder": true
+  },
+  {
+    "pos": 97,
+    "length": 9,
+    "peptide": "ERANPANDL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 68.2,
+    "percentile_rank": 6.36,
+    "is_binder": true
+  },
+  {
+    "pos": 97,
+    "length": 9,
+    "peptide": "ERANPANDL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 54.4,
+    "percentile_rank": 1.73,
+    "is_binder": true
+  },
+  {
+    "pos": 97,
+    "length": 9,
+    "peptide": "ERANPANDL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 220.2,
+    "percentile_rank": 30.39,
+    "is_binder": true
+  },
+  {
+    "pos": 98,
+    "length": 9,
+    "peptide": "RANPANDLC",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 243.5,
+    "percentile_rank": 32.45,
+    "is_binder": true
+  },
+  {
+    "pos": 98,
+    "length": 9,
+    "peptide": "RANPANDLC",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1618.6,
+    "percentile_rank": 71.27,
+    "is_binder": false
+  },
+  {
+    "pos": 98,
+    "length": 9,
+    "peptide": "RANPANDLC",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 563.9,
+    "percentile_rank": 49.66,
+    "is_binder": false
+  },
+  {
+    "pos": 99,
+    "length": 9,
+    "peptide": "ANPANDLCY",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 703.1,
+    "percentile_rank": 54.18,
+    "is_binder": false
+  },
+  {
+    "pos": 99,
+    "length": 9,
+    "peptide": "ANPANDLCY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2026.8,
+    "percentile_rank": 75.88,
+    "is_binder": false
+  },
+  {
+    "pos": 99,
+    "length": 9,
+    "peptide": "ANPANDLCY",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 111.8,
+    "percentile_rank": 16.5,
+    "is_binder": true
+  },
+  {
+    "pos": 100,
+    "length": 9,
+    "peptide": "NPANDLCYP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 166.1,
+    "percentile_rank": 24.61,
+    "is_binder": true
+  },
+  {
+    "pos": 100,
+    "length": 9,
+    "peptide": "NPANDLCYP",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 722.2,
+    "percentile_rank": 54.73,
+    "is_binder": false
+  },
+  {
+    "pos": 100,
+    "length": 9,
+    "peptide": "NPANDLCYP",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 161.3,
+    "percentile_rank": 24.01,
+    "is_binder": true
+  },
+  {
+    "pos": 101,
+    "length": 9,
+    "peptide": "PANDLCYPG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1474.6,
+    "percentile_rank": 69.36,
+    "is_binder": false
+  },
+  {
+    "pos": 101,
+    "length": 9,
+    "peptide": "PANDLCYPG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 113.5,
+    "percentile_rank": 16.8,
+    "is_binder": true
+  },
+  {
+    "pos": 101,
+    "length": 9,
+    "peptide": "PANDLCYPG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 4966.6,
+    "percentile_rank": 94.25,
+    "is_binder": false
+  },
+  {
+    "pos": 102,
+    "length": 9,
+    "peptide": "ANDLCYPGS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 359.5,
+    "percentile_rank": 40.43,
+    "is_binder": true
+  },
+  {
+    "pos": 102,
+    "length": 9,
+    "peptide": "ANDLCYPGS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 5502.5,
+    "percentile_rank": 96.35,
+    "is_binder": false
+  },
+  {
+    "pos": 102,
+    "length": 9,
+    "peptide": "ANDLCYPGS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 4132.2,
+    "percentile_rank": 90.48,
+    "is_binder": false
+  },
+  {
+    "pos": 103,
+    "length": 9,
+    "peptide": "NDLCYPGSL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 699.3,
+    "percentile_rank": 54.07,
+    "is_binder": false
+  },
+  {
+    "pos": 103,
+    "length": 9,
+    "peptide": "NDLCYPGSL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 113.7,
+    "percentile_rank": 16.84,
+    "is_binder": true
+  },
+  {
+    "pos": 103,
+    "length": 9,
+    "peptide": "NDLCYPGSL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 3964.3,
+    "percentile_rank": 89.63,
+    "is_binder": false
+  },
+  {
+    "pos": 104,
+    "length": 9,
+    "peptide": "DLCYPGSLN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 474.5,
+    "percentile_rank": 46.12,
+    "is_binder": true
+  },
+  {
+    "pos": 104,
+    "length": 9,
+    "peptide": "DLCYPGSLN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 3495.4,
+    "percentile_rank": 87.05,
+    "is_binder": false
+  },
+  {
+    "pos": 104,
+    "length": 9,
+    "peptide": "DLCYPGSLN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 566.4,
+    "percentile_rank": 49.75,
+    "is_binder": false
+  },
+  {
+    "pos": 105,
+    "length": 9,
+    "peptide": "LCYPGSLND",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 261.5,
+    "percentile_rank": 33.91,
+    "is_binder": true
+  },
+  {
+    "pos": 105,
+    "length": 9,
+    "peptide": "LCYPGSLND",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 50.6,
+    "percentile_rank": 0.25,
+    "is_binder": true
+  },
+  {
+    "pos": 105,
+    "length": 9,
+    "peptide": "LCYPGSLND",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 325.1,
+    "percentile_rank": 38.37,
+    "is_binder": true
+  },
+  {
+    "pos": 106,
+    "length": 9,
+    "peptide": "CYPGSLNDY",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 75.6,
+    "percentile_rank": 8.48,
+    "is_binder": true
+  },
+  {
+    "pos": 106,
+    "length": 9,
+    "peptide": "CYPGSLNDY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1554.3,
+    "percentile_rank": 70.44,
+    "is_binder": false
+  },
+  {
+    "pos": 106,
+    "length": 9,
+    "peptide": "CYPGSLNDY",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 5800.2,
+    "percentile_rank": 97.43,
+    "is_binder": false
+  },
+  {
+    "pos": 107,
+    "length": 9,
+    "peptide": "YPGSLNDYE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 125.7,
+    "percentile_rank": 18.89,
+    "is_binder": true
+  },
+  {
+    "pos": 107,
+    "length": 9,
+    "peptide": "YPGSLNDYE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 155.8,
+    "percentile_rank": 23.3,
+    "is_binder": true
+  },
+  {
+    "pos": 107,
+    "length": 9,
+    "peptide": "YPGSLNDYE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 99.3,
+    "percentile_rank": 14.06,
+    "is_binder": true
+  },
+  {
+    "pos": 108,
+    "length": 9,
+    "peptide": "PGSLNDYEE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 447.5,
+    "percentile_rank": 44.92,
+    "is_binder": true
+  },
+  {
+    "pos": 108,
+    "length": 9,
+    "peptide": "PGSLNDYEE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 51.7,
+    "percentile_rank": 0.68,
+    "is_binder": true
+  },
+  {
+    "pos": 108,
+    "length": 9,
+    "peptide": "PGSLNDYEE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 234.2,
+    "percentile_rank": 31.65,
+    "is_binder": true
+  },
+  {
+    "pos": 109,
+    "length": 9,
+    "peptide": "GSLNDYEEL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 454.1,
+    "percentile_rank": 45.22,
+    "is_binder": true
+  },
+  {
+    "pos": 109,
+    "length": 9,
+    "peptide": "GSLNDYEEL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 704.1,
+    "percentile_rank": 54.21,
+    "is_binder": false
+  },
+  {
+    "pos": 109,
+    "length": 9,
+    "peptide": "GSLNDYEEL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 362.1,
+    "percentile_rank": 40.58,
+    "is_binder": true
+  },
+  {
+    "pos": 110,
+    "length": 9,
+    "peptide": "SLNDYEELK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1108.4,
+    "percentile_rank": 63.51,
+    "is_binder": false
+  },
+  {
+    "pos": 110,
+    "length": 9,
+    "peptide": "SLNDYEELK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2145.9,
+    "percentile_rank": 77.05,
+    "is_binder": false
+  },
+  {
+    "pos": 110,
+    "length": 9,
+    "peptide": "SLNDYEELK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 931.7,
+    "percentile_rank": 59.95,
+    "is_binder": false
+  },
+  {
+    "pos": 111,
+    "length": 9,
+    "peptide": "LNDYEELKH",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2121.9,
+    "percentile_rank": 76.82,
+    "is_binder": false
+  },
+  {
+    "pos": 111,
+    "length": 9,
+    "peptide": "LNDYEELKH",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 5567.3,
+    "percentile_rank": 96.59,
+    "is_binder": false
+  },
+  {
+    "pos": 111,
+    "length": 9,
+    "peptide": "LNDYEELKH",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 3317.6,
+    "percentile_rank": 85.98,
+    "is_binder": false
+  },
+  {
+    "pos": 112,
+    "length": 9,
+    "peptide": "NDYEELKHM",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1930.3,
+    "percentile_rank": 74.88,
+    "is_binder": false
+  },
+  {
+    "pos": 112,
+    "length": 9,
+    "peptide": "NDYEELKHM",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 5840.0,
+    "percentile_rank": 97.57,
+    "is_binder": false
+  },
+  {
+    "pos": 112,
+    "length": 9,
+    "peptide": "NDYEELKHM",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 4691.0,
+    "percentile_rank": 93.08,
+    "is_binder": false
+  },
+  {
+    "pos": 113,
+    "length": 9,
+    "peptide": "DYEELKHML",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 385.4,
+    "percentile_rank": 41.86,
+    "is_binder": true
+  },
+  {
+    "pos": 113,
+    "length": 9,
+    "peptide": "DYEELKHML",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 221.5,
+    "percentile_rank": 30.51,
+    "is_binder": true
+  },
+  {
+    "pos": 113,
+    "length": 9,
+    "peptide": "DYEELKHML",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 834.8,
+    "percentile_rank": 57.7,
+    "is_binder": false
+  },
+  {
+    "pos": 114,
+    "length": 9,
+    "peptide": "YEELKHMLS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 999.5,
+    "percentile_rank": 61.39,
+    "is_binder": false
+  },
+  {
+    "pos": 114,
+    "length": 9,
+    "peptide": "YEELKHMLS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 731.8,
+    "percentile_rank": 55.0,
+    "is_binder": false
+  },
+  {
+    "pos": 114,
+    "length": 9,
+    "peptide": "YEELKHMLS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 457.4,
+    "percentile_rank": 45.37,
+    "is_binder": true
+  },
+  {
+    "pos": 115,
+    "length": 9,
+    "peptide": "EELKHMLSR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1416.0,
+    "percentile_rank": 68.53,
+    "is_binder": false
+  },
+  {
+    "pos": 115,
+    "length": 9,
+    "peptide": "EELKHMLSR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 4811.6,
+    "percentile_rank": 93.6,
+    "is_binder": false
+  },
+  {
+    "pos": 115,
+    "length": 9,
+    "peptide": "EELKHMLSR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 234.1,
+    "percentile_rank": 31.64,
+    "is_binder": true
+  },
+  {
+    "pos": 116,
+    "length": 9,
+    "peptide": "ELKHMLSRI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 453.9,
+    "percentile_rank": 45.21,
+    "is_binder": true
+  },
+  {
+    "pos": 116,
+    "length": 9,
+    "peptide": "ELKHMLSRI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 4201.3,
+    "percentile_rank": 90.82,
+    "is_binder": false
+  },
+  {
+    "pos": 116,
+    "length": 9,
+    "peptide": "ELKHMLSRI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 399.4,
+    "percentile_rank": 42.59,
+    "is_binder": true
+  },
+  {
+    "pos": 117,
+    "length": 9,
+    "peptide": "LKHMLSRIN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 809.9,
+    "percentile_rank": 57.08,
+    "is_binder": false
+  },
+  {
+    "pos": 117,
+    "length": 9,
+    "peptide": "LKHMLSRIN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 458.3,
+    "percentile_rank": 45.41,
+    "is_binder": true
+  },
+  {
+    "pos": 117,
+    "length": 9,
+    "peptide": "LKHMLSRIN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1547.5,
+    "percentile_rank": 70.35,
+    "is_binder": false
+  },
+  {
+    "pos": 118,
+    "length": 9,
+    "peptide": "KHMLSRINH",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1657.7,
+    "percentile_rank": 71.76,
+    "is_binder": false
+  },
+  {
+    "pos": 118,
+    "length": 9,
+    "peptide": "KHMLSRINH",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 4424.3,
+    "percentile_rank": 91.88,
+    "is_binder": false
+  },
+  {
+    "pos": 118,
+    "length": 9,
+    "peptide": "KHMLSRINH",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 162.8,
+    "percentile_rank": 24.19,
+    "is_binder": true
+  },
+  {
+    "pos": 119,
+    "length": 9,
+    "peptide": "HMLSRINHF",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 172.7,
+    "percentile_rank": 25.4,
+    "is_binder": true
+  },
+  {
+    "pos": 119,
+    "length": 9,
+    "peptide": "HMLSRINHF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 55.2,
+    "percentile_rank": 2.04,
+    "is_binder": true
+  },
+  {
+    "pos": 119,
+    "length": 9,
+    "peptide": "HMLSRINHF",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 4213.6,
+    "percentile_rank": 90.88,
+    "is_binder": false
+  },
+  {
+    "pos": 120,
+    "length": 9,
+    "peptide": "MLSRINHFE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1558.1,
+    "percentile_rank": 70.49,
+    "is_binder": false
+  },
+  {
+    "pos": 120,
+    "length": 9,
+    "peptide": "MLSRINHFE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 207.6,
+    "percentile_rank": 29.18,
+    "is_binder": true
+  },
+  {
+    "pos": 120,
+    "length": 9,
+    "peptide": "MLSRINHFE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2259.8,
+    "percentile_rank": 78.11,
+    "is_binder": false
+  },
+  {
+    "pos": 121,
+    "length": 9,
+    "peptide": "LSRINHFEK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 852.9,
+    "percentile_rank": 58.14,
+    "is_binder": false
+  },
+  {
+    "pos": 121,
+    "length": 9,
+    "peptide": "LSRINHFEK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 133.1,
+    "percentile_rank": 20.06,
+    "is_binder": true
+  },
+  {
+    "pos": 121,
+    "length": 9,
+    "peptide": "LSRINHFEK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 707.9,
+    "percentile_rank": 54.32,
+    "is_binder": false
+  },
+  {
+    "pos": 122,
+    "length": 9,
+    "peptide": "SRINHFEKI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 972.6,
+    "percentile_rank": 60.83,
+    "is_binder": false
+  },
+  {
+    "pos": 122,
+    "length": 9,
+    "peptide": "SRINHFEKI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 345.2,
+    "percentile_rank": 39.6,
+    "is_binder": true
+  },
+  {
+    "pos": 122,
+    "length": 9,
+    "peptide": "SRINHFEKI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 239.8,
+    "percentile_rank": 32.13,
+    "is_binder": true
+  },
+  {
+    "pos": 123,
+    "length": 9,
+    "peptide": "RINHFEKIQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 5362.0,
+    "percentile_rank": 95.82,
+    "is_binder": false
+  },
+  {
+    "pos": 123,
+    "length": 9,
+    "peptide": "RINHFEKIQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 618.1,
+    "percentile_rank": 51.54,
+    "is_binder": false
+  },
+  {
+    "pos": 123,
+    "length": 9,
+    "peptide": "RINHFEKIQ",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 79.6,
+    "percentile_rank": 9.52,
+    "is_binder": true
+  },
+  {
+    "pos": 124,
+    "length": 9,
+    "peptide": "INHFEKIQI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 156.1,
+    "percentile_rank": 23.33,
+    "is_binder": true
+  },
+  {
+    "pos": 124,
+    "length": 9,
+    "peptide": "INHFEKIQI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 492.2,
+    "percentile_rank": 46.87,
+    "is_binder": true
+  },
+  {
+    "pos": 124,
+    "length": 9,
+    "peptide": "INHFEKIQI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 481.2,
+    "percentile_rank": 46.41,
+    "is_binder": true
+  },
+  {
+    "pos": 125,
+    "length": 9,
+    "peptide": "NHFEKIQII",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 382.1,
+    "percentile_rank": 41.68,
+    "is_binder": true
+  },
+  {
+    "pos": 125,
+    "length": 9,
+    "peptide": "NHFEKIQII",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1418.8,
+    "percentile_rank": 68.57,
+    "is_binder": false
+  },
+  {
+    "pos": 125,
+    "length": 9,
+    "peptide": "NHFEKIQII",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 366.7,
+    "percentile_rank": 40.84,
+    "is_binder": true
+  },
+  {
+    "pos": 126,
+    "length": 9,
+    "peptide": "HFEKIQIIP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 218.4,
+    "percentile_rank": 30.22,
+    "is_binder": true
+  },
+  {
+    "pos": 126,
+    "length": 9,
+    "peptide": "HFEKIQIIP",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 75.5,
+    "percentile_rank": 8.46,
+    "is_binder": true
+  },
+  {
+    "pos": 126,
+    "length": 9,
+    "peptide": "HFEKIQIIP",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2353.2,
+    "percentile_rank": 78.94,
+    "is_binder": false
+  },
+  {
+    "pos": 127,
+    "length": 9,
+    "peptide": "FEKIQIIPK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 701.7,
+    "percentile_rank": 54.14,
+    "is_binder": false
+  },
+  {
+    "pos": 127,
+    "length": 9,
+    "peptide": "FEKIQIIPK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 1971.2,
+    "percentile_rank": 75.31,
+    "is_binder": false
+  },
+  {
+    "pos": 127,
+    "length": 9,
+    "peptide": "FEKIQIIPK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 2827.0,
+    "percentile_rank": 82.7,
+    "is_binder": false
+  },
+  {
+    "pos": 128,
+    "length": 9,
+    "peptide": "EKIQIIPKS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 427.6,
+    "percentile_rank": 43.99,
+    "is_binder": true
+  },
+  {
+    "pos": 128,
+    "length": 9,
+    "peptide": "EKIQIIPKS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 6308.0,
+    "percentile_rank": 99.15,
+    "is_binder": false
+  },
+  {
+    "pos": 128,
+    "length": 9,
+    "peptide": "EKIQIIPKS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 204.8,
+    "percentile_rank": 28.9,
+    "is_binder": true
+  },
+  {
+    "pos": 129,
+    "length": 9,
+    "peptide": "KIQIIPKSS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 114.2,
+    "percentile_rank": 16.92,
+    "is_binder": true
+  },
+  {
+    "pos": 129,
+    "length": 9,
+    "peptide": "KIQIIPKSS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 527.2,
+    "percentile_rank": 48.28,
+    "is_binder": false
+  },
+  {
+    "pos": 129,
+    "length": 9,
+    "peptide": "KIQIIPKSS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 1088.1,
+    "percentile_rank": 63.13,
+    "is_binder": false
+  },
+  {
+    "pos": 130,
+    "length": 9,
+    "peptide": "IQIIPKSSW",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1459.5,
+    "percentile_rank": 69.15,
+    "is_binder": false
+  },
+  {
+    "pos": 130,
+    "length": 9,
+    "peptide": "IQIIPKSSW",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 2600.7,
+    "percentile_rank": 80.99,
+    "is_binder": false
+  },
+  {
+    "pos": 130,
+    "length": 9,
+    "peptide": "IQIIPKSSW",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 112.0,
+    "percentile_rank": 16.53,
+    "is_binder": true
+  },
+  {
+    "pos": 131,
+    "length": 9,
+    "peptide": "QIIPKSSWP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 1332.9,
+    "percentile_rank": 67.29,
+    "is_binder": false
+  },
+  {
+    "pos": 131,
+    "length": 9,
+    "peptide": "QIIPKSSWP",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 75.2,
+    "percentile_rank": 8.36,
+    "is_binder": true
+  },
+  {
+    "pos": 131,
+    "length": 9,
+    "peptide": "QIIPKSSWP",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 78.9,
+    "percentile_rank": 9.36,
+    "is_binder": true
+  },
+  {
+    "pos": 132,
+    "length": 9,
+    "peptide": "IIPKSSWPN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 278.4,
+    "percentile_rank": 35.19,
+    "is_binder": true
+  },
+  {
+    "pos": 132,
+    "length": 9,
+    "peptide": "IIPKSSWPN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 161.2,
+    "percentile_rank": 23.99,
+    "is_binder": true
+  },
+  {
+    "pos": 132,
+    "length": 9,
+    "peptide": "IIPKSSWPN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 6441.7,
+    "percentile_rank": 99.58,
+    "is_binder": false
+  },
+  {
+    "pos": 133,
+    "length": 9,
+    "peptide": "IPKSSWPNH",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 2584.3,
+    "percentile_rank": 80.86,
+    "is_binder": false
+  },
+  {
+    "pos": 133,
+    "length": 9,
+    "peptide": "IPKSSWPNH",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 115.5,
+    "percentile_rank": 17.16,
+    "is_binder": true
+  },
+  {
+    "pos": 134,
+    "length": 9,
+    "peptide": "PKSSWPNHE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 130.5,
+    "percentile_rank": 19.66,
+    "is_binder": true
+  },
+  {
+    "pos": 134,
+    "length": 9,
+    "peptide": "PKSSWPNHE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 77.0,
+    "percentile_rank": 8.85,
+    "is_binder": true
+  },
+  {
+    "pos": 135,
+    "length": 9,
+    "peptide": "KSSWPNHET",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 79.0,
+    "percentile_rank": 9.37,
+    "is_binder": true
+  },
+  {
+    "pos": 136,
+    "length": 9,
+    "peptide": "SSWPNHETS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 261.9,
+    "percentile_rank": 33.94,
+    "is_binder": true
+  },
+  {
+    "pos": 137,
+    "length": 9,
+    "peptide": "SWPNHETSL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 68.3,
+    "percentile_rank": 6.39,
+    "is_binder": true
+  },
+  {
+    "pos": 138,
+    "length": 9,
+    "peptide": "WPNHETSLG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 240.2,
+    "percentile_rank": 32.17,
+    "is_binder": true
+  },
+  {
+    "pos": 138,
+    "length": 9,
+    "peptide": "WPNHETSLG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 373.8,
+    "percentile_rank": 41.23,
+    "is_binder": true
+  },
+  {
+    "pos": 139,
+    "length": 9,
+    "peptide": "PNHETSLGV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 137.9,
+    "percentile_rank": 20.8,
+    "is_binder": true
+  },
+  {
+    "pos": 139,
+    "length": 9,
+    "peptide": "PNHETSLGV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 452.1,
+    "percentile_rank": 45.13,
+    "is_binder": true
+  },
+  {
+    "pos": 139,
+    "length": 9,
+    "peptide": "PNHETSLGV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 252.0,
+    "percentile_rank": 33.15,
+    "is_binder": true
+  },
+  {
+    "pos": 140,
+    "length": 9,
+    "peptide": "NHETSLGVS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 133.6,
+    "percentile_rank": 20.14,
+    "is_binder": true
+  },
+  {
+    "pos": 140,
+    "length": 9,
+    "peptide": "NHETSLGVS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 139.0,
+    "percentile_rank": 20.95,
+    "is_binder": true
+  },
+  {
+    "pos": 140,
+    "length": 9,
+    "peptide": "NHETSLGVS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 195.1,
+    "percentile_rank": 27.91,
+    "is_binder": true
+  },
+  {
+    "pos": 141,
+    "length": 9,
+    "peptide": "HETSLGVSA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 58.3,
+    "percentile_rank": 3.14,
+    "is_binder": true
+  },
+  {
+    "pos": 141,
+    "length": 9,
+    "peptide": "HETSLGVSA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 379.8,
+    "percentile_rank": 41.56,
+    "is_binder": true
+  },
+  {
+    "pos": 141,
+    "length": 9,
+    "peptide": "HETSLGVSA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 64.2,
+    "percentile_rank": 5.11,
+    "is_binder": true
+  },
+  {
+    "pos": 143,
+    "length": 9,
+    "peptide": "TSLGVSAAC",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 62.4,
+    "percentile_rank": 4.53,
+    "is_binder": true
+  },
+  {
+    "pos": 143,
+    "length": 9,
+    "peptide": "TSLGVSAAC",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 100.6,
+    "percentile_rank": 14.33,
+    "is_binder": true
+  },
+  {
+    "pos": 146,
+    "length": 9,
+    "peptide": "GVSAACPYQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 87.1,
+    "percentile_rank": 11.38,
+    "is_binder": true
+  },
+  {
+    "pos": 147,
+    "length": 9,
+    "peptide": "VSAACPYQG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 77.5,
+    "percentile_rank": 8.98,
+    "is_binder": true
+  },
+  {
+    "pos": 147,
+    "length": 9,
+    "peptide": "VSAACPYQG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 117.9,
+    "percentile_rank": 17.59,
+    "is_binder": true
+  },
+  {
+    "pos": 147,
+    "length": 9,
+    "peptide": "VSAACPYQG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 274.5,
+    "percentile_rank": 34.9,
+    "is_binder": true
+  },
+  {
+    "pos": 148,
+    "length": 9,
+    "peptide": "SAACPYQGA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 51.3,
+    "percentile_rank": 0.52,
+    "is_binder": true
+  },
+  {
+    "pos": 149,
+    "length": 9,
+    "peptide": "AACPYQGAP",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 67.6,
+    "percentile_rank": 6.19,
+    "is_binder": true
+  },
+  {
+    "pos": 150,
+    "length": 9,
+    "peptide": "ACPYQGAPS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 396.1,
+    "percentile_rank": 42.42,
+    "is_binder": true
+  },
+  {
+    "pos": 150,
+    "length": 9,
+    "peptide": "ACPYQGAPS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 330.0,
+    "percentile_rank": 38.68,
+    "is_binder": true
+  },
+  {
+    "pos": 151,
+    "length": 9,
+    "peptide": "CPYQGAPSF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 408.7,
+    "percentile_rank": 43.06,
+    "is_binder": true
+  },
+  {
+    "pos": 151,
+    "length": 9,
+    "peptide": "CPYQGAPSF",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 56.4,
+    "percentile_rank": 2.48,
+    "is_binder": true
+  },
+  {
+    "pos": 152,
+    "length": 9,
+    "peptide": "PYQGAPSFF",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 262.8,
+    "percentile_rank": 34.01,
+    "is_binder": true
+  },
+  {
+    "pos": 154,
+    "length": 9,
+    "peptide": "QGAPSFFRN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 58.2,
+    "percentile_rank": 3.11,
+    "is_binder": true
+  },
+  {
+    "pos": 155,
+    "length": 9,
+    "peptide": "GAPSFFRNV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 441.9,
+    "percentile_rank": 44.66,
+    "is_binder": true
+  },
+  {
+    "pos": 155,
+    "length": 9,
+    "peptide": "GAPSFFRNV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 57.7,
+    "percentile_rank": 2.94,
+    "is_binder": true
+  },
+  {
+    "pos": 156,
+    "length": 9,
+    "peptide": "APSFFRNVV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 112.6,
+    "percentile_rank": 16.63,
+    "is_binder": true
+  },
+  {
+    "pos": 156,
+    "length": 9,
+    "peptide": "APSFFRNVV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 79.6,
+    "percentile_rank": 9.52,
+    "is_binder": true
+  },
+  {
+    "pos": 157,
+    "length": 9,
+    "peptide": "PSFFRNVVW",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 329.6,
+    "percentile_rank": 38.65,
+    "is_binder": true
+  },
+  {
+    "pos": 157,
+    "length": 9,
+    "peptide": "PSFFRNVVW",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 95.4,
+    "percentile_rank": 13.25,
+    "is_binder": true
+  },
+  {
+    "pos": 158,
+    "length": 9,
+    "peptide": "SFFRNVVWL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 151.1,
+    "percentile_rank": 22.67,
+    "is_binder": true
+  },
+  {
+    "pos": 159,
+    "length": 9,
+    "peptide": "FFRNVVWLI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 77.2,
+    "percentile_rank": 8.9,
+    "is_binder": true
+  },
+  {
+    "pos": 159,
+    "length": 9,
+    "peptide": "FFRNVVWLI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 287.1,
+    "percentile_rank": 35.82,
+    "is_binder": true
+  },
+  {
+    "pos": 161,
+    "length": 9,
+    "peptide": "RNVVWLIKK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 366.9,
+    "percentile_rank": 40.85,
+    "is_binder": true
+  },
+  {
+    "pos": 164,
+    "length": 9,
+    "peptide": "VWLIKKNDA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 233.2,
+    "percentile_rank": 31.56,
+    "is_binder": true
+  },
+  {
+    "pos": 164,
+    "length": 9,
+    "peptide": "VWLIKKNDA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 223.5,
+    "percentile_rank": 30.69,
+    "is_binder": true
+  },
+  {
+    "pos": 165,
+    "length": 9,
+    "peptide": "WLIKKNDAY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 189.1,
+    "percentile_rank": 27.26,
+    "is_binder": true
+  },
+  {
+    "pos": 166,
+    "length": 9,
+    "peptide": "LIKKNDAYP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 437.6,
+    "percentile_rank": 44.46,
+    "is_binder": true
+  },
+  {
+    "pos": 166,
+    "length": 9,
+    "peptide": "LIKKNDAYP",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 69.4,
+    "percentile_rank": 6.72,
+    "is_binder": true
+  },
+  {
+    "pos": 167,
+    "length": 9,
+    "peptide": "IKKNDAYPT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 102.3,
+    "percentile_rank": 14.67,
+    "is_binder": true
+  },
+  {
+    "pos": 167,
+    "length": 9,
+    "peptide": "IKKNDAYPT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 180.8,
+    "percentile_rank": 26.34,
+    "is_binder": true
+  },
+  {
+    "pos": 169,
+    "length": 9,
+    "peptide": "KNDAYPTIK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 63.1,
+    "percentile_rank": 4.76,
+    "is_binder": true
+  },
+  {
+    "pos": 170,
+    "length": 9,
+    "peptide": "NDAYPTIKI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 350.1,
+    "percentile_rank": 39.89,
+    "is_binder": true
+  },
+  {
+    "pos": 170,
+    "length": 9,
+    "peptide": "NDAYPTIKI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 437.4,
+    "percentile_rank": 44.45,
+    "is_binder": true
+  },
+  {
+    "pos": 172,
+    "length": 9,
+    "peptide": "AYPTIKISY",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 230.0,
+    "percentile_rank": 31.28,
+    "is_binder": true
+  },
+  {
+    "pos": 172,
+    "length": 9,
+    "peptide": "AYPTIKISY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 127.2,
+    "percentile_rank": 19.14,
+    "is_binder": true
+  },
+  {
+    "pos": 172,
+    "length": 9,
+    "peptide": "AYPTIKISY",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 176.9,
+    "percentile_rank": 25.9,
+    "is_binder": true
+  },
+  {
+    "pos": 173,
+    "length": 9,
+    "peptide": "YPTIKISYN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 311.7,
+    "percentile_rank": 37.51,
+    "is_binder": true
+  },
+  {
+    "pos": 174,
+    "length": 9,
+    "peptide": "PTIKISYNN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 297.2,
+    "percentile_rank": 36.53,
+    "is_binder": true
+  },
+  {
+    "pos": 174,
+    "length": 9,
+    "peptide": "PTIKISYNN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 56.5,
+    "percentile_rank": 2.52,
+    "is_binder": true
+  },
+  {
+    "pos": 174,
+    "length": 9,
+    "peptide": "PTIKISYNN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 98.9,
+    "percentile_rank": 13.98,
+    "is_binder": true
+  },
+  {
+    "pos": 175,
+    "length": 9,
+    "peptide": "TIKISYNNT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 140.4,
+    "percentile_rank": 21.16,
+    "is_binder": true
+  },
+  {
+    "pos": 175,
+    "length": 9,
+    "peptide": "TIKISYNNT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 54.5,
+    "percentile_rank": 1.75,
+    "is_binder": true
+  },
+  {
+    "pos": 175,
+    "length": 9,
+    "peptide": "TIKISYNNT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 319.7,
+    "percentile_rank": 38.03,
+    "is_binder": true
+  },
+  {
+    "pos": 176,
+    "length": 9,
+    "peptide": "IKISYNNTN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 142.4,
+    "percentile_rank": 21.45,
+    "is_binder": true
+  },
+  {
+    "pos": 176,
+    "length": 9,
+    "peptide": "IKISYNNTN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 353.0,
+    "percentile_rank": 40.06,
+    "is_binder": true
+  },
+  {
+    "pos": 177,
+    "length": 9,
+    "peptide": "KISYNNTNR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 496.5,
+    "percentile_rank": 47.05,
+    "is_binder": true
+  },
+  {
+    "pos": 178,
+    "length": 9,
+    "peptide": "ISYNNTNRE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 235.0,
+    "percentile_rank": 31.72,
+    "is_binder": true
+  },
+  {
+    "pos": 179,
+    "length": 9,
+    "peptide": "SYNNTNRED",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 63.0,
+    "percentile_rank": 4.74,
+    "is_binder": true
+  },
+  {
+    "pos": 180,
+    "length": 9,
+    "peptide": "YNNTNREDL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 146.8,
+    "percentile_rank": 22.07,
+    "is_binder": true
+  },
+  {
+    "pos": 180,
+    "length": 9,
+    "peptide": "YNNTNREDL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 127.0,
+    "percentile_rank": 19.1,
+    "is_binder": true
+  },
+  {
+    "pos": 182,
+    "length": 9,
+    "peptide": "NTNREDLLI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 107.6,
+    "percentile_rank": 15.71,
+    "is_binder": true
+  },
+  {
+    "pos": 183,
+    "length": 9,
+    "peptide": "TNREDLLIL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 68.9,
+    "percentile_rank": 6.57,
+    "is_binder": true
+  },
+  {
+    "pos": 183,
+    "length": 9,
+    "peptide": "TNREDLLIL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 434.6,
+    "percentile_rank": 44.32,
+    "is_binder": true
+  },
+  {
+    "pos": 184,
+    "length": 9,
+    "peptide": "NREDLLILW",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 359.5,
+    "percentile_rank": 40.43,
+    "is_binder": true
+  },
+  {
+    "pos": 184,
+    "length": 9,
+    "peptide": "NREDLLILW",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 177.6,
+    "percentile_rank": 25.98,
+    "is_binder": true
+  },
+  {
+    "pos": 184,
+    "length": 9,
+    "peptide": "NREDLLILW",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 90.8,
+    "percentile_rank": 12.22,
+    "is_binder": true
+  },
+  {
+    "pos": 185,
+    "length": 9,
+    "peptide": "REDLLILWG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 130.7,
+    "percentile_rank": 19.7,
+    "is_binder": true
+  },
+  {
+    "pos": 185,
+    "length": 9,
+    "peptide": "REDLLILWG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 55.7,
+    "percentile_rank": 2.23,
+    "is_binder": true
+  },
+  {
+    "pos": 185,
+    "length": 9,
+    "peptide": "REDLLILWG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 62.7,
+    "percentile_rank": 4.63,
+    "is_binder": true
+  },
+  {
+    "pos": 187,
+    "length": 9,
+    "peptide": "DLLILWGIH",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 432.7,
+    "percentile_rank": 44.23,
+    "is_binder": true
+  },
+  {
+    "pos": 187,
+    "length": 9,
+    "peptide": "DLLILWGIH",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 85.2,
+    "percentile_rank": 10.93,
+    "is_binder": true
+  },
+  {
+    "pos": 190,
+    "length": 9,
+    "peptide": "ILWGIHHSN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 54.3,
+    "percentile_rank": 1.68,
+    "is_binder": true
+  },
+  {
+    "pos": 190,
+    "length": 9,
+    "peptide": "ILWGIHHSN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 220.7,
+    "percentile_rank": 30.43,
+    "is_binder": true
+  },
+  {
+    "pos": 192,
+    "length": 9,
+    "peptide": "WGIHHSNNA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 66.6,
+    "percentile_rank": 5.87,
+    "is_binder": true
+  },
+  {
+    "pos": 193,
+    "length": 9,
+    "peptide": "GIHHSNNAE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 316.0,
+    "percentile_rank": 37.79,
+    "is_binder": true
+  },
+  {
+    "pos": 193,
+    "length": 9,
+    "peptide": "GIHHSNNAE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 353.4,
+    "percentile_rank": 40.08,
+    "is_binder": true
+  },
+  {
+    "pos": 194,
+    "length": 9,
+    "peptide": "IHHSNNAEE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 401.2,
+    "percentile_rank": 42.68,
+    "is_binder": true
+  },
+  {
+    "pos": 195,
+    "length": 9,
+    "peptide": "HHSNNAEEQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 57.9,
+    "percentile_rank": 2.99,
+    "is_binder": true
+  },
+  {
+    "pos": 195,
+    "length": 9,
+    "peptide": "HHSNNAEEQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 88.9,
+    "percentile_rank": 11.8,
+    "is_binder": true
+  },
+  {
+    "pos": 195,
+    "length": 9,
+    "peptide": "HHSNNAEEQ",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 77.8,
+    "percentile_rank": 9.05,
+    "is_binder": true
+  },
+  {
+    "pos": 198,
+    "length": 9,
+    "peptide": "NNAEEQTNL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 81.0,
+    "percentile_rank": 9.88,
+    "is_binder": true
+  },
+  {
+    "pos": 198,
+    "length": 9,
+    "peptide": "NNAEEQTNL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 237.4,
+    "percentile_rank": 31.93,
+    "is_binder": true
+  },
+  {
+    "pos": 201,
+    "length": 9,
+    "peptide": "EEQTNLYKN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 204.4,
+    "percentile_rank": 28.86,
+    "is_binder": true
+  },
+  {
+    "pos": 201,
+    "length": 9,
+    "peptide": "EEQTNLYKN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 346.0,
+    "percentile_rank": 39.65,
+    "is_binder": true
+  },
+  {
+    "pos": 203,
+    "length": 9,
+    "peptide": "QTNLYKNPI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 69.3,
+    "percentile_rank": 6.7,
+    "is_binder": true
+  },
+  {
+    "pos": 204,
+    "length": 9,
+    "peptide": "TNLYKNPIT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 389.8,
+    "percentile_rank": 42.09,
+    "is_binder": true
+  },
+  {
+    "pos": 204,
+    "length": 9,
+    "peptide": "TNLYKNPIT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 253.7,
+    "percentile_rank": 33.29,
+    "is_binder": true
+  },
+  {
+    "pos": 205,
+    "length": 9,
+    "peptide": "NLYKNPITY",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 156.9,
+    "percentile_rank": 23.44,
+    "is_binder": true
+  },
+  {
+    "pos": 205,
+    "length": 9,
+    "peptide": "NLYKNPITY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 222.3,
+    "percentile_rank": 30.58,
+    "is_binder": true
+  },
+  {
+    "pos": 205,
+    "length": 9,
+    "peptide": "NLYKNPITY",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 52.0,
+    "percentile_rank": 0.79,
+    "is_binder": true
+  },
+  {
+    "pos": 206,
+    "length": 9,
+    "peptide": "LYKNPITYI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 129.0,
+    "percentile_rank": 19.42,
+    "is_binder": true
+  },
+  {
+    "pos": 206,
+    "length": 9,
+    "peptide": "LYKNPITYI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 122.2,
+    "percentile_rank": 18.31,
+    "is_binder": true
+  },
+  {
+    "pos": 208,
+    "length": 9,
+    "peptide": "KNPITYISV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 298.0,
+    "percentile_rank": 36.59,
+    "is_binder": true
+  },
+  {
+    "pos": 208,
+    "length": 9,
+    "peptide": "KNPITYISV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 294.0,
+    "percentile_rank": 36.31,
+    "is_binder": true
+  },
+  {
+    "pos": 209,
+    "length": 9,
+    "peptide": "NPITYISVG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 321.6,
+    "percentile_rank": 38.15,
+    "is_binder": true
+  },
+  {
+    "pos": 209,
+    "length": 9,
+    "peptide": "NPITYISVG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 361.4,
+    "percentile_rank": 40.54,
+    "is_binder": true
+  },
+  {
+    "pos": 209,
+    "length": 9,
+    "peptide": "NPITYISVG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 364.4,
+    "percentile_rank": 40.71,
+    "is_binder": true
+  },
+  {
+    "pos": 210,
+    "length": 9,
+    "peptide": "PITYISVGT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 63.9,
+    "percentile_rank": 5.04,
+    "is_binder": true
+  },
+  {
+    "pos": 210,
+    "length": 9,
+    "peptide": "PITYISVGT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 292.4,
+    "percentile_rank": 36.2,
+    "is_binder": true
+  },
+  {
+    "pos": 212,
+    "length": 9,
+    "peptide": "TYISVGTST",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 201.6,
+    "percentile_rank": 28.58,
+    "is_binder": true
+  },
+  {
+    "pos": 213,
+    "length": 9,
+    "peptide": "YISVGTSTL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 55.1,
+    "percentile_rank": 1.99,
+    "is_binder": true
+  },
+  {
+    "pos": 213,
+    "length": 9,
+    "peptide": "YISVGTSTL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 86.1,
+    "percentile_rank": 11.13,
+    "is_binder": true
+  },
+  {
+    "pos": 214,
+    "length": 9,
+    "peptide": "ISVGTSTLN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 88.4,
+    "percentile_rank": 11.69,
+    "is_binder": true
+  },
+  {
+    "pos": 214,
+    "length": 9,
+    "peptide": "ISVGTSTLN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 106.2,
+    "percentile_rank": 15.44,
+    "is_binder": true
+  },
+  {
+    "pos": 215,
+    "length": 9,
+    "peptide": "SVGTSTLNQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 66.9,
+    "percentile_rank": 5.97,
+    "is_binder": true
+  },
+  {
+    "pos": 215,
+    "length": 9,
+    "peptide": "SVGTSTLNQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 125.3,
+    "percentile_rank": 18.83,
+    "is_binder": true
+  },
+  {
+    "pos": 216,
+    "length": 9,
+    "peptide": "VGTSTLNQR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 429.5,
+    "percentile_rank": 44.08,
+    "is_binder": true
+  },
+  {
+    "pos": 216,
+    "length": 9,
+    "peptide": "VGTSTLNQR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 183.3,
+    "percentile_rank": 26.63,
+    "is_binder": true
+  },
+  {
+    "pos": 217,
+    "length": 9,
+    "peptide": "GTSTLNQRL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 79.5,
+    "percentile_rank": 9.51,
+    "is_binder": true
+  },
+  {
+    "pos": 218,
+    "length": 9,
+    "peptide": "TSTLNQRLA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 212.5,
+    "percentile_rank": 29.66,
+    "is_binder": true
+  },
+  {
+    "pos": 220,
+    "length": 9,
+    "peptide": "TLNQRLAPK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 56.9,
+    "percentile_rank": 2.66,
+    "is_binder": true
+  },
+  {
+    "pos": 221,
+    "length": 9,
+    "peptide": "LNQRLAPKI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 54.3,
+    "percentile_rank": 1.7,
+    "is_binder": true
+  },
+  {
+    "pos": 221,
+    "length": 9,
+    "peptide": "LNQRLAPKI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 410.9,
+    "percentile_rank": 43.17,
+    "is_binder": true
+  },
+  {
+    "pos": 222,
+    "length": 9,
+    "peptide": "NQRLAPKIA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 69.1,
+    "percentile_rank": 6.62,
+    "is_binder": true
+  },
+  {
+    "pos": 222,
+    "length": 9,
+    "peptide": "NQRLAPKIA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 395.9,
+    "percentile_rank": 42.41,
+    "is_binder": true
+  },
+  {
+    "pos": 223,
+    "length": 9,
+    "peptide": "QRLAPKIAT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 310.4,
+    "percentile_rank": 37.42,
+    "is_binder": true
+  },
+  {
+    "pos": 223,
+    "length": 9,
+    "peptide": "QRLAPKIAT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 326.8,
+    "percentile_rank": 38.48,
+    "is_binder": true
+  },
+  {
+    "pos": 224,
+    "length": 9,
+    "peptide": "RLAPKIATR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 457.0,
+    "percentile_rank": 45.35,
+    "is_binder": true
+  },
+  {
+    "pos": 225,
+    "length": 9,
+    "peptide": "LAPKIATRS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 59.5,
+    "percentile_rank": 3.55,
+    "is_binder": true
+  },
+  {
+    "pos": 225,
+    "length": 9,
+    "peptide": "LAPKIATRS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 261.5,
+    "percentile_rank": 33.91,
+    "is_binder": true
+  },
+  {
+    "pos": 228,
+    "length": 9,
+    "peptide": "KIATRSQVN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 174.9,
+    "percentile_rank": 25.67,
+    "is_binder": true
+  },
+  {
+    "pos": 229,
+    "length": 9,
+    "peptide": "IATRSQVNG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 55.2,
+    "percentile_rank": 2.04,
+    "is_binder": true
+  },
+  {
+    "pos": 229,
+    "length": 9,
+    "peptide": "IATRSQVNG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 131.7,
+    "percentile_rank": 19.85,
+    "is_binder": true
+  },
+  {
+    "pos": 230,
+    "length": 9,
+    "peptide": "ATRSQVNGQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 408.7,
+    "percentile_rank": 43.06,
+    "is_binder": true
+  },
+  {
+    "pos": 231,
+    "length": 9,
+    "peptide": "TRSQVNGQR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 90.6,
+    "percentile_rank": 12.18,
+    "is_binder": true
+  },
+  {
+    "pos": 231,
+    "length": 9,
+    "peptide": "TRSQVNGQR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 240.7,
+    "percentile_rank": 32.21,
+    "is_binder": true
+  },
+  {
+    "pos": 231,
+    "length": 9,
+    "peptide": "TRSQVNGQR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 444.7,
+    "percentile_rank": 44.79,
+    "is_binder": true
+  },
+  {
+    "pos": 232,
+    "length": 9,
+    "peptide": "RSQVNGQRG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 455.0,
+    "percentile_rank": 45.26,
+    "is_binder": true
+  },
+  {
+    "pos": 232,
+    "length": 9,
+    "peptide": "RSQVNGQRG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 330.5,
+    "percentile_rank": 38.71,
+    "is_binder": true
+  },
+  {
+    "pos": 233,
+    "length": 9,
+    "peptide": "SQVNGQRGR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 189.4,
+    "percentile_rank": 27.3,
+    "is_binder": true
+  },
+  {
+    "pos": 233,
+    "length": 9,
+    "peptide": "SQVNGQRGR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 387.3,
+    "percentile_rank": 41.96,
+    "is_binder": true
+  },
+  {
+    "pos": 234,
+    "length": 9,
+    "peptide": "QVNGQRGRM",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 171.4,
+    "percentile_rank": 25.25,
+    "is_binder": true
+  },
+  {
+    "pos": 234,
+    "length": 9,
+    "peptide": "QVNGQRGRM",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 168.2,
+    "percentile_rank": 24.86,
+    "is_binder": true
+  },
+  {
+    "pos": 235,
+    "length": 9,
+    "peptide": "VNGQRGRMD",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 363.3,
+    "percentile_rank": 40.65,
+    "is_binder": true
+  },
+  {
+    "pos": 238,
+    "length": 9,
+    "peptide": "QRGRMDFFW",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 76.9,
+    "percentile_rank": 8.82,
+    "is_binder": true
+  },
+  {
+    "pos": 238,
+    "length": 9,
+    "peptide": "QRGRMDFFW",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 476.8,
+    "percentile_rank": 46.22,
+    "is_binder": true
+  },
+  {
+    "pos": 238,
+    "length": 9,
+    "peptide": "QRGRMDFFW",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 258.7,
+    "percentile_rank": 33.69,
+    "is_binder": true
+  },
+  {
+    "pos": 239,
+    "length": 9,
+    "peptide": "RGRMDFFWT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 216.2,
+    "percentile_rank": 30.01,
+    "is_binder": true
+  },
+  {
+    "pos": 240,
+    "length": 9,
+    "peptide": "GRMDFFWTI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 157.2,
+    "percentile_rank": 23.48,
+    "is_binder": true
+  },
+  {
+    "pos": 240,
+    "length": 9,
+    "peptide": "GRMDFFWTI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 136.9,
+    "percentile_rank": 20.65,
+    "is_binder": true
+  },
+  {
+    "pos": 241,
+    "length": 9,
+    "peptide": "RMDFFWTIL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 81.6,
+    "percentile_rank": 10.03,
+    "is_binder": true
+  },
+  {
+    "pos": 241,
+    "length": 9,
+    "peptide": "RMDFFWTIL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 346.7,
+    "percentile_rank": 39.69,
+    "is_binder": true
+  },
+  {
+    "pos": 242,
+    "length": 9,
+    "peptide": "MDFFWTILK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 250.3,
+    "percentile_rank": 33.01,
+    "is_binder": true
+  },
+  {
+    "pos": 243,
+    "length": 9,
+    "peptide": "DFFWTILKP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 491.7,
+    "percentile_rank": 46.85,
+    "is_binder": true
+  },
+  {
+    "pos": 243,
+    "length": 9,
+    "peptide": "DFFWTILKP",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 135.8,
+    "percentile_rank": 20.48,
+    "is_binder": true
+  },
+  {
+    "pos": 244,
+    "length": 9,
+    "peptide": "FFWTILKPD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 60.9,
+    "percentile_rank": 4.05,
+    "is_binder": true
+  },
+  {
+    "pos": 244,
+    "length": 9,
+    "peptide": "FFWTILKPD",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 104.7,
+    "percentile_rank": 15.15,
+    "is_binder": true
+  },
+  {
+    "pos": 245,
+    "length": 9,
+    "peptide": "FWTILKPDD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 63.9,
+    "percentile_rank": 5.02,
+    "is_binder": true
+  },
+  {
+    "pos": 245,
+    "length": 9,
+    "peptide": "FWTILKPDD",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 269.2,
+    "percentile_rank": 34.5,
+    "is_binder": true
+  },
+  {
+    "pos": 246,
+    "length": 9,
+    "peptide": "WTILKPDDA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 60.5,
+    "percentile_rank": 3.89,
+    "is_binder": true
+  },
+  {
+    "pos": 247,
+    "length": 9,
+    "peptide": "TILKPDDAI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 380.4,
+    "percentile_rank": 41.59,
+    "is_binder": true
+  },
+  {
+    "pos": 247,
+    "length": 9,
+    "peptide": "TILKPDDAI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 127.0,
+    "percentile_rank": 19.11,
+    "is_binder": true
+  },
+  {
+    "pos": 248,
+    "length": 9,
+    "peptide": "ILKPDDAIH",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 377.4,
+    "percentile_rank": 41.43,
+    "is_binder": true
+  },
+  {
+    "pos": 248,
+    "length": 9,
+    "peptide": "ILKPDDAIH",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 192.4,
+    "percentile_rank": 27.62,
+    "is_binder": true
+  },
+  {
+    "pos": 248,
+    "length": 9,
+    "peptide": "ILKPDDAIH",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 139.1,
+    "percentile_rank": 20.97,
+    "is_binder": true
+  },
+  {
+    "pos": 249,
+    "length": 9,
+    "peptide": "LKPDDAIHF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 110.4,
+    "percentile_rank": 16.24,
+    "is_binder": true
+  },
+  {
+    "pos": 250,
+    "length": 9,
+    "peptide": "KPDDAIHFE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 478.0,
+    "percentile_rank": 46.27,
+    "is_binder": true
+  },
+  {
+    "pos": 251,
+    "length": 9,
+    "peptide": "PDDAIHFES",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 78.1,
+    "percentile_rank": 9.14,
+    "is_binder": true
+  },
+  {
+    "pos": 252,
+    "length": 9,
+    "peptide": "DDAIHFESN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 58.7,
+    "percentile_rank": 3.3,
+    "is_binder": true
+  },
+  {
+    "pos": 254,
+    "length": 9,
+    "peptide": "AIHFESNGN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 58.4,
+    "percentile_rank": 3.18,
+    "is_binder": true
+  },
+  {
+    "pos": 254,
+    "length": 9,
+    "peptide": "AIHFESNGN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 76.7,
+    "percentile_rank": 8.77,
+    "is_binder": true
+  },
+  {
+    "pos": 255,
+    "length": 9,
+    "peptide": "IHFESNGNF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 118.9,
+    "percentile_rank": 17.76,
+    "is_binder": true
+  },
+  {
+    "pos": 257,
+    "length": 9,
+    "peptide": "FESNGNFIA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 51.9,
+    "percentile_rank": 0.78,
+    "is_binder": true
+  },
+  {
+    "pos": 257,
+    "length": 9,
+    "peptide": "FESNGNFIA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 93.9,
+    "percentile_rank": 12.92,
+    "is_binder": true
+  },
+  {
+    "pos": 258,
+    "length": 9,
+    "peptide": "ESNGNFIAP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 63.6,
+    "percentile_rank": 4.93,
+    "is_binder": true
+  },
+  {
+    "pos": 259,
+    "length": 9,
+    "peptide": "SNGNFIAPE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 310.4,
+    "percentile_rank": 37.42,
+    "is_binder": true
+  },
+  {
+    "pos": 261,
+    "length": 9,
+    "peptide": "GNFIAPEYA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 108.2,
+    "percentile_rank": 15.82,
+    "is_binder": true
+  },
+  {
+    "pos": 261,
+    "length": 9,
+    "peptide": "GNFIAPEYA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 482.7,
+    "percentile_rank": 46.47,
+    "is_binder": true
+  },
+  {
+    "pos": 261,
+    "length": 9,
+    "peptide": "GNFIAPEYA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 328.0,
+    "percentile_rank": 38.55,
+    "is_binder": true
+  },
+  {
+    "pos": 262,
+    "length": 9,
+    "peptide": "NFIAPEYAY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 237.9,
+    "percentile_rank": 31.97,
+    "is_binder": true
+  },
+  {
+    "pos": 263,
+    "length": 9,
+    "peptide": "FIAPEYAYK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 88.1,
+    "percentile_rank": 11.62,
+    "is_binder": true
+  },
+  {
+    "pos": 265,
+    "length": 9,
+    "peptide": "APEYAYKIV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 494.6,
+    "percentile_rank": 46.97,
+    "is_binder": true
+  },
+  {
+    "pos": 266,
+    "length": 9,
+    "peptide": "PEYAYKIVK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 190.3,
+    "percentile_rank": 27.39,
+    "is_binder": true
+  },
+  {
+    "pos": 266,
+    "length": 9,
+    "peptide": "PEYAYKIVK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 287.6,
+    "percentile_rank": 35.86,
+    "is_binder": true
+  },
+  {
+    "pos": 267,
+    "length": 9,
+    "peptide": "EYAYKIVKK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 401.6,
+    "percentile_rank": 42.7,
+    "is_binder": true
+  },
+  {
+    "pos": 269,
+    "length": 9,
+    "peptide": "AYKIVKKGD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 185.2,
+    "percentile_rank": 26.84,
+    "is_binder": true
+  },
+  {
+    "pos": 269,
+    "length": 9,
+    "peptide": "AYKIVKKGD",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 79.9,
+    "percentile_rank": 9.61,
+    "is_binder": true
+  },
+  {
+    "pos": 270,
+    "length": 9,
+    "peptide": "YKIVKKGDS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 366.9,
+    "percentile_rank": 40.85,
+    "is_binder": true
+  },
+  {
+    "pos": 271,
+    "length": 9,
+    "peptide": "KIVKKGDST",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 128.4,
+    "percentile_rank": 19.33,
+    "is_binder": true
+  },
+  {
+    "pos": 271,
+    "length": 9,
+    "peptide": "KIVKKGDST",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 278.9,
+    "percentile_rank": 35.23,
+    "is_binder": true
+  },
+  {
+    "pos": 272,
+    "length": 9,
+    "peptide": "IVKKGDSTI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 219.4,
+    "percentile_rank": 30.31,
+    "is_binder": true
+  },
+  {
+    "pos": 272,
+    "length": 9,
+    "peptide": "IVKKGDSTI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 196.8,
+    "percentile_rank": 28.08,
+    "is_binder": true
+  },
+  {
+    "pos": 273,
+    "length": 9,
+    "peptide": "VKKGDSTIM",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 105.7,
+    "percentile_rank": 15.35,
+    "is_binder": true
+  },
+  {
+    "pos": 274,
+    "length": 9,
+    "peptide": "KKGDSTIMK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 194.2,
+    "percentile_rank": 27.81,
+    "is_binder": true
+  },
+  {
+    "pos": 275,
+    "length": 9,
+    "peptide": "KGDSTIMKS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 231.1,
+    "percentile_rank": 31.38,
+    "is_binder": true
+  },
+  {
+    "pos": 276,
+    "length": 9,
+    "peptide": "GDSTIMKSG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 110.4,
+    "percentile_rank": 16.24,
+    "is_binder": true
+  },
+  {
+    "pos": 276,
+    "length": 9,
+    "peptide": "GDSTIMKSG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 74.5,
+    "percentile_rank": 8.16,
+    "is_binder": true
+  },
+  {
+    "pos": 277,
+    "length": 9,
+    "peptide": "DSTIMKSGV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 55.4,
+    "percentile_rank": 2.09,
+    "is_binder": true
+  },
+  {
+    "pos": 277,
+    "length": 9,
+    "peptide": "DSTIMKSGV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 65.6,
+    "percentile_rank": 5.56,
+    "is_binder": true
+  },
+  {
+    "pos": 278,
+    "length": 9,
+    "peptide": "STIMKSGVE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 134.9,
+    "percentile_rank": 20.35,
+    "is_binder": true
+  },
+  {
+    "pos": 279,
+    "length": 9,
+    "peptide": "TIMKSGVEY",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 204.9,
+    "percentile_rank": 28.91,
+    "is_binder": true
+  },
+  {
+    "pos": 279,
+    "length": 9,
+    "peptide": "TIMKSGVEY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 100.8,
+    "percentile_rank": 14.38,
+    "is_binder": true
+  },
+  {
+    "pos": 280,
+    "length": 9,
+    "peptide": "IMKSGVEYG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 59.5,
+    "percentile_rank": 3.56,
+    "is_binder": true
+  },
+  {
+    "pos": 280,
+    "length": 9,
+    "peptide": "IMKSGVEYG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 406.3,
+    "percentile_rank": 42.94,
+    "is_binder": true
+  },
+  {
+    "pos": 281,
+    "length": 9,
+    "peptide": "MKSGVEYGH",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 68.9,
+    "percentile_rank": 6.56,
+    "is_binder": true
+  },
+  {
+    "pos": 281,
+    "length": 9,
+    "peptide": "MKSGVEYGH",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 96.2,
+    "percentile_rank": 13.42,
+    "is_binder": true
+  },
+  {
+    "pos": 282,
+    "length": 9,
+    "peptide": "KSGVEYGHC",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 65.4,
+    "percentile_rank": 5.49,
+    "is_binder": true
+  },
+  {
+    "pos": 285,
+    "length": 9,
+    "peptide": "VEYGHCNTK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 67.6,
+    "percentile_rank": 6.18,
+    "is_binder": true
+  },
+  {
+    "pos": 286,
+    "length": 9,
+    "peptide": "EYGHCNTKC",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 55.3,
+    "percentile_rank": 2.06,
+    "is_binder": true
+  },
+  {
+    "pos": 286,
+    "length": 9,
+    "peptide": "EYGHCNTKC",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 198.0,
+    "percentile_rank": 28.21,
+    "is_binder": true
+  },
+  {
+    "pos": 287,
+    "length": 9,
+    "peptide": "YGHCNTKCQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 143.4,
+    "percentile_rank": 21.6,
+    "is_binder": true
+  },
+  {
+    "pos": 287,
+    "length": 9,
+    "peptide": "YGHCNTKCQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 55.4,
+    "percentile_rank": 2.1,
+    "is_binder": true
+  },
+  {
+    "pos": 287,
+    "length": 9,
+    "peptide": "YGHCNTKCQ",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 83.1,
+    "percentile_rank": 10.41,
+    "is_binder": true
+  },
+  {
+    "pos": 288,
+    "length": 9,
+    "peptide": "GHCNTKCQT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 93.0,
+    "percentile_rank": 12.71,
+    "is_binder": true
+  },
+  {
+    "pos": 288,
+    "length": 9,
+    "peptide": "GHCNTKCQT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 110.3,
+    "percentile_rank": 16.22,
+    "is_binder": true
+  },
+  {
+    "pos": 289,
+    "length": 9,
+    "peptide": "HCNTKCQTP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 185.7,
+    "percentile_rank": 26.89,
+    "is_binder": true
+  },
+  {
+    "pos": 290,
+    "length": 9,
+    "peptide": "CNTKCQTPV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 72.1,
+    "percentile_rank": 7.49,
+    "is_binder": true
+  },
+  {
+    "pos": 291,
+    "length": 9,
+    "peptide": "NTKCQTPVG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 318.5,
+    "percentile_rank": 37.95,
+    "is_binder": true
+  },
+  {
+    "pos": 292,
+    "length": 9,
+    "peptide": "TKCQTPVGA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 140.3,
+    "percentile_rank": 21.14,
+    "is_binder": true
+  },
+  {
+    "pos": 293,
+    "length": 9,
+    "peptide": "KCQTPVGAI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 142.2,
+    "percentile_rank": 21.42,
+    "is_binder": true
+  },
+  {
+    "pos": 293,
+    "length": 9,
+    "peptide": "KCQTPVGAI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 173.0,
+    "percentile_rank": 25.44,
+    "is_binder": true
+  },
+  {
+    "pos": 294,
+    "length": 9,
+    "peptide": "CQTPVGAIN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 66.7,
+    "percentile_rank": 5.92,
+    "is_binder": true
+  },
+  {
+    "pos": 294,
+    "length": 9,
+    "peptide": "CQTPVGAIN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 151.9,
+    "percentile_rank": 22.77,
+    "is_binder": true
+  },
+  {
+    "pos": 294,
+    "length": 9,
+    "peptide": "CQTPVGAIN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 302.7,
+    "percentile_rank": 36.91,
+    "is_binder": true
+  },
+  {
+    "pos": 296,
+    "length": 9,
+    "peptide": "TPVGAINSS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 83.2,
+    "percentile_rank": 10.43,
+    "is_binder": true
+  },
+  {
+    "pos": 296,
+    "length": 9,
+    "peptide": "TPVGAINSS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 54.4,
+    "percentile_rank": 1.71,
+    "is_binder": true
+  },
+  {
+    "pos": 297,
+    "length": 9,
+    "peptide": "PVGAINSSM",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 172.1,
+    "percentile_rank": 25.33,
+    "is_binder": true
+  },
+  {
+    "pos": 298,
+    "length": 9,
+    "peptide": "VGAINSSMP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 297.3,
+    "percentile_rank": 36.54,
+    "is_binder": true
+  },
+  {
+    "pos": 298,
+    "length": 9,
+    "peptide": "VGAINSSMP",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 167.1,
+    "percentile_rank": 24.73,
+    "is_binder": true
+  },
+  {
+    "pos": 299,
+    "length": 9,
+    "peptide": "GAINSSMPF",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 201.9,
+    "percentile_rank": 28.61,
+    "is_binder": true
+  },
+  {
+    "pos": 299,
+    "length": 9,
+    "peptide": "GAINSSMPF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 260.4,
+    "percentile_rank": 33.82,
+    "is_binder": true
+  },
+  {
+    "pos": 300,
+    "length": 9,
+    "peptide": "AINSSMPFH",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 231.0,
+    "percentile_rank": 31.37,
+    "is_binder": true
+  },
+  {
+    "pos": 300,
+    "length": 9,
+    "peptide": "AINSSMPFH",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 93.8,
+    "percentile_rank": 12.89,
+    "is_binder": true
+  },
+  {
+    "pos": 300,
+    "length": 9,
+    "peptide": "AINSSMPFH",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 130.2,
+    "percentile_rank": 19.61,
+    "is_binder": true
+  },
+  {
+    "pos": 301,
+    "length": 9,
+    "peptide": "INSSMPFHN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 65.6,
+    "percentile_rank": 5.58,
+    "is_binder": true
+  },
+  {
+    "pos": 301,
+    "length": 9,
+    "peptide": "INSSMPFHN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 196.6,
+    "percentile_rank": 28.06,
+    "is_binder": true
+  },
+  {
+    "pos": 302,
+    "length": 9,
+    "peptide": "NSSMPFHNI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 106.4,
+    "percentile_rank": 15.47,
+    "is_binder": true
+  },
+  {
+    "pos": 302,
+    "length": 9,
+    "peptide": "NSSMPFHNI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 243.2,
+    "percentile_rank": 32.42,
+    "is_binder": true
+  },
+  {
+    "pos": 304,
+    "length": 9,
+    "peptide": "SMPFHNIHP",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 392.5,
+    "percentile_rank": 42.23,
+    "is_binder": true
+  },
+  {
+    "pos": 304,
+    "length": 9,
+    "peptide": "SMPFHNIHP",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 279.0,
+    "percentile_rank": 35.24,
+    "is_binder": true
+  },
+  {
+    "pos": 304,
+    "length": 9,
+    "peptide": "SMPFHNIHP",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 91.7,
+    "percentile_rank": 12.42,
+    "is_binder": true
+  },
+  {
+    "pos": 305,
+    "length": 9,
+    "peptide": "MPFHNIHPL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 490.2,
+    "percentile_rank": 46.79,
+    "is_binder": true
+  },
+  {
+    "pos": 305,
+    "length": 9,
+    "peptide": "MPFHNIHPL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 275.1,
+    "percentile_rank": 34.95,
+    "is_binder": true
+  },
+  {
+    "pos": 305,
+    "length": 9,
+    "peptide": "MPFHNIHPL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 346.4,
+    "percentile_rank": 39.67,
+    "is_binder": true
+  },
+  {
+    "pos": 306,
+    "length": 9,
+    "peptide": "PFHNIHPLT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 92.0,
+    "percentile_rank": 12.49,
+    "is_binder": true
+  },
+  {
+    "pos": 307,
+    "length": 9,
+    "peptide": "FHNIHPLTI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 63.0,
+    "percentile_rank": 4.74,
+    "is_binder": true
+  },
+  {
+    "pos": 307,
+    "length": 9,
+    "peptide": "FHNIHPLTI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 253.2,
+    "percentile_rank": 33.25,
+    "is_binder": true
+  },
+  {
+    "pos": 307,
+    "length": 9,
+    "peptide": "FHNIHPLTI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 240.5,
+    "percentile_rank": 32.19,
+    "is_binder": true
+  },
+  {
+    "pos": 309,
+    "length": 9,
+    "peptide": "NIHPLTIGE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 383.9,
+    "percentile_rank": 41.78,
+    "is_binder": true
+  },
+  {
+    "pos": 309,
+    "length": 9,
+    "peptide": "NIHPLTIGE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 239.2,
+    "percentile_rank": 32.08,
+    "is_binder": true
+  },
+  {
+    "pos": 309,
+    "length": 9,
+    "peptide": "NIHPLTIGE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 114.6,
+    "percentile_rank": 17.0,
+    "is_binder": true
+  },
+  {
+    "pos": 310,
+    "length": 9,
+    "peptide": "IHPLTIGEC",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 445.5,
+    "percentile_rank": 44.83,
+    "is_binder": true
+  },
+  {
+    "pos": 311,
+    "length": 9,
+    "peptide": "HPLTIGECP",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 216.6,
+    "percentile_rank": 30.05,
+    "is_binder": true
+  },
+  {
+    "pos": 312,
+    "length": 9,
+    "peptide": "PLTIGECPK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 101.5,
+    "percentile_rank": 14.52,
+    "is_binder": true
+  },
+  {
+    "pos": 312,
+    "length": 9,
+    "peptide": "PLTIGECPK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 209.0,
+    "percentile_rank": 29.32,
+    "is_binder": true
+  },
+  {
+    "pos": 313,
+    "length": 9,
+    "peptide": "LTIGECPKY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 305.6,
+    "percentile_rank": 37.1,
+    "is_binder": true
+  },
+  {
+    "pos": 314,
+    "length": 9,
+    "peptide": "TIGECPKYV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 118.7,
+    "percentile_rank": 17.72,
+    "is_binder": true
+  },
+  {
+    "pos": 314,
+    "length": 9,
+    "peptide": "TIGECPKYV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 114.9,
+    "percentile_rank": 17.05,
+    "is_binder": true
+  },
+  {
+    "pos": 315,
+    "length": 9,
+    "peptide": "IGECPKYVK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 390.9,
+    "percentile_rank": 42.15,
+    "is_binder": true
+  },
+  {
+    "pos": 315,
+    "length": 9,
+    "peptide": "IGECPKYVK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 472.4,
+    "percentile_rank": 46.03,
+    "is_binder": true
+  },
+  {
+    "pos": 318,
+    "length": 9,
+    "peptide": "CPKYVKSNK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 121.6,
+    "percentile_rank": 18.22,
+    "is_binder": true
+  },
+  {
+    "pos": 318,
+    "length": 9,
+    "peptide": "CPKYVKSNK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 437.1,
+    "percentile_rank": 44.44,
+    "is_binder": true
+  },
+  {
+    "pos": 320,
+    "length": 9,
+    "peptide": "KYVKSNKLV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 407.3,
+    "percentile_rank": 42.99,
+    "is_binder": true
+  },
+  {
+    "pos": 321,
+    "length": 9,
+    "peptide": "YVKSNKLVL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 149.8,
+    "percentile_rank": 22.49,
+    "is_binder": true
+  },
+  {
+    "pos": 323,
+    "length": 9,
+    "peptide": "KSNKLVLAT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 158.7,
+    "percentile_rank": 23.67,
+    "is_binder": true
+  },
+  {
+    "pos": 325,
+    "length": 9,
+    "peptide": "NKLVLATGL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 60.6,
+    "percentile_rank": 3.93,
+    "is_binder": true
+  },
+  {
+    "pos": 326,
+    "length": 9,
+    "peptide": "KLVLATGLR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 427.2,
+    "percentile_rank": 43.97,
+    "is_binder": true
+  },
+  {
+    "pos": 326,
+    "length": 9,
+    "peptide": "KLVLATGLR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 65.6,
+    "percentile_rank": 5.57,
+    "is_binder": true
+  },
+  {
+    "pos": 327,
+    "length": 9,
+    "peptide": "LVLATGLRN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 62.6,
+    "percentile_rank": 4.61,
+    "is_binder": true
+  },
+  {
+    "pos": 328,
+    "length": 9,
+    "peptide": "VLATGLRNS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 74.1,
+    "percentile_rank": 8.06,
+    "is_binder": true
+  },
+  {
+    "pos": 329,
+    "length": 9,
+    "peptide": "LATGLRNSP",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 376.1,
+    "percentile_rank": 41.36,
+    "is_binder": true
+  },
+  {
+    "pos": 330,
+    "length": 9,
+    "peptide": "ATGLRNSPL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 419.2,
+    "percentile_rank": 43.58,
+    "is_binder": true
+  },
+  {
+    "pos": 330,
+    "length": 9,
+    "peptide": "ATGLRNSPL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 208.2,
+    "percentile_rank": 29.24,
+    "is_binder": true
+  },
+  {
+    "pos": 331,
+    "length": 9,
+    "peptide": "TGLRNSPLR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 377.3,
+    "percentile_rank": 41.42,
+    "is_binder": true
+  },
+  {
+    "pos": 332,
+    "length": 9,
+    "peptide": "GLRNSPLRE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 138.1,
+    "percentile_rank": 20.82,
+    "is_binder": true
+  },
+  {
+    "pos": 332,
+    "length": 9,
+    "peptide": "GLRNSPLRE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 186.9,
+    "percentile_rank": 27.02,
+    "is_binder": true
+  },
+  {
+    "pos": 333,
+    "length": 9,
+    "peptide": "LRNSPLREK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 126.0,
+    "percentile_rank": 18.94,
+    "is_binder": true
+  },
+  {
+    "pos": 334,
+    "length": 9,
+    "peptide": "RNSPLREKR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 179.1,
+    "percentile_rank": 26.15,
+    "is_binder": true
+  },
+  {
+    "pos": 334,
+    "length": 9,
+    "peptide": "RNSPLREKR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 249.2,
+    "percentile_rank": 32.92,
+    "is_binder": true
+  },
+  {
+    "pos": 334,
+    "length": 9,
+    "peptide": "RNSPLREKR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 128.9,
+    "percentile_rank": 19.41,
+    "is_binder": true
+  },
+  {
+    "pos": 335,
+    "length": 9,
+    "peptide": "NSPLREKRR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 105.3,
+    "percentile_rank": 15.27,
+    "is_binder": true
+  },
+  {
+    "pos": 336,
+    "length": 9,
+    "peptide": "SPLREKRRK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 173.4,
+    "percentile_rank": 25.49,
+    "is_binder": true
+  },
+  {
+    "pos": 337,
+    "length": 9,
+    "peptide": "PLREKRRKR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 195.2,
+    "percentile_rank": 27.92,
+    "is_binder": true
+  },
+  {
+    "pos": 337,
+    "length": 9,
+    "peptide": "PLREKRRKR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 85.3,
+    "percentile_rank": 10.95,
+    "is_binder": true
+  },
+  {
+    "pos": 337,
+    "length": 9,
+    "peptide": "PLREKRRKR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 329.9,
+    "percentile_rank": 38.67,
+    "is_binder": true
+  },
+  {
+    "pos": 338,
+    "length": 9,
+    "peptide": "LREKRRKRG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 127.7,
+    "percentile_rank": 19.22,
+    "is_binder": true
+  },
+  {
+    "pos": 338,
+    "length": 9,
+    "peptide": "LREKRRKRG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 281.2,
+    "percentile_rank": 35.4,
+    "is_binder": true
+  },
+  {
+    "pos": 339,
+    "length": 9,
+    "peptide": "REKRRKRGL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 67.7,
+    "percentile_rank": 6.2,
+    "is_binder": true
+  },
+  {
+    "pos": 339,
+    "length": 9,
+    "peptide": "REKRRKRGL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 247.5,
+    "percentile_rank": 32.78,
+    "is_binder": true
+  },
+  {
+    "pos": 341,
+    "length": 9,
+    "peptide": "KRRKRGLFG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 127.6,
+    "percentile_rank": 19.21,
+    "is_binder": true
+  },
+  {
+    "pos": 342,
+    "length": 9,
+    "peptide": "RRKRGLFGA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 124.1,
+    "percentile_rank": 18.64,
+    "is_binder": true
+  },
+  {
+    "pos": 342,
+    "length": 9,
+    "peptide": "RRKRGLFGA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 160.9,
+    "percentile_rank": 23.96,
+    "is_binder": true
+  },
+  {
+    "pos": 343,
+    "length": 9,
+    "peptide": "RKRGLFGAI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 87.8,
+    "percentile_rank": 11.53,
+    "is_binder": true
+  },
+  {
+    "pos": 343,
+    "length": 9,
+    "peptide": "RKRGLFGAI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 268.4,
+    "percentile_rank": 34.44,
+    "is_binder": true
+  },
+  {
+    "pos": 344,
+    "length": 9,
+    "peptide": "KRGLFGAIA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 254.1,
+    "percentile_rank": 33.32,
+    "is_binder": true
+  },
+  {
+    "pos": 345,
+    "length": 9,
+    "peptide": "RGLFGAIAG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 102.7,
+    "percentile_rank": 14.75,
+    "is_binder": true
+  },
+  {
+    "pos": 346,
+    "length": 9,
+    "peptide": "GLFGAIAGF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 103.8,
+    "percentile_rank": 14.98,
+    "is_binder": true
+  },
+  {
+    "pos": 347,
+    "length": 9,
+    "peptide": "LFGAIAGFI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 75.5,
+    "percentile_rank": 8.46,
+    "is_binder": true
+  },
+  {
+    "pos": 350,
+    "length": 9,
+    "peptide": "AIAGFIEGG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 167.8,
+    "percentile_rank": 24.81,
+    "is_binder": true
+  },
+  {
+    "pos": 350,
+    "length": 9,
+    "peptide": "AIAGFIEGG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 306.2,
+    "percentile_rank": 37.14,
+    "is_binder": true
+  },
+  {
+    "pos": 351,
+    "length": 9,
+    "peptide": "IAGFIEGGW",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 115.1,
+    "percentile_rank": 17.09,
+    "is_binder": true
+  },
+  {
+    "pos": 351,
+    "length": 9,
+    "peptide": "IAGFIEGGW",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 242.5,
+    "percentile_rank": 32.36,
+    "is_binder": true
+  },
+  {
+    "pos": 352,
+    "length": 9,
+    "peptide": "AGFIEGGWQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 101.2,
+    "percentile_rank": 14.45,
+    "is_binder": true
+  },
+  {
+    "pos": 353,
+    "length": 9,
+    "peptide": "GFIEGGWQG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 98.9,
+    "percentile_rank": 13.98,
+    "is_binder": true
+  },
+  {
+    "pos": 354,
+    "length": 9,
+    "peptide": "FIEGGWQGM",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 145.2,
+    "percentile_rank": 21.85,
+    "is_binder": true
+  },
+  {
+    "pos": 354,
+    "length": 9,
+    "peptide": "FIEGGWQGM",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 88.1,
+    "percentile_rank": 11.6,
+    "is_binder": true
+  },
+  {
+    "pos": 355,
+    "length": 9,
+    "peptide": "IEGGWQGMV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 168.9,
+    "percentile_rank": 24.95,
+    "is_binder": true
+  },
+  {
+    "pos": 355,
+    "length": 9,
+    "peptide": "IEGGWQGMV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 214.6,
+    "percentile_rank": 29.86,
+    "is_binder": true
+  },
+  {
+    "pos": 355,
+    "length": 9,
+    "peptide": "IEGGWQGMV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 466.2,
+    "percentile_rank": 45.76,
+    "is_binder": true
+  },
+  {
+    "pos": 356,
+    "length": 9,
+    "peptide": "EGGWQGMVD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 319.6,
+    "percentile_rank": 38.02,
+    "is_binder": true
+  },
+  {
+    "pos": 356,
+    "length": 9,
+    "peptide": "EGGWQGMVD",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 162.9,
+    "percentile_rank": 24.21,
+    "is_binder": true
+  },
+  {
+    "pos": 357,
+    "length": 9,
+    "peptide": "GGWQGMVDG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 194.1,
+    "percentile_rank": 27.8,
+    "is_binder": true
+  },
+  {
+    "pos": 357,
+    "length": 9,
+    "peptide": "GGWQGMVDG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 145.3,
+    "percentile_rank": 21.87,
+    "is_binder": true
+  },
+  {
+    "pos": 358,
+    "length": 9,
+    "peptide": "GWQGMVDGW",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 92.9,
+    "percentile_rank": 12.7,
+    "is_binder": true
+  },
+  {
+    "pos": 359,
+    "length": 9,
+    "peptide": "WQGMVDGWY",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 122.3,
+    "percentile_rank": 18.34,
+    "is_binder": true
+  },
+  {
+    "pos": 359,
+    "length": 9,
+    "peptide": "WQGMVDGWY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 58.1,
+    "percentile_rank": 3.08,
+    "is_binder": true
+  },
+  {
+    "pos": 360,
+    "length": 9,
+    "peptide": "QGMVDGWYG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 72.1,
+    "percentile_rank": 7.5,
+    "is_binder": true
+  },
+  {
+    "pos": 361,
+    "length": 9,
+    "peptide": "GMVDGWYGY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 91.6,
+    "percentile_rank": 12.41,
+    "is_binder": true
+  },
+  {
+    "pos": 363,
+    "length": 9,
+    "peptide": "VDGWYGYHH",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 158.7,
+    "percentile_rank": 23.67,
+    "is_binder": true
+  },
+  {
+    "pos": 364,
+    "length": 9,
+    "peptide": "DGWYGYHHS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 136.1,
+    "percentile_rank": 20.53,
+    "is_binder": true
+  },
+  {
+    "pos": 364,
+    "length": 9,
+    "peptide": "DGWYGYHHS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 260.8,
+    "percentile_rank": 33.85,
+    "is_binder": true
+  },
+  {
+    "pos": 364,
+    "length": 9,
+    "peptide": "DGWYGYHHS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 428.1,
+    "percentile_rank": 44.01,
+    "is_binder": true
+  },
+  {
+    "pos": 367,
+    "length": 9,
+    "peptide": "YGYHHSNEQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 109.5,
+    "percentile_rank": 16.07,
+    "is_binder": true
+  },
+  {
+    "pos": 367,
+    "length": 9,
+    "peptide": "YGYHHSNEQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 496.0,
+    "percentile_rank": 47.03,
+    "is_binder": true
+  },
+  {
+    "pos": 368,
+    "length": 9,
+    "peptide": "GYHHSNEQG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 248.1,
+    "percentile_rank": 32.83,
+    "is_binder": true
+  },
+  {
+    "pos": 369,
+    "length": 9,
+    "peptide": "YHHSNEQGS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 167.2,
+    "percentile_rank": 24.74,
+    "is_binder": true
+  },
+  {
+    "pos": 370,
+    "length": 9,
+    "peptide": "HHSNEQGSG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 51.5,
+    "percentile_rank": 0.62,
+    "is_binder": true
+  },
+  {
+    "pos": 370,
+    "length": 9,
+    "peptide": "HHSNEQGSG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 162.1,
+    "percentile_rank": 24.11,
+    "is_binder": true
+  },
+  {
+    "pos": 371,
+    "length": 9,
+    "peptide": "HSNEQGSGY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 381.9,
+    "percentile_rank": 41.67,
+    "is_binder": true
+  },
+  {
+    "pos": 371,
+    "length": 9,
+    "peptide": "HSNEQGSGY",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 60.7,
+    "percentile_rank": 3.96,
+    "is_binder": true
+  },
+  {
+    "pos": 373,
+    "length": 9,
+    "peptide": "NEQGSGYAA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 316.9,
+    "percentile_rank": 37.85,
+    "is_binder": true
+  },
+  {
+    "pos": 373,
+    "length": 9,
+    "peptide": "NEQGSGYAA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 79.8,
+    "percentile_rank": 9.58,
+    "is_binder": true
+  },
+  {
+    "pos": 374,
+    "length": 9,
+    "peptide": "EQGSGYAAD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 209.0,
+    "percentile_rank": 29.32,
+    "is_binder": true
+  },
+  {
+    "pos": 374,
+    "length": 9,
+    "peptide": "EQGSGYAAD",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 55.9,
+    "percentile_rank": 2.29,
+    "is_binder": true
+  },
+  {
+    "pos": 375,
+    "length": 9,
+    "peptide": "QGSGYAADK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 94.1,
+    "percentile_rank": 12.97,
+    "is_binder": true
+  },
+  {
+    "pos": 375,
+    "length": 9,
+    "peptide": "QGSGYAADK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 442.9,
+    "percentile_rank": 44.71,
+    "is_binder": true
+  },
+  {
+    "pos": 376,
+    "length": 9,
+    "peptide": "GSGYAADKE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 250.8,
+    "percentile_rank": 33.05,
+    "is_binder": true
+  },
+  {
+    "pos": 376,
+    "length": 9,
+    "peptide": "GSGYAADKE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 82.1,
+    "percentile_rank": 10.16,
+    "is_binder": true
+  },
+  {
+    "pos": 377,
+    "length": 9,
+    "peptide": "SGYAADKES",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 261.1,
+    "percentile_rank": 33.88,
+    "is_binder": true
+  },
+  {
+    "pos": 377,
+    "length": 9,
+    "peptide": "SGYAADKES",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 74.9,
+    "percentile_rank": 8.27,
+    "is_binder": true
+  },
+  {
+    "pos": 379,
+    "length": 9,
+    "peptide": "YAADKESTQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 185.5,
+    "percentile_rank": 26.87,
+    "is_binder": true
+  },
+  {
+    "pos": 379,
+    "length": 9,
+    "peptide": "YAADKESTQ",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 202.4,
+    "percentile_rank": 28.66,
+    "is_binder": true
+  },
+  {
+    "pos": 380,
+    "length": 9,
+    "peptide": "AADKESTQK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 149.7,
+    "percentile_rank": 22.48,
+    "is_binder": true
+  },
+  {
+    "pos": 380,
+    "length": 9,
+    "peptide": "AADKESTQK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 76.0,
+    "percentile_rank": 8.57,
+    "is_binder": true
+  },
+  {
+    "pos": 381,
+    "length": 9,
+    "peptide": "ADKESTQKA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 328.0,
+    "percentile_rank": 38.55,
+    "is_binder": true
+  },
+  {
+    "pos": 383,
+    "length": 9,
+    "peptide": "KESTQKAID",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 60.8,
+    "percentile_rank": 4.02,
+    "is_binder": true
+  },
+  {
+    "pos": 383,
+    "length": 9,
+    "peptide": "KESTQKAID",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 173.1,
+    "percentile_rank": 25.45,
+    "is_binder": true
+  },
+  {
+    "pos": 383,
+    "length": 9,
+    "peptide": "KESTQKAID",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 57.8,
+    "percentile_rank": 2.98,
+    "is_binder": true
+  },
+  {
+    "pos": 384,
+    "length": 9,
+    "peptide": "ESTQKAIDG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 149.3,
+    "percentile_rank": 22.42,
+    "is_binder": true
+  },
+  {
+    "pos": 385,
+    "length": 9,
+    "peptide": "STQKAIDGV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 181.2,
+    "percentile_rank": 26.39,
+    "is_binder": true
+  },
+  {
+    "pos": 385,
+    "length": 9,
+    "peptide": "STQKAIDGV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 247.2,
+    "percentile_rank": 32.76,
+    "is_binder": true
+  },
+  {
+    "pos": 386,
+    "length": 9,
+    "peptide": "TQKAIDGVT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 450.1,
+    "percentile_rank": 45.04,
+    "is_binder": true
+  },
+  {
+    "pos": 386,
+    "length": 9,
+    "peptide": "TQKAIDGVT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 60.6,
+    "percentile_rank": 3.95,
+    "is_binder": true
+  },
+  {
+    "pos": 386,
+    "length": 9,
+    "peptide": "TQKAIDGVT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 95.1,
+    "percentile_rank": 13.17,
+    "is_binder": true
+  },
+  {
+    "pos": 387,
+    "length": 9,
+    "peptide": "QKAIDGVTN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 472.9,
+    "percentile_rank": 46.05,
+    "is_binder": true
+  },
+  {
+    "pos": 387,
+    "length": 9,
+    "peptide": "QKAIDGVTN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 198.8,
+    "percentile_rank": 28.29,
+    "is_binder": true
+  },
+  {
+    "pos": 387,
+    "length": 9,
+    "peptide": "QKAIDGVTN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 134.0,
+    "percentile_rank": 20.21,
+    "is_binder": true
+  },
+  {
+    "pos": 388,
+    "length": 9,
+    "peptide": "KAIDGVTNK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 298.2,
+    "percentile_rank": 36.6,
+    "is_binder": true
+  },
+  {
+    "pos": 388,
+    "length": 9,
+    "peptide": "KAIDGVTNK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 116.2,
+    "percentile_rank": 17.29,
+    "is_binder": true
+  },
+  {
+    "pos": 389,
+    "length": 9,
+    "peptide": "AIDGVTNKV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 199.4,
+    "percentile_rank": 28.35,
+    "is_binder": true
+  },
+  {
+    "pos": 389,
+    "length": 9,
+    "peptide": "AIDGVTNKV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 162.0,
+    "percentile_rank": 24.09,
+    "is_binder": true
+  },
+  {
+    "pos": 390,
+    "length": 9,
+    "peptide": "IDGVTNKVN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 241.9,
+    "percentile_rank": 32.31,
+    "is_binder": true
+  },
+  {
+    "pos": 390,
+    "length": 9,
+    "peptide": "IDGVTNKVN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 114.1,
+    "percentile_rank": 16.91,
+    "is_binder": true
+  },
+  {
+    "pos": 392,
+    "length": 9,
+    "peptide": "GVTNKVNSI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 324.1,
+    "percentile_rank": 38.31,
+    "is_binder": true
+  },
+  {
+    "pos": 392,
+    "length": 9,
+    "peptide": "GVTNKVNSI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 346.4,
+    "percentile_rank": 39.67,
+    "is_binder": true
+  },
+  {
+    "pos": 393,
+    "length": 9,
+    "peptide": "VTNKVNSII",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 293.0,
+    "percentile_rank": 36.24,
+    "is_binder": true
+  },
+  {
+    "pos": 393,
+    "length": 9,
+    "peptide": "VTNKVNSII",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 91.3,
+    "percentile_rank": 12.34,
+    "is_binder": true
+  },
+  {
+    "pos": 394,
+    "length": 9,
+    "peptide": "TNKVNSIID",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 71.1,
+    "percentile_rank": 7.23,
+    "is_binder": true
+  },
+  {
+    "pos": 394,
+    "length": 9,
+    "peptide": "TNKVNSIID",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 50.5,
+    "percentile_rank": 0.19,
+    "is_binder": true
+  },
+  {
+    "pos": 395,
+    "length": 9,
+    "peptide": "NKVNSIIDK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 89.1,
+    "percentile_rank": 11.83,
+    "is_binder": true
+  },
+  {
+    "pos": 395,
+    "length": 9,
+    "peptide": "NKVNSIIDK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 370.7,
+    "percentile_rank": 41.06,
+    "is_binder": true
+  },
+  {
+    "pos": 396,
+    "length": 9,
+    "peptide": "KVNSIIDKM",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 83.7,
+    "percentile_rank": 10.56,
+    "is_binder": true
+  },
+  {
+    "pos": 396,
+    "length": 9,
+    "peptide": "KVNSIIDKM",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 70.8,
+    "percentile_rank": 7.12,
+    "is_binder": true
+  },
+  {
+    "pos": 397,
+    "length": 9,
+    "peptide": "VNSIIDKMN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 92.6,
+    "percentile_rank": 12.64,
+    "is_binder": true
+  },
+  {
+    "pos": 397,
+    "length": 9,
+    "peptide": "VNSIIDKMN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 459.0,
+    "percentile_rank": 45.44,
+    "is_binder": true
+  },
+  {
+    "pos": 398,
+    "length": 9,
+    "peptide": "NSIIDKMNT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 111.2,
+    "percentile_rank": 16.38,
+    "is_binder": true
+  },
+  {
+    "pos": 399,
+    "length": 9,
+    "peptide": "SIIDKMNTQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 163.2,
+    "percentile_rank": 24.25,
+    "is_binder": true
+  },
+  {
+    "pos": 399,
+    "length": 9,
+    "peptide": "SIIDKMNTQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 62.1,
+    "percentile_rank": 4.45,
+    "is_binder": true
+  },
+  {
+    "pos": 399,
+    "length": 9,
+    "peptide": "SIIDKMNTQ",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 116.5,
+    "percentile_rank": 17.33,
+    "is_binder": true
+  },
+  {
+    "pos": 400,
+    "length": 9,
+    "peptide": "IIDKMNTQF",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 187.7,
+    "percentile_rank": 27.11,
+    "is_binder": true
+  },
+  {
+    "pos": 400,
+    "length": 9,
+    "peptide": "IIDKMNTQF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 175.0,
+    "percentile_rank": 25.68,
+    "is_binder": true
+  },
+  {
+    "pos": 401,
+    "length": 9,
+    "peptide": "IDKMNTQFE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 172.3,
+    "percentile_rank": 25.36,
+    "is_binder": true
+  },
+  {
+    "pos": 402,
+    "length": 9,
+    "peptide": "DKMNTQFEA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 312.3,
+    "percentile_rank": 37.55,
+    "is_binder": true
+  },
+  {
+    "pos": 402,
+    "length": 9,
+    "peptide": "DKMNTQFEA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 412.7,
+    "percentile_rank": 43.26,
+    "is_binder": true
+  },
+  {
+    "pos": 403,
+    "length": 9,
+    "peptide": "KMNTQFEAV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 425.2,
+    "percentile_rank": 43.87,
+    "is_binder": true
+  },
+  {
+    "pos": 403,
+    "length": 9,
+    "peptide": "KMNTQFEAV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 271.0,
+    "percentile_rank": 34.64,
+    "is_binder": true
+  },
+  {
+    "pos": 404,
+    "length": 9,
+    "peptide": "MNTQFEAVG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 443.2,
+    "percentile_rank": 44.72,
+    "is_binder": true
+  },
+  {
+    "pos": 405,
+    "length": 9,
+    "peptide": "NTQFEAVGR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 451.7,
+    "percentile_rank": 45.11,
+    "is_binder": true
+  },
+  {
+    "pos": 405,
+    "length": 9,
+    "peptide": "NTQFEAVGR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 62.1,
+    "percentile_rank": 4.44,
+    "is_binder": true
+  },
+  {
+    "pos": 406,
+    "length": 9,
+    "peptide": "TQFEAVGRE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 205.9,
+    "percentile_rank": 29.01,
+    "is_binder": true
+  },
+  {
+    "pos": 407,
+    "length": 9,
+    "peptide": "QFEAVGREF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 58.1,
+    "percentile_rank": 3.08,
+    "is_binder": true
+  },
+  {
+    "pos": 408,
+    "length": 9,
+    "peptide": "FEAVGREFN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 199.8,
+    "percentile_rank": 28.39,
+    "is_binder": true
+  },
+  {
+    "pos": 409,
+    "length": 9,
+    "peptide": "EAVGREFNN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 472.9,
+    "percentile_rank": 46.05,
+    "is_binder": true
+  },
+  {
+    "pos": 409,
+    "length": 9,
+    "peptide": "EAVGREFNN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 354.6,
+    "percentile_rank": 40.15,
+    "is_binder": true
+  },
+  {
+    "pos": 410,
+    "length": 9,
+    "peptide": "AVGREFNNL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 83.3,
+    "percentile_rank": 10.46,
+    "is_binder": true
+  },
+  {
+    "pos": 410,
+    "length": 9,
+    "peptide": "AVGREFNNL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 60.0,
+    "percentile_rank": 3.72,
+    "is_binder": true
+  },
+  {
+    "pos": 411,
+    "length": 9,
+    "peptide": "VGREFNNLE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 350.6,
+    "percentile_rank": 39.92,
+    "is_binder": true
+  },
+  {
+    "pos": 412,
+    "length": 9,
+    "peptide": "GREFNNLER",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 233.8,
+    "percentile_rank": 31.61,
+    "is_binder": true
+  },
+  {
+    "pos": 412,
+    "length": 9,
+    "peptide": "GREFNNLER",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 172.7,
+    "percentile_rank": 25.4,
+    "is_binder": true
+  },
+  {
+    "pos": 413,
+    "length": 9,
+    "peptide": "REFNNLERR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 95.6,
+    "percentile_rank": 13.29,
+    "is_binder": true
+  },
+  {
+    "pos": 414,
+    "length": 9,
+    "peptide": "EFNNLERRI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 309.0,
+    "percentile_rank": 37.33,
+    "is_binder": true
+  },
+  {
+    "pos": 414,
+    "length": 9,
+    "peptide": "EFNNLERRI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 385.6,
+    "percentile_rank": 41.87,
+    "is_binder": true
+  },
+  {
+    "pos": 415,
+    "length": 9,
+    "peptide": "FNNLERRIE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 366.4,
+    "percentile_rank": 40.82,
+    "is_binder": true
+  },
+  {
+    "pos": 415,
+    "length": 9,
+    "peptide": "FNNLERRIE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 125.3,
+    "percentile_rank": 18.83,
+    "is_binder": true
+  },
+  {
+    "pos": 416,
+    "length": 9,
+    "peptide": "NNLERRIEN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 58.4,
+    "percentile_rank": 3.17,
+    "is_binder": true
+  },
+  {
+    "pos": 417,
+    "length": 9,
+    "peptide": "NLERRIENL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 242.2,
+    "percentile_rank": 32.34,
+    "is_binder": true
+  },
+  {
+    "pos": 417,
+    "length": 9,
+    "peptide": "NLERRIENL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 60.8,
+    "percentile_rank": 4.02,
+    "is_binder": true
+  },
+  {
+    "pos": 418,
+    "length": 9,
+    "peptide": "LERRIENLN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 172.8,
+    "percentile_rank": 25.42,
+    "is_binder": true
+  },
+  {
+    "pos": 418,
+    "length": 9,
+    "peptide": "LERRIENLN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 341.3,
+    "percentile_rank": 39.37,
+    "is_binder": true
+  },
+  {
+    "pos": 419,
+    "length": 9,
+    "peptide": "ERRIENLNK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 97.9,
+    "percentile_rank": 13.78,
+    "is_binder": true
+  },
+  {
+    "pos": 419,
+    "length": 9,
+    "peptide": "ERRIENLNK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 207.1,
+    "percentile_rank": 29.13,
+    "is_binder": true
+  },
+  {
+    "pos": 421,
+    "length": 9,
+    "peptide": "RIENLNKKM",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 78.9,
+    "percentile_rank": 9.34,
+    "is_binder": true
+  },
+  {
+    "pos": 422,
+    "length": 9,
+    "peptide": "IENLNKKME",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 66.5,
+    "percentile_rank": 5.84,
+    "is_binder": true
+  },
+  {
+    "pos": 422,
+    "length": 9,
+    "peptide": "IENLNKKME",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 421.2,
+    "percentile_rank": 43.68,
+    "is_binder": true
+  },
+  {
+    "pos": 423,
+    "length": 9,
+    "peptide": "ENLNKKMED",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 56.7,
+    "percentile_rank": 2.59,
+    "is_binder": true
+  },
+  {
+    "pos": 423,
+    "length": 9,
+    "peptide": "ENLNKKMED",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 163.8,
+    "percentile_rank": 24.32,
+    "is_binder": true
+  },
+  {
+    "pos": 424,
+    "length": 9,
+    "peptide": "NLNKKMEDG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 373.2,
+    "percentile_rank": 41.2,
+    "is_binder": true
+  },
+  {
+    "pos": 424,
+    "length": 9,
+    "peptide": "NLNKKMEDG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 287.9,
+    "percentile_rank": 35.88,
+    "is_binder": true
+  },
+  {
+    "pos": 425,
+    "length": 9,
+    "peptide": "LNKKMEDGF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 144.8,
+    "percentile_rank": 21.8,
+    "is_binder": true
+  },
+  {
+    "pos": 425,
+    "length": 9,
+    "peptide": "LNKKMEDGF",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 56.2,
+    "percentile_rank": 2.39,
+    "is_binder": true
+  },
+  {
+    "pos": 426,
+    "length": 9,
+    "peptide": "NKKMEDGFL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 223.8,
+    "percentile_rank": 30.72,
+    "is_binder": true
+  },
+  {
+    "pos": 426,
+    "length": 9,
+    "peptide": "NKKMEDGFL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 253.4,
+    "percentile_rank": 33.26,
+    "is_binder": true
+  },
+  {
+    "pos": 426,
+    "length": 9,
+    "peptide": "NKKMEDGFL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 121.2,
+    "percentile_rank": 18.14,
+    "is_binder": true
+  },
+  {
+    "pos": 427,
+    "length": 9,
+    "peptide": "KKMEDGFLD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 346.7,
+    "percentile_rank": 39.69,
+    "is_binder": true
+  },
+  {
+    "pos": 428,
+    "length": 9,
+    "peptide": "KMEDGFLDV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 305.0,
+    "percentile_rank": 37.06,
+    "is_binder": true
+  },
+  {
+    "pos": 428,
+    "length": 9,
+    "peptide": "KMEDGFLDV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 147.3,
+    "percentile_rank": 22.14,
+    "is_binder": true
+  },
+  {
+    "pos": 428,
+    "length": 9,
+    "peptide": "KMEDGFLDV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 268.6,
+    "percentile_rank": 34.46,
+    "is_binder": true
+  },
+  {
+    "pos": 429,
+    "length": 9,
+    "peptide": "MEDGFLDVW",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 354.6,
+    "percentile_rank": 40.15,
+    "is_binder": true
+  },
+  {
+    "pos": 431,
+    "length": 9,
+    "peptide": "DGFLDVWTY",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 424.5,
+    "percentile_rank": 43.84,
+    "is_binder": true
+  },
+  {
+    "pos": 432,
+    "length": 9,
+    "peptide": "GFLDVWTYN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 50.7,
+    "percentile_rank": 0.28,
+    "is_binder": true
+  },
+  {
+    "pos": 432,
+    "length": 9,
+    "peptide": "GFLDVWTYN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 157.3,
+    "percentile_rank": 23.49,
+    "is_binder": true
+  },
+  {
+    "pos": 433,
+    "length": 9,
+    "peptide": "FLDVWTYNA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 200.7,
+    "percentile_rank": 28.48,
+    "is_binder": true
+  },
+  {
+    "pos": 433,
+    "length": 9,
+    "peptide": "FLDVWTYNA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 319.7,
+    "percentile_rank": 38.03,
+    "is_binder": true
+  },
+  {
+    "pos": 434,
+    "length": 9,
+    "peptide": "LDVWTYNAE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 181.6,
+    "percentile_rank": 26.43,
+    "is_binder": true
+  },
+  {
+    "pos": 434,
+    "length": 9,
+    "peptide": "LDVWTYNAE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 181.4,
+    "percentile_rank": 26.41,
+    "is_binder": true
+  },
+  {
+    "pos": 436,
+    "length": 9,
+    "peptide": "VWTYNAELL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 69.4,
+    "percentile_rank": 6.72,
+    "is_binder": true
+  },
+  {
+    "pos": 436,
+    "length": 9,
+    "peptide": "VWTYNAELL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 57.4,
+    "percentile_rank": 2.82,
+    "is_binder": true
+  },
+  {
+    "pos": 437,
+    "length": 9,
+    "peptide": "WTYNAELLV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 341.5,
+    "percentile_rank": 39.38,
+    "is_binder": true
+  },
+  {
+    "pos": 438,
+    "length": 9,
+    "peptide": "TYNAELLVL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 457.2,
+    "percentile_rank": 45.36,
+    "is_binder": true
+  },
+  {
+    "pos": 439,
+    "length": 9,
+    "peptide": "YNAELLVLM",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 144.2,
+    "percentile_rank": 21.71,
+    "is_binder": true
+  },
+  {
+    "pos": 440,
+    "length": 9,
+    "peptide": "NAELLVLME",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 250.5,
+    "percentile_rank": 33.03,
+    "is_binder": true
+  },
+  {
+    "pos": 440,
+    "length": 9,
+    "peptide": "NAELLVLME",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 405.7,
+    "percentile_rank": 42.91,
+    "is_binder": true
+  },
+  {
+    "pos": 440,
+    "length": 9,
+    "peptide": "NAELLVLME",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 199.4,
+    "percentile_rank": 28.35,
+    "is_binder": true
+  },
+  {
+    "pos": 441,
+    "length": 9,
+    "peptide": "AELLVLMEN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 119.5,
+    "percentile_rank": 17.85,
+    "is_binder": true
+  },
+  {
+    "pos": 441,
+    "length": 9,
+    "peptide": "AELLVLMEN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 152.2,
+    "percentile_rank": 22.82,
+    "is_binder": true
+  },
+  {
+    "pos": 442,
+    "length": 9,
+    "peptide": "ELLVLMENE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 174.9,
+    "percentile_rank": 25.67,
+    "is_binder": true
+  },
+  {
+    "pos": 442,
+    "length": 9,
+    "peptide": "ELLVLMENE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 110.2,
+    "percentile_rank": 16.19,
+    "is_binder": true
+  },
+  {
+    "pos": 443,
+    "length": 9,
+    "peptide": "LLVLMENER",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 376.9,
+    "percentile_rank": 41.4,
+    "is_binder": true
+  },
+  {
+    "pos": 443,
+    "length": 9,
+    "peptide": "LLVLMENER",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 272.3,
+    "percentile_rank": 34.74,
+    "is_binder": true
+  },
+  {
+    "pos": 443,
+    "length": 9,
+    "peptide": "LLVLMENER",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 277.8,
+    "percentile_rank": 35.15,
+    "is_binder": true
+  },
+  {
+    "pos": 444,
+    "length": 9,
+    "peptide": "LVLMENERT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 186.6,
+    "percentile_rank": 26.99,
+    "is_binder": true
+  },
+  {
+    "pos": 444,
+    "length": 9,
+    "peptide": "LVLMENERT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 61.2,
+    "percentile_rank": 4.15,
+    "is_binder": true
+  },
+  {
+    "pos": 444,
+    "length": 9,
+    "peptide": "LVLMENERT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 90.7,
+    "percentile_rank": 12.2,
+    "is_binder": true
+  },
+  {
+    "pos": 445,
+    "length": 9,
+    "peptide": "VLMENERTL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 168.7,
+    "percentile_rank": 24.92,
+    "is_binder": true
+  },
+  {
+    "pos": 447,
+    "length": 9,
+    "peptide": "MENERTLDF",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 188.8,
+    "percentile_rank": 27.23,
+    "is_binder": true
+  },
+  {
+    "pos": 447,
+    "length": 9,
+    "peptide": "MENERTLDF",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 154.7,
+    "percentile_rank": 23.15,
+    "is_binder": true
+  },
+  {
+    "pos": 448,
+    "length": 9,
+    "peptide": "ENERTLDFH",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 164.0,
+    "percentile_rank": 24.34,
+    "is_binder": true
+  },
+  {
+    "pos": 449,
+    "length": 9,
+    "peptide": "NERTLDFHD",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 354.2,
+    "percentile_rank": 40.13,
+    "is_binder": true
+  },
+  {
+    "pos": 450,
+    "length": 9,
+    "peptide": "ERTLDFHDS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 62.7,
+    "percentile_rank": 4.63,
+    "is_binder": true
+  },
+  {
+    "pos": 451,
+    "length": 9,
+    "peptide": "RTLDFHDSN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 237.8,
+    "percentile_rank": 31.96,
+    "is_binder": true
+  },
+  {
+    "pos": 451,
+    "length": 9,
+    "peptide": "RTLDFHDSN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 104.9,
+    "percentile_rank": 15.19,
+    "is_binder": true
+  },
+  {
+    "pos": 452,
+    "length": 9,
+    "peptide": "TLDFHDSNV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 292.4,
+    "percentile_rank": 36.2,
+    "is_binder": true
+  },
+  {
+    "pos": 452,
+    "length": 9,
+    "peptide": "TLDFHDSNV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 52.3,
+    "percentile_rank": 0.93,
+    "is_binder": true
+  },
+  {
+    "pos": 453,
+    "length": 9,
+    "peptide": "LDFHDSNVK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 87.3,
+    "percentile_rank": 11.42,
+    "is_binder": true
+  },
+  {
+    "pos": 455,
+    "length": 9,
+    "peptide": "FHDSNVKNL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 322.1,
+    "percentile_rank": 38.18,
+    "is_binder": true
+  },
+  {
+    "pos": 456,
+    "length": 9,
+    "peptide": "HDSNVKNLY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 156.1,
+    "percentile_rank": 23.33,
+    "is_binder": true
+  },
+  {
+    "pos": 457,
+    "length": 9,
+    "peptide": "DSNVKNLYD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 141.7,
+    "percentile_rank": 21.35,
+    "is_binder": true
+  },
+  {
+    "pos": 459,
+    "length": 9,
+    "peptide": "NVKNLYDKV",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 193.3,
+    "percentile_rank": 27.71,
+    "is_binder": true
+  },
+  {
+    "pos": 459,
+    "length": 9,
+    "peptide": "NVKNLYDKV",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 202.6,
+    "percentile_rank": 28.68,
+    "is_binder": true
+  },
+  {
+    "pos": 460,
+    "length": 9,
+    "peptide": "VKNLYDKVR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 251.4,
+    "percentile_rank": 33.1,
+    "is_binder": true
+  },
+  {
+    "pos": 461,
+    "length": 9,
+    "peptide": "KNLYDKVRL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 314.5,
+    "percentile_rank": 37.69,
+    "is_binder": true
+  },
+  {
+    "pos": 463,
+    "length": 9,
+    "peptide": "LYDKVRLQL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 50.2,
+    "percentile_rank": 0.07,
+    "is_binder": true
+  },
+  {
+    "pos": 464,
+    "length": 9,
+    "peptide": "YDKVRLQLR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 160.8,
+    "percentile_rank": 23.94,
+    "is_binder": true
+  },
+  {
+    "pos": 464,
+    "length": 9,
+    "peptide": "YDKVRLQLR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 60.8,
+    "percentile_rank": 4.02,
+    "is_binder": true
+  },
+  {
+    "pos": 465,
+    "length": 9,
+    "peptide": "DKVRLQLRD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 54.6,
+    "percentile_rank": 1.8,
+    "is_binder": true
+  },
+  {
+    "pos": 466,
+    "length": 9,
+    "peptide": "KVRLQLRDN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 105.5,
+    "percentile_rank": 15.31,
+    "is_binder": true
+  },
+  {
+    "pos": 466,
+    "length": 9,
+    "peptide": "KVRLQLRDN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 110.4,
+    "percentile_rank": 16.23,
+    "is_binder": true
+  },
+  {
+    "pos": 466,
+    "length": 9,
+    "peptide": "KVRLQLRDN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 107.7,
+    "percentile_rank": 15.73,
+    "is_binder": true
+  },
+  {
+    "pos": 467,
+    "length": 9,
+    "peptide": "VRLQLRDNA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 55.8,
+    "percentile_rank": 2.26,
+    "is_binder": true
+  },
+  {
+    "pos": 468,
+    "length": 9,
+    "peptide": "RLQLRDNAK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 54.7,
+    "percentile_rank": 1.84,
+    "is_binder": true
+  },
+  {
+    "pos": 468,
+    "length": 9,
+    "peptide": "RLQLRDNAK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 217.5,
+    "percentile_rank": 30.13,
+    "is_binder": true
+  },
+  {
+    "pos": 469,
+    "length": 9,
+    "peptide": "LQLRDNAKE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 395.9,
+    "percentile_rank": 42.41,
+    "is_binder": true
+  },
+  {
+    "pos": 470,
+    "length": 9,
+    "peptide": "QLRDNAKEL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 99.2,
+    "percentile_rank": 14.05,
+    "is_binder": true
+  },
+  {
+    "pos": 472,
+    "length": 9,
+    "peptide": "RDNAKELGN",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 392.8,
+    "percentile_rank": 42.25,
+    "is_binder": true
+  },
+  {
+    "pos": 472,
+    "length": 9,
+    "peptide": "RDNAKELGN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 98.9,
+    "percentile_rank": 13.99,
+    "is_binder": true
+  },
+  {
+    "pos": 473,
+    "length": 9,
+    "peptide": "DNAKELGNG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 209.4,
+    "percentile_rank": 29.35,
+    "is_binder": true
+  },
+  {
+    "pos": 474,
+    "length": 9,
+    "peptide": "NAKELGNGC",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 57.6,
+    "percentile_rank": 2.91,
+    "is_binder": true
+  },
+  {
+    "pos": 474,
+    "length": 9,
+    "peptide": "NAKELGNGC",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 431.8,
+    "percentile_rank": 44.19,
+    "is_binder": true
+  },
+  {
+    "pos": 475,
+    "length": 9,
+    "peptide": "AKELGNGCF",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 88.1,
+    "percentile_rank": 11.61,
+    "is_binder": true
+  },
+  {
+    "pos": 475,
+    "length": 9,
+    "peptide": "AKELGNGCF",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 232.2,
+    "percentile_rank": 31.47,
+    "is_binder": true
+  },
+  {
+    "pos": 476,
+    "length": 9,
+    "peptide": "KELGNGCFE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 100.3,
+    "percentile_rank": 14.27,
+    "is_binder": true
+  },
+  {
+    "pos": 476,
+    "length": 9,
+    "peptide": "KELGNGCFE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 292.4,
+    "percentile_rank": 36.2,
+    "is_binder": true
+  },
+  {
+    "pos": 477,
+    "length": 9,
+    "peptide": "ELGNGCFEF",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 191.6,
+    "percentile_rank": 27.53,
+    "is_binder": true
+  },
+  {
+    "pos": 478,
+    "length": 9,
+    "peptide": "LGNGCFEFY",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 63.4,
+    "percentile_rank": 4.88,
+    "is_binder": true
+  },
+  {
+    "pos": 478,
+    "length": 9,
+    "peptide": "LGNGCFEFY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 268.9,
+    "percentile_rank": 34.48,
+    "is_binder": true
+  },
+  {
+    "pos": 479,
+    "length": 9,
+    "peptide": "GNGCFEFYH",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 137.3,
+    "percentile_rank": 20.71,
+    "is_binder": true
+  },
+  {
+    "pos": 480,
+    "length": 9,
+    "peptide": "NGCFEFYHK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 120.2,
+    "percentile_rank": 17.98,
+    "is_binder": true
+  },
+  {
+    "pos": 480,
+    "length": 9,
+    "peptide": "NGCFEFYHK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 359.3,
+    "percentile_rank": 40.42,
+    "is_binder": true
+  },
+  {
+    "pos": 481,
+    "length": 9,
+    "peptide": "GCFEFYHKC",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 132.0,
+    "percentile_rank": 19.89,
+    "is_binder": true
+  },
+  {
+    "pos": 481,
+    "length": 9,
+    "peptide": "GCFEFYHKC",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 183.7,
+    "percentile_rank": 26.67,
+    "is_binder": true
+  },
+  {
+    "pos": 482,
+    "length": 9,
+    "peptide": "CFEFYHKCD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 51.4,
+    "percentile_rank": 0.58,
+    "is_binder": true
+  },
+  {
+    "pos": 485,
+    "length": 9,
+    "peptide": "FYHKCDNEC",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 92.6,
+    "percentile_rank": 12.64,
+    "is_binder": true
+  },
+  {
+    "pos": 486,
+    "length": 9,
+    "peptide": "YHKCDNECM",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 66.0,
+    "percentile_rank": 5.7,
+    "is_binder": true
+  },
+  {
+    "pos": 487,
+    "length": 9,
+    "peptide": "HKCDNECME",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 144.9,
+    "percentile_rank": 21.81,
+    "is_binder": true
+  },
+  {
+    "pos": 488,
+    "length": 9,
+    "peptide": "KCDNECMES",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 381.7,
+    "percentile_rank": 41.66,
+    "is_binder": true
+  },
+  {
+    "pos": 488,
+    "length": 9,
+    "peptide": "KCDNECMES",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 151.6,
+    "percentile_rank": 22.73,
+    "is_binder": true
+  },
+  {
+    "pos": 489,
+    "length": 9,
+    "peptide": "CDNECMESV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 295.0,
+    "percentile_rank": 36.38,
+    "is_binder": true
+  },
+  {
+    "pos": 490,
+    "length": 9,
+    "peptide": "DNECMESVR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 182.1,
+    "percentile_rank": 26.49,
+    "is_binder": true
+  },
+  {
+    "pos": 491,
+    "length": 9,
+    "peptide": "NECMESVRN",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 145.0,
+    "percentile_rank": 21.82,
+    "is_binder": true
+  },
+  {
+    "pos": 492,
+    "length": 9,
+    "peptide": "ECMESVRNG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 51.2,
+    "percentile_rank": 0.49,
+    "is_binder": true
+  },
+  {
+    "pos": 493,
+    "length": 9,
+    "peptide": "CMESVRNGT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 148.7,
+    "percentile_rank": 22.34,
+    "is_binder": true
+  },
+  {
+    "pos": 493,
+    "length": 9,
+    "peptide": "CMESVRNGT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 163.4,
+    "percentile_rank": 24.27,
+    "is_binder": true
+  },
+  {
+    "pos": 494,
+    "length": 9,
+    "peptide": "MESVRNGTY",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 333.1,
+    "percentile_rank": 38.87,
+    "is_binder": true
+  },
+  {
+    "pos": 494,
+    "length": 9,
+    "peptide": "MESVRNGTY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 72.3,
+    "percentile_rank": 7.57,
+    "is_binder": true
+  },
+  {
+    "pos": 495,
+    "length": 9,
+    "peptide": "ESVRNGTYD",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 61.1,
+    "percentile_rank": 4.11,
+    "is_binder": true
+  },
+  {
+    "pos": 495,
+    "length": 9,
+    "peptide": "ESVRNGTYD",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 81.6,
+    "percentile_rank": 10.05,
+    "is_binder": true
+  },
+  {
+    "pos": 496,
+    "length": 9,
+    "peptide": "SVRNGTYDY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 69.7,
+    "percentile_rank": 6.81,
+    "is_binder": true
+  },
+  {
+    "pos": 499,
+    "length": 9,
+    "peptide": "NGTYDYPQY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 65.7,
+    "percentile_rank": 5.61,
+    "is_binder": true
+  },
+  {
+    "pos": 500,
+    "length": 9,
+    "peptide": "GTYDYPQYS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 137.3,
+    "percentile_rank": 20.7,
+    "is_binder": true
+  },
+  {
+    "pos": 501,
+    "length": 9,
+    "peptide": "TYDYPQYSE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 176.5,
+    "percentile_rank": 25.85,
+    "is_binder": true
+  },
+  {
+    "pos": 502,
+    "length": 9,
+    "peptide": "YDYPQYSEE",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 93.0,
+    "percentile_rank": 12.72,
+    "is_binder": true
+  },
+  {
+    "pos": 503,
+    "length": 9,
+    "peptide": "DYPQYSEEA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 233.6,
+    "percentile_rank": 31.6,
+    "is_binder": true
+  },
+  {
+    "pos": 503,
+    "length": 9,
+    "peptide": "DYPQYSEEA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 133.4,
+    "percentile_rank": 20.12,
+    "is_binder": true
+  },
+  {
+    "pos": 504,
+    "length": 9,
+    "peptide": "YPQYSEEAR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 267.8,
+    "percentile_rank": 34.4,
+    "is_binder": true
+  },
+  {
+    "pos": 505,
+    "length": 9,
+    "peptide": "PQYSEEARL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 273.7,
+    "percentile_rank": 34.84,
+    "is_binder": true
+  },
+  {
+    "pos": 506,
+    "length": 9,
+    "peptide": "QYSEEARLK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 99.8,
+    "percentile_rank": 14.17,
+    "is_binder": true
+  },
+  {
+    "pos": 507,
+    "length": 9,
+    "peptide": "YSEEARLKR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 311.7,
+    "percentile_rank": 37.51,
+    "is_binder": true
+  },
+  {
+    "pos": 508,
+    "length": 9,
+    "peptide": "SEEARLKRE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 54.2,
+    "percentile_rank": 1.66,
+    "is_binder": true
+  },
+  {
+    "pos": 509,
+    "length": 9,
+    "peptide": "EEARLKREE",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 113.3,
+    "percentile_rank": 16.76,
+    "is_binder": true
+  },
+  {
+    "pos": 510,
+    "length": 9,
+    "peptide": "EARLKREEI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 62.9,
+    "percentile_rank": 4.71,
+    "is_binder": true
+  },
+  {
+    "pos": 511,
+    "length": 9,
+    "peptide": "ARLKREEIS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 117.7,
+    "percentile_rank": 17.55,
+    "is_binder": true
+  },
+  {
+    "pos": 511,
+    "length": 9,
+    "peptide": "ARLKREEIS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 57.6,
+    "percentile_rank": 2.89,
+    "is_binder": true
+  },
+  {
+    "pos": 511,
+    "length": 9,
+    "peptide": "ARLKREEIS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 215.2,
+    "percentile_rank": 29.91,
+    "is_binder": true
+  },
+  {
+    "pos": 512,
+    "length": 9,
+    "peptide": "RLKREEISG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 337.4,
+    "percentile_rank": 39.13,
+    "is_binder": true
+  },
+  {
+    "pos": 513,
+    "length": 9,
+    "peptide": "LKREEISGV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 234.9,
+    "percentile_rank": 31.71,
+    "is_binder": true
+  },
+  {
+    "pos": 514,
+    "length": 9,
+    "peptide": "KREEISGVK",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 113.9,
+    "percentile_rank": 16.88,
+    "is_binder": true
+  },
+  {
+    "pos": 514,
+    "length": 9,
+    "peptide": "KREEISGVK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 154.1,
+    "percentile_rank": 23.07,
+    "is_binder": true
+  },
+  {
+    "pos": 514,
+    "length": 9,
+    "peptide": "KREEISGVK",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 64.8,
+    "percentile_rank": 5.31,
+    "is_binder": true
+  },
+  {
+    "pos": 515,
+    "length": 9,
+    "peptide": "REEISGVKL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 161.3,
+    "percentile_rank": 24.0,
+    "is_binder": true
+  },
+  {
+    "pos": 516,
+    "length": 9,
+    "peptide": "EEISGVKLE",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 237.7,
+    "percentile_rank": 31.95,
+    "is_binder": true
+  },
+  {
+    "pos": 517,
+    "length": 9,
+    "peptide": "EISGVKLES",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 55.1,
+    "percentile_rank": 1.99,
+    "is_binder": true
+  },
+  {
+    "pos": 518,
+    "length": 9,
+    "peptide": "ISGVKLESV",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 90.2,
+    "percentile_rank": 12.1,
+    "is_binder": true
+  },
+  {
+    "pos": 519,
+    "length": 9,
+    "peptide": "SGVKLESVG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 93.9,
+    "percentile_rank": 12.92,
+    "is_binder": true
+  },
+  {
+    "pos": 519,
+    "length": 9,
+    "peptide": "SGVKLESVG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 322.2,
+    "percentile_rank": 38.19,
+    "is_binder": true
+  },
+  {
+    "pos": 520,
+    "length": 9,
+    "peptide": "GVKLESVGT",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 342.8,
+    "percentile_rank": 39.46,
+    "is_binder": true
+  },
+  {
+    "pos": 520,
+    "length": 9,
+    "peptide": "GVKLESVGT",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 400.0,
+    "percentile_rank": 42.62,
+    "is_binder": true
+  },
+  {
+    "pos": 521,
+    "length": 9,
+    "peptide": "VKLESVGTY",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 112.1,
+    "percentile_rank": 16.55,
+    "is_binder": true
+  },
+  {
+    "pos": 522,
+    "length": 9,
+    "peptide": "KLESVGTYQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 343.7,
+    "percentile_rank": 39.51,
+    "is_binder": true
+  },
+  {
+    "pos": 523,
+    "length": 9,
+    "peptide": "LESVGTYQI",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 387.3,
+    "percentile_rank": 41.96,
+    "is_binder": true
+  },
+  {
+    "pos": 523,
+    "length": 9,
+    "peptide": "LESVGTYQI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 233.5,
+    "percentile_rank": 31.59,
+    "is_binder": true
+  },
+  {
+    "pos": 524,
+    "length": 9,
+    "peptide": "ESVGTYQIL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 343.7,
+    "percentile_rank": 39.51,
+    "is_binder": true
+  },
+  {
+    "pos": 524,
+    "length": 9,
+    "peptide": "ESVGTYQIL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 132.3,
+    "percentile_rank": 19.94,
+    "is_binder": true
+  },
+  {
+    "pos": 526,
+    "length": 9,
+    "peptide": "VGTYQILSI",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 209.4,
+    "percentile_rank": 29.35,
+    "is_binder": true
+  },
+  {
+    "pos": 527,
+    "length": 9,
+    "peptide": "GTYQILSIY",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 99.2,
+    "percentile_rank": 14.05,
+    "is_binder": true
+  },
+  {
+    "pos": 527,
+    "length": 9,
+    "peptide": "GTYQILSIY",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 142.4,
+    "percentile_rank": 21.45,
+    "is_binder": true
+  },
+  {
+    "pos": 528,
+    "length": 9,
+    "peptide": "TYQILSIYS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 122.8,
+    "percentile_rank": 18.42,
+    "is_binder": true
+  },
+  {
+    "pos": 530,
+    "length": 9,
+    "peptide": "QILSIYSTA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 225.4,
+    "percentile_rank": 30.86,
+    "is_binder": true
+  },
+  {
+    "pos": 530,
+    "length": 9,
+    "peptide": "QILSIYSTA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 131.1,
+    "percentile_rank": 19.75,
+    "is_binder": true
+  },
+  {
+    "pos": 530,
+    "length": 9,
+    "peptide": "QILSIYSTA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 427.9,
+    "percentile_rank": 44.0,
+    "is_binder": true
+  },
+  {
+    "pos": 531,
+    "length": 9,
+    "peptide": "ILSIYSTAA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 356.5,
+    "percentile_rank": 40.26,
+    "is_binder": true
+  },
+  {
+    "pos": 531,
+    "length": 9,
+    "peptide": "ILSIYSTAA",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 66.5,
+    "percentile_rank": 5.83,
+    "is_binder": true
+  },
+  {
+    "pos": 532,
+    "length": 9,
+    "peptide": "LSIYSTAAS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 138.6,
+    "percentile_rank": 20.89,
+    "is_binder": true
+  },
+  {
+    "pos": 532,
+    "length": 9,
+    "peptide": "LSIYSTAAS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 135.1,
+    "percentile_rank": 20.38,
+    "is_binder": true
+  },
+  {
+    "pos": 533,
+    "length": 9,
+    "peptide": "SIYSTAASS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 77.6,
+    "percentile_rank": 9.02,
+    "is_binder": true
+  },
+  {
+    "pos": 533,
+    "length": 9,
+    "peptide": "SIYSTAASS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 186.9,
+    "percentile_rank": 27.02,
+    "is_binder": true
+  },
+  {
+    "pos": 534,
+    "length": 9,
+    "peptide": "IYSTAASSL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 195.1,
+    "percentile_rank": 27.9,
+    "is_binder": true
+  },
+  {
+    "pos": 536,
+    "length": 9,
+    "peptide": "STAASSLAL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 409.3,
+    "percentile_rank": 43.09,
+    "is_binder": true
+  },
+  {
+    "pos": 536,
+    "length": 9,
+    "peptide": "STAASSLAL",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 122.0,
+    "percentile_rank": 18.28,
+    "is_binder": true
+  },
+  {
+    "pos": 537,
+    "length": 9,
+    "peptide": "TAASSLALA",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 90.9,
+    "percentile_rank": 12.24,
+    "is_binder": true
+  },
+  {
+    "pos": 538,
+    "length": 9,
+    "peptide": "AASSLALAI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 225.6,
+    "percentile_rank": 30.88,
+    "is_binder": true
+  },
+  {
+    "pos": 539,
+    "length": 9,
+    "peptide": "ASSLALAIM",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 50.1,
+    "percentile_rank": 0.03,
+    "is_binder": true
+  },
+  {
+    "pos": 540,
+    "length": 9,
+    "peptide": "SSLALAIMM",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 267.8,
+    "percentile_rank": 34.4,
+    "is_binder": true
+  },
+  {
+    "pos": 540,
+    "length": 9,
+    "peptide": "SSLALAIMM",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 299.4,
+    "percentile_rank": 36.68,
+    "is_binder": true
+  },
+  {
+    "pos": 540,
+    "length": 9,
+    "peptide": "SSLALAIMM",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 128.7,
+    "percentile_rank": 19.38,
+    "is_binder": true
+  },
+  {
+    "pos": 541,
+    "length": 9,
+    "peptide": "SLALAIMMA",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 51.8,
+    "percentile_rank": 0.72,
+    "is_binder": true
+  },
+  {
+    "pos": 542,
+    "length": 9,
+    "peptide": "LALAIMMAG",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 209.9,
+    "percentile_rank": 29.4,
+    "is_binder": true
+  },
+  {
+    "pos": 542,
+    "length": 9,
+    "peptide": "LALAIMMAG",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 226.1,
+    "percentile_rank": 30.93,
+    "is_binder": true
+  },
+  {
+    "pos": 543,
+    "length": 9,
+    "peptide": "ALAIMMAGL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 77.1,
+    "percentile_rank": 8.88,
+    "is_binder": true
+  },
+  {
+    "pos": 543,
+    "length": 9,
+    "peptide": "ALAIMMAGL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 429.3,
+    "percentile_rank": 44.07,
+    "is_binder": true
+  },
+  {
+    "pos": 544,
+    "length": 9,
+    "peptide": "LAIMMAGLS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 349.6,
+    "percentile_rank": 39.86,
+    "is_binder": true
+  },
+  {
+    "pos": 545,
+    "length": 9,
+    "peptide": "AIMMAGLSL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 68.4,
+    "percentile_rank": 6.43,
+    "is_binder": true
+  },
+  {
+    "pos": 546,
+    "length": 9,
+    "peptide": "IMMAGLSLW",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 77.7,
+    "percentile_rank": 9.03,
+    "is_binder": true
+  },
+  {
+    "pos": 547,
+    "length": 9,
+    "peptide": "MMAGLSLWM",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 63.8,
+    "percentile_rank": 4.99,
+    "is_binder": true
+  },
+  {
+    "pos": 548,
+    "length": 9,
+    "peptide": "MAGLSLWMC",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 116.3,
+    "percentile_rank": 17.31,
+    "is_binder": true
+  },
+  {
+    "pos": 548,
+    "length": 9,
+    "peptide": "MAGLSLWMC",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 91.6,
+    "percentile_rank": 12.4,
+    "is_binder": true
+  },
+  {
+    "pos": 549,
+    "length": 9,
+    "peptide": "AGLSLWMCS",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 338.9,
+    "percentile_rank": 39.22,
+    "is_binder": true
+  },
+  {
+    "pos": 549,
+    "length": 9,
+    "peptide": "AGLSLWMCS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 191.2,
+    "percentile_rank": 27.49,
+    "is_binder": true
+  },
+  {
+    "pos": 550,
+    "length": 9,
+    "peptide": "GLSLWMCSN",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 334.9,
+    "percentile_rank": 38.98,
+    "is_binder": true
+  },
+  {
+    "pos": 551,
+    "length": 9,
+    "peptide": "LSLWMCSNG",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 66.3,
+    "percentile_rank": 5.77,
+    "is_binder": true
+  },
+  {
+    "pos": 552,
+    "length": 9,
+    "peptide": "SLWMCSNGS",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 110.8,
+    "percentile_rank": 16.31,
+    "is_binder": true
+  },
+  {
+    "pos": 553,
+    "length": 9,
+    "peptide": "LWMCSNGSL",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 340.7,
+    "percentile_rank": 39.33,
+    "is_binder": true
+  },
+  {
+    "pos": 553,
+    "length": 9,
+    "peptide": "LWMCSNGSL",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 409.7,
+    "percentile_rank": 43.11,
+    "is_binder": true
+  },
+  {
+    "pos": 554,
+    "length": 9,
+    "peptide": "WMCSNGSLQ",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 461.5,
+    "percentile_rank": 45.55,
+    "is_binder": true
+  },
+  {
+    "pos": 554,
+    "length": 9,
+    "peptide": "WMCSNGSLQ",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 97.7,
+    "percentile_rank": 13.73,
+    "is_binder": true
+  },
+  {
+    "pos": 554,
+    "length": 9,
+    "peptide": "WMCSNGSLQ",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 270.1,
+    "percentile_rank": 34.57,
+    "is_binder": true
+  },
+  {
+    "pos": 556,
+    "length": 9,
+    "peptide": "CSNGSLQCR",
+    "allele": "HLA-A*02:01",
+    "affinity_nm": 137.5,
+    "percentile_rank": 20.73,
+    "is_binder": true
+  },
+  {
+    "pos": 556,
+    "length": 9,
+    "peptide": "CSNGSLQCR",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 212.7,
+    "percentile_rank": 29.68,
+    "is_binder": true
+  },
+  {
+    "pos": 556,
+    "length": 9,
+    "peptide": "CSNGSLQCR",
+    "allele": "HLA-B*40:01",
+    "affinity_nm": 203.8,
+    "percentile_rank": 28.8,
+    "is_binder": true
+  },
+  {
+    "pos": 559,
+    "length": 9,
+    "peptide": "GSLQCRICI",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 178.8,
+    "percentile_rank": 26.12,
+    "is_binder": true
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "revision": "20261109_01",
+  "statements": [
+    "CREATE TABLE job_execution (job_id varchar(50) PRIMARY KEY REFERENCES job(id) ON DELETE CASCADE, attempt_token varchar(64) NOT NULL UNIQUE, state varchar(30) NOT NULL DEFAULT 'STARTING', worker_instance varchar(64) NOT NULL, worker_hostname varchar(255), started_at timestamp without time zone NOT NULL, heartbeat_at timestamp without time zone NOT NULL, ended_at timestamp without time zone, stop_reason varchar(64), exit_code integer, identity_json json NOT NULL, limits_json json NOT NULL, result_json json NOT NULL, CONSTRAINT ck_job_execution_state CHECK (state IN ('STARTING','RUNNING','STOPPING','EXITED','UNVERIFIED')), CONSTRAINT ck_job_execution_ended_at CHECK ((state = 'EXITED' AND ended_at IS NOT NULL) OR (state <> 'EXITED' AND ended_at IS NULL)))",
+    "CREATE INDEX ix_job_execution_state ON job_execution(state)",
+    "CREATE TABLE job_dispatch (job_id varchar(50) PRIMARY KEY REFERENCES job(id) ON DELETE CASCADE, attempts integer NOT NULL DEFAULT 0, next_attempt_at timestamp without time zone NOT NULL, sent_at timestamp without time zone, last_error_code varchar(64), CONSTRAINT ck_job_dispatch_attempts CHECK (attempts >= 0))",
+    "CREATE INDEX ix_job_dispatch_pending ON job_dispatch(sent_at, next_attempt_at)",
+    "INSERT INTO job_dispatch (job_id, attempts, next_attempt_at) SELECT id, 0, COALESCE(queued_at, timezone('utc', now())) FROM job WHERE status = 'QUEUED' ON CONFLICT (job_id) DO NOTHING"
+  ]
+}

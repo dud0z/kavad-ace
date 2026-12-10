@@ -1,0 +1,23 @@
+[tool.ruff]
+target-version = "py311"
+extend-exclude = [".venv", ".pytest_cache", "storage", "fixtures"]
+
+[tool.ruff.lint]
+# 파이썬 오류·잘못된 참조·미사용 코드를 검사하며 대규모 스타일 재작성은 하지 않는다.
+select = ["E4", "E7", "E9", "F"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["."]
+explicit_package_bases = true
+check_untyped_defs = true
+show_error_codes = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+cache_dir = ".pytest_cache/mypy"
+exclude = '(^|/)(\.venv|\.pytest_cache|storage|fixtures)/'
+
+[[tool.mypy.overrides]]
+# 타입 표기가 없는 외부 패키지만 가져오기 경고에서 제외한다.
+module = ["Bio.*", "celery.*", "kombu.*", "redis.*", "mhcflurry.*", "numpy.*"]
+ignore_missing_imports = true

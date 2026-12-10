@@ -1,0 +1,126 @@
+# HTTP→Nginx→API→Redis/Celery→PostgreSQL을 검증하는 독립 스택이다.
+# 호스트 포트와 외부 네트워크를 사용하지 않으며 운영 Compose를 참조하지 않는다.
+x-backend: &backend
+  image: kavad-resource-tests:d
+  pull_policy: never
+  init: true
+  mem_limit: 768m
+  memswap_limit: 768m
+  cpus: 1
+  pids_limit: 128
+  environment: &runtime
+    DATABASE_URL: postgresql+psycopg://kavad_runtime:${KAVAD_EXECUTION_VERIFY_PASSWORD:?임시 검증 비밀번호가 필요합니다}@postgres:5432/${KAVAD_EXECUTION_VERIFY_DATABASE:?임시 검증 DB 이름이 필요합니다}
+    KAVAD_STORAGE_DIR: /verification-storage
+    ADAPTER_MODE: mock
+    ALIGNMENT_ENGINE: builtin
+    CELERY_BROKER_URL: redis://redis:6379/0
+    AUTH_COOKIE_SECURE: "false"
+    KAVAD_VERIFY_SCOPE: isolated-execution
+    KAVAD_EXECUTION_VERIFY_PASSWORD: ${KAVAD_EXECUTION_VERIFY_PASSWORD:?임시 검증 비밀번호가 필요합니다}
+    JOB_RAM_LIMIT_MB: "224"
+    # 11 GiB 선언은 허용하고, 별도 2 GiB 선언은 설치 예약 풀에서 거부한다. 파일은 전송하지 않는다.
+    UPLOAD_STAGING_BUDGET_MB: "12288"
+    UPLOAD_MIN_FREE_MB: "128"
+    UPLOAD_INDEX_BUDGET_MB: "128"
+    RESOURCE_POOL_RAM_MB: "448"
+    RESOURCE_POOL_SLOTS: "2"
+    RESOURCE_RAM_GRADES_JSON: '{"small":128,"standard":224,"large":320}'
+    RESOURCE_DEFAULT_RAM_GRADE: standard
+    RESOURCE_WORKER_HEADROOM_MB: "128"
+    JOB_WALL_TIMEOUT_SECONDS: "12"
+    JOB_POLL_INTERVAL_SECONDS: "0.1"
+    JOB_STOP_GRACE_SECONDS: "0.5"
+    JOB_START_TIMEOUT_SECONDS: "3"
+  volumes:
+    - execution-storage:/verification-storage
+
+services:
+  postgres:
+    image: postgres:17-bookworm
+    pull_policy: never
+    mem_limit: 512m
+    environment:
+      POSTGRES_USER: kavad_execution_owner
+      POSTGRES_DB: ${KAVAD_EXECUTION_VERIFY_DATABASE:?임시 검증 DB 이름이 필요합니다}
+      POSTGRES_PASSWORD: ${KAVAD_EXECUTION_VERIFY_PASSWORD:?임시 검증 비밀번호가 필요합니다}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  redis:
+    image: redis:7-alpine
+    pull_policy: never
+    mem_limit: 128m
+    command: [redis-server, --appendonly, "no", --save, ""]
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  initialize:
+    <<: *backend
+    environment:
+      <<: *runtime
+      DATABASE_URL: postgresql+psycopg://kavad_execution_owner:${KAVAD_EXECUTION_VERIFY_PASSWORD:?임시 검증 비밀번호가 필요합니다}@postgres:5432/${KAVAD_EXECUTION_VERIFY_DATABASE:?임시 검증 DB 이름이 필요합니다}
+      KAVAD_EXECUTION_VERIFY_PASSWORD: ${KAVAD_EXECUTION_VERIFY_PASSWORD:?임시 검증 비밀번호가 필요합니다}
+    command: [python, -m, scripts.verify_execution_http, --initialize]
+    depends_on:
+      postgres: {condition: service_healthy}
+  api:
+    <<: *backend
+    command: [python, -m, uvicorn, main:app, --host, 0.0.0.0, --port, "8000", --no-access-log]
+    depends_on:
+      initialize: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, python, -c, "import httpx; assert httpx.get('http://127.0.0.1:8000/api/health', timeout=3, trust_env=False).status_code == 200"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+  worker:
+    <<: *backend
+    command: [python, -m, celery, -A, "celery_app:celery_app", worker, --loglevel=WARNING, --pool=prefork, --concurrency=2, --hostname=celery@execution-worker]
+    depends_on:
+      initialize: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, python, -m, celery, -A, "celery_app:celery_app", inspect, ping, --destination=celery@execution-worker, --timeout=3]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+  frontend:
+    image: kavad-resource-frontend:d
+    pull_policy: never
+    mem_limit: 128m
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, wget, -q, -O, /dev/null, "http://127.0.0.1/api/health"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+  verify:
+    <<: *backend
+    profiles: [verification]
+    volumes:
+      - execution-storage:/verification-storage
+      # 런타임 이미지는 고정하고 검증 드라이버만 현재 저장소의 읽기 전용 파일을 사용한다.
+      - ../../antigravity/backend/scripts/verify_execution_http.py:/workspace/antigravity/backend/scripts/verify_execution_http.py:ro
+    environment:
+      <<: *runtime
+      KAVAD_EXECUTION_VERIFY_PASSWORD: ${KAVAD_EXECUTION_VERIFY_PASSWORD:?임시 검증 비밀번호가 필요합니다}
+    command: [python, -m, scripts.verify_execution_http, --normal]
+    depends_on:
+      frontend: {condition: service_healthy}
+      worker: {condition: service_healthy}
+
+networks:
+  default:
+    internal: true
+
+volumes:
+  postgres-data:
+  execution-storage:

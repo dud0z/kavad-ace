@@ -1,0 +1,15 @@
+# 줄바꿈 정규화: 저장소에는 LF로 보관, 체크아웃 시 OS 기본값을 따른다.
+* text=auto
+
+# 기록된 외부 API 응답(mock 모드 재현성)은 바이트 그대로 보존한다.
+antigravity/backend/fixtures/** -text
+mockup-test/data/** -text
+
+# 바이너리
+*.png  binary
+*.jpg  binary
+*.pdf  binary
+*.docx binary
+*.hwp  binary
+*.tar  binary
+*.ico  binary

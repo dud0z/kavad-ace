@@ -1,0 +1,78 @@
+[
+  {
+    "pdb_id": "3S12",
+    "title": "Crystal structure of H5N1 influenza virus hemagglutinin, strain YU562 crystal form 1",
+    "experimental_method": "X-RAY DIFFRACTION",
+    "resolution": 3.1,
+    "release_date": "2011-12-14",
+    "protein_entity_count": 2,
+    "chain_instance_count": 2,
+    "entities": [
+      {
+        "entity_id": "1",
+        "description": "Hemagglutinin HA1 chain",
+        "polymer_type": "Protein",
+        "length": 336,
+        "chains": [
+          "A"
+        ],
+        "organisms": [
+          "Influenza A virus"
+        ]
+      },
+      {
+        "entity_id": "2",
+        "description": "Hemagglutinin HA2 chain",
+        "polymer_type": "Protein",
+        "length": 182,
+        "chains": [
+          "B"
+        ],
+        "organisms": [
+          "Influenza A virus"
+        ]
+      }
+    ],
+    "organisms": [
+      "Influenza A virus"
+    ]
+  },
+  {
+    "pdb_id": "3S13",
+    "title": "Crystal structure of H5N1 influenza virus hemagglutinin, strain YU562 crystal form 2",
+    "experimental_method": "X-RAY DIFFRACTION",
+    "resolution": 2.96,
+    "release_date": "2011-12-14",
+    "protein_entity_count": 2,
+    "chain_instance_count": 2,
+    "entities": [
+      {
+        "entity_id": "1",
+        "description": "Hemagglutinin HA1 chain",
+        "polymer_type": "Protein",
+        "length": 336,
+        "chains": [
+          "A"
+        ],
+        "organisms": [
+          "Influenza A virus"
+        ]
+      },
+      {
+        "entity_id": "2",
+        "description": "Hemagglutinin HA2 chain",
+        "polymer_type": "Protein",
+        "length": 182,
+        "chains": [
+          "B"
+        ],
+        "organisms": [
+          "Influenza A virus"
+        ]
+      }
+    ],
+    "organisms": [
+      "Influenza A virus"
+    ]
+  }
+]

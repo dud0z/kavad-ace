@@ -1,0 +1,23 @@
+# 검증에 필요한 소스와 공개 fixture만 전송한다.
+**
+!antigravity/
+!antigravity/backend/
+!antigravity/backend/**
+!mockup-test/
+!mockup-test/data/
+!mockup-test/data/**
+!scripts/
+!scripts/backup_snapshot.sql
+!scripts/backup_stack.ps1
+**/.venv
+**/.venv-*
+**/.env
+**/.env.*
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/.mypy_cache
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/storage

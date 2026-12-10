@@ -1,0 +1,4 @@
+# GPU 워커에만 설치한다. 기본 API의 CPU 이미지 의존성은 변경하지 않는다.
+-r requirements-md.txt
+openmm[cuda12]==8.6.1
+-c constraints-cuda12.8.txt

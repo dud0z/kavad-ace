@@ -1,0 +1,8 @@
+# NVIDIA CUDA 12.8+ (Blackwell sm_120 포함) 호환 사용자 공간 라이브러리 제약이다.
+# 호스트 NVIDIA 드라이버는 이 파일로 설치하거나 갱신하지 않는다.
+nvidia-cuda-runtime-cu12>=12.8,<13
+nvidia-cuda-nvcc-cu12>=12.8,<13
+nvidia-cuda-nvrtc-cu12>=12.8,<13
+nvidia-cuda-cupti-cu12>=12.8,<13
+nvidia-cufft-cu12>=11.3,<12
+nvidia-nvjitlink-cu12>=12.8,<13

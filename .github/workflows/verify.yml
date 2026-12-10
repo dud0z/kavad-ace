@@ -1,0 +1,110 @@
+name: 소프트웨어 검증
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  frontend:
+    name: 프론트 타입·린트·회귀 테스트·빌드
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: antigravity/frontend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: antigravity/frontend/package-lock.json
+      - run: npm ci
+      - run: npx tsc -p tsconfig.app.json --noEmit
+      - run: npx oxlint src
+      - run: npm test
+      - run: npm run build
+
+  backend:
+    name: 격리 DB·저장소 백엔드 테스트
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: antigravity/backend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: 격리 임시 디렉터리 설정
+        run: |
+          mkdir -p "$RUNNER_TEMP/kavad-test"
+          echo "TMPDIR=$RUNNER_TEMP/kavad-test" >> "$GITHUB_ENV"
+          echo "TEMP=$RUNNER_TEMP/kavad-test" >> "$GITHUB_ENV"
+          echo "TMP=$RUNNER_TEMP/kavad-test" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            antigravity/backend/requirements.txt
+            antigravity/backend/requirements-dev.txt
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m ruff check .
+      - run: python -m mypy
+      - run: python -m pytest -q
+
+  proxy:
+    name: Docker API 주소 변경·URL 보존
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: 프론트 재시작 없는 API 주소 변경 검증
+        shell: pwsh
+        run: ./scripts/verify_proxy.ps1
+
+  backup:
+    name: PostgreSQL·파일 백업·격리 복구
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: 검증 이미지 빌드와 새 환경 백업·복구
+        shell: pwsh
+        run: |
+          $env:POSTGRES_PASSWORD = [Guid]::NewGuid().ToString('N')
+          $env:KAVAD_RUNTIME_PASSWORD = [Guid]::NewGuid().ToString('N') + [Guid]::NewGuid().ToString('N')
+          $env:INSTALL_MHC_ENGINE = '0'
+          $env:INSTALL_DISCOTOPE_ENGINE = '0'
+          $env:KAVAD_WORKER_MEM_LIMIT = '2g'
+          $env:KAVAD_WORKER_MEMSWAP_LIMIT = '2g'
+          $env:RESOURCE_POOL_RAM_MB = '1024'
+          $env:RESOURCE_RAM_GRADES_JSON = '{"small":256,"standard":512,"large":1024}'
+          docker compose pull postgres redis
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          docker compose build api frontend
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          docker compose -p kavad-schema-ci up -d --wait postgres
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          try {
+            docker compose -p kavad-schema-ci run --rm --no-deps --build -v "${PWD}/antigravity/backend:/app/backend:ro" migrate python -m scripts.verify_schema
+            if ($LASTEXITCODE -ne 0) { throw 'PostgreSQL 스키마 검증 실패' }
+          } finally {
+            docker compose -p kavad-schema-ci down -v
+          }
+          ./scripts/verify_backup.ps1

@@ -1,0 +1,26 @@
+{
+  "dataset": "RCSB PDB 1UBQ / human ubiquitin",
+  "pdb_id": "1UBQ",
+  "retrieved_at": "2026-10-20T00:00:31.422125+00:00",
+  "entry_url": "https://www.rcsb.org/structure/1UBQ",
+  "doi": "https://doi.org/10.2210/pdb1UBQ/pdb",
+  "license": "CC0-1.0",
+  "license_url": "https://www.rcsb.org/pages/policies#References",
+  "files": {
+    "entry.json": {
+      "url": "https://data.rcsb.org/rest/v1/core/entry/1UBQ",
+      "sha256": "ae6dffdc03b6e2b7873f76409fe1727970b25640c367ec62e3de4e9b8a158f1f",
+      "size_bytes": 9980
+    },
+    "entity.json": {
+      "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/1UBQ/1",
+      "sha256": "6377bafd186bdae2b5c96cec0e7487384d37e65127e164e1dcf3a8d69ec0a570",
+      "size_bytes": 23735
+    },
+    "1ubq.pdb": {
+      "url": "https://files.rcsb.org/download/1UBQ.pdb",
+      "sha256": "d4a6812d8951cf6594e6a0763f089e35f5a80b62acb3c117b2c5565228a7b161",
+      "size_bytes": 78570
+    }
+  }
+}

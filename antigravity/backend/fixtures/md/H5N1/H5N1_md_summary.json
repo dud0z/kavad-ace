@@ -1,0 +1,2219 @@
+{
+  "summary_path": "md_summary.json",
+  "log_csv_path": "md_state_log.csv",
+  "trajectory_path": null,
+  "duration_ns": 0.1,
+  "mean_rmsd_angstrom": 0.5757854509803921,
+  "final_rmsd_angstrom": 1.084091,
+  "mean_rmsf_angstrom": 0.9792844332129965,
+  "rmsd_series": [
+    {
+      "time_ps": 0.0,
+      "rmsd_angstrom": 0.0
+    },
+    {
+      "time_ps": 2.0,
+      "rmsd_angstrom": 0.173074
+    },
+    {
+      "time_ps": 4.0,
+      "rmsd_angstrom": 0.105768
+    },
+    {
+      "time_ps": 6.0,
+      "rmsd_angstrom": 0.155449
+    },
+    {
+      "time_ps": 8.0,
+      "rmsd_angstrom": 0.40767
+    },
+    {
+      "time_ps": 10.0,
+      "rmsd_angstrom": 0.217375
+    },
+    {
+      "time_ps": 12.0,
+      "rmsd_angstrom": 0.181172
+    },
+    {
+      "time_ps": 14.0,
+      "rmsd_angstrom": 0.336673
+    },
+    {
+      "time_ps": 16.0,
+      "rmsd_angstrom": 0.27396
+    },
+    {
+      "time_ps": 18.0,
+      "rmsd_angstrom": 0.229472
+    },
+    {
+      "time_ps": 20.0,
+      "rmsd_angstrom": 0.400281
+    },
+    {
+      "time_ps": 22.0,
+      "rmsd_angstrom": 0.491919
+    },
+    {
+      "time_ps": 24.0,
+      "rmsd_angstrom": 0.603931
+    },
+    {
+      "time_ps": 26.0,
+      "rmsd_angstrom": 0.591938
+    },
+    {
+      "time_ps": 28.0,
+      "rmsd_angstrom": 0.759119
+    },
+    {
+      "time_ps": 30.0,
+      "rmsd_angstrom": 0.34574
+    },
+    {
+      "time_ps": 32.0,
+      "rmsd_angstrom": 0.283921
+    },
+    {
+      "time_ps": 34.0,
+      "rmsd_angstrom": 0.508959
+    },
+    {
+      "time_ps": 36.0,
+      "rmsd_angstrom": 0.810774
+    },
+    {
+      "time_ps": 38.0,
+      "rmsd_angstrom": 0.707906
+    },
+    {
+      "time_ps": 40.0,
+      "rmsd_angstrom": 0.586755
+    },
+    {
+      "time_ps": 42.0,
+      "rmsd_angstrom": 0.897522
+    },
+    {
+      "time_ps": 44.0,
+      "rmsd_angstrom": 0.719811
+    },
+    {
+      "time_ps": 46.0,
+      "rmsd_angstrom": 0.593363
+    },
+    {
+      "time_ps": 48.0,
+      "rmsd_angstrom": 0.447715
+    },
+    {
+      "time_ps": 50.0,
+      "rmsd_angstrom": 0.3897
+    },
+    {
+      "time_ps": 52.0,
+      "rmsd_angstrom": 0.859239
+    },
+    {
+      "time_ps": 54.0,
+      "rmsd_angstrom": 0.492742
+    },
+    {
+      "time_ps": 56.0,
+      "rmsd_angstrom": 0.842591
+    },
+    {
+      "time_ps": 58.0,
+      "rmsd_angstrom": 0.549642
+    },
+    {
+      "time_ps": 60.0,
+      "rmsd_angstrom": 0.951036
+    },
+    {
+      "time_ps": 62.0,
+      "rmsd_angstrom": 0.552367
+    },
+    {
+      "time_ps": 64.0,
+      "rmsd_angstrom": 0.657675
+    },
+    {
+      "time_ps": 66.0,
+      "rmsd_angstrom": 0.90675
+    },
+    {
+      "time_ps": 68.0,
+      "rmsd_angstrom": 0.738762
+    },
+    {
+      "time_ps": 70.0,
+      "rmsd_angstrom": 0.645655
+    },
+    {
+      "time_ps": 72.0,
+      "rmsd_angstrom": 0.793687
+    },
+    {
+      "time_ps": 74.0,
+      "rmsd_angstrom": 0.462279
+    },
+    {
+      "time_ps": 76.0,
+      "rmsd_angstrom": 1.283088
+    },
+    {
+      "time_ps": 78.0,
+      "rmsd_angstrom": 0.638056
+    },
+    {
+      "time_ps": 80.0,
+      "rmsd_angstrom": 0.957615
+    },
+    {
+      "time_ps": 82.0,
+      "rmsd_angstrom": 0.468536
+    },
+    {
+      "time_ps": 84.0,
+      "rmsd_angstrom": 1.325676
+    },
+    {
+      "time_ps": 86.0,
+      "rmsd_angstrom": 0.758257
+    },
+    {
+      "time_ps": 88.0,
+      "rmsd_angstrom": 0.501552
+    },
+    {
+      "time_ps": 90.0,
+      "rmsd_angstrom": 0.588088
+    },
+    {
+      "time_ps": 92.0,
+      "rmsd_angstrom": 0.487694
+    },
+    {
+      "time_ps": 94.0,
+      "rmsd_angstrom": 0.530159
+    },
+    {
+      "time_ps": 96.0,
+      "rmsd_angstrom": 0.563273
+    },
+    {
+      "time_ps": 98.0,
+      "rmsd_angstrom": 0.506581
+    },
+    {
+      "time_ps": 100.0,
+      "rmsd_angstrom": 1.084091
+    }
+  ],
+  "rmsf_per_residue": [
+    {
+      "chain": "A",
+      "residue_number": 43,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.378505
+    },
+    {
+      "chain": "A",
+      "residue_number": 44,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 1.099489
+    },
+    {
+      "chain": "A",
+      "residue_number": 45,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.715784
+    },
+    {
+      "chain": "A",
+      "residue_number": 46,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 0.536176
+    },
+    {
+      "chain": "A",
+      "residue_number": 47,
+      "insertion_code": "",
+      "residue": "H",
+      "rmsf_angstrom": 0.643096
+    },
+    {
+      "chain": "A",
+      "residue_number": 48,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.439914
+    },
+    {
+      "chain": "A",
+      "residue_number": 49,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 1.555329
+    },
+    {
+      "chain": "A",
+      "residue_number": 50,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.688078
+    },
+    {
+      "chain": "A",
+      "residue_number": 51,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.988505
+    },
+    {
+      "chain": "A",
+      "residue_number": 52,
+      "insertion_code": "",
+      "residue": "C",
+      "rmsf_angstrom": 1.352839
+    },
+    {
+      "chain": "A",
+      "residue_number": 53,
+      "insertion_code": "",
+      "residue": "D",
+      "rmsf_angstrom": 0.895508
+    },
+    {
+      "chain": "A",
+      "residue_number": 53,
+      "insertion_code": "A",
+      "residue": "L",
+      "rmsf_angstrom": 0.788127
+    },
+    {
+      "chain": "A",
+      "residue_number": 54,
+      "insertion_code": "",
+      "residue": "D",
+      "rmsf_angstrom": 0.672803
+    },
+    {
+      "chain": "A",
+      "residue_number": 55,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.429725
+    },
+    {
+      "chain": "A",
+      "residue_number": 56,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 0.863543
+    },
+    {
+      "chain": "A",
+      "residue_number": 57,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.209042
+    },
+    {
+      "chain": "A",
+      "residue_number": 58,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 1.013033
+    },
+    {
+      "chain": "A",
+      "residue_number": 59,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.276653
+    },
+    {
+      "chain": "A",
+      "residue_number": 60,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 0.48407
+    },
+    {
+      "chain": "A",
+      "residue_number": 61,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.826584
+    },
+    {
+      "chain": "A",
+      "residue_number": 62,
+      "insertion_code": "",
+      "residue": "R",
+      "rmsf_angstrom": 1.776585
+    },
+    {
+      "chain": "A",
+      "residue_number": 63,
+      "insertion_code": "",
+      "residue": "D",
+      "rmsf_angstrom": 1.275195
+    },
+    {
+      "chain": "A",
+      "residue_number": 64,
+      "insertion_code": "",
+      "residue": "C",
+      "rmsf_angstrom": 0.295779
+    },
+    {
+      "chain": "A",
+      "residue_number": 65,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.42578
+    },
+    {
+      "chain": "A",
+      "residue_number": 66,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 0.682034
+    },
+    {
+      "chain": "A",
+      "residue_number": 67,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 1.688198
+    },
+    {
+      "chain": "A",
+      "residue_number": 68,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.203255
+    },
+    {
+      "chain": "A",
+      "residue_number": 69,
+      "insertion_code": "",
+      "residue": "W",
+      "rmsf_angstrom": 0.900459
+    },
+    {
+      "chain": "A",
+      "residue_number": 70,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.785935
+    },
+    {
+      "chain": "A",
+      "residue_number": 71,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 1.662252
+    },
+    {
+      "chain": "A",
+      "residue_number": 72,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 1.045328
+    },
+    {
+      "chain": "A",
+      "residue_number": 73,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.745083
+    },
+    {
+      "chain": "A",
+      "residue_number": 74,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 0.942012
+    },
+    {
+      "chain": "A",
+      "residue_number": 75,
+      "insertion_code": "",
+      "residue": "M",
+      "rmsf_angstrom": 1.088531
+    },
+    {
+      "chain": "A",
+      "residue_number": 76,
+      "insertion_code": "",
+      "residue": "C",
+      "rmsf_angstrom": 0.673493
+    },
+    {
+      "chain": "A",
+      "residue_number": 77,
+      "insertion_code": "",
+      "residue": "D",
+      "rmsf_angstrom": 0.33736
+    },
+    {
+      "chain": "A",
+      "residue_number": 78,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 1.745266
+    },
+    {
+      "chain": "A",
+      "residue_number": 79,
+      "insertion_code": "",
+      "residue": "F",
+      "rmsf_angstrom": 1.199413
+    },
+    {
+      "chain": "A",
+      "residue_number": 80,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 0.435924
+    },
+    {
+      "chain": "A",
+      "residue_number": 81,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.317121
+    },
+    {
+      "chain": "A",
+      "residue_number": 82,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 0.877463
+    },
+    {
+      "chain": "A",
+      "residue_number": 82,
+      "insertion_code": "A",
+      "residue": "P",
+      "rmsf_angstrom": 0.37089
+    },
+    {
+      "chain": "A",
+      "residue_number": 83,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 1.735558
+    },
+    {
+      "chain": "A",
+      "residue_number": 84,
+      "insertion_code": "",
+      "residue": "W",
+      "rmsf_angstrom": 0.838419
+    },
+    {
+      "chain": "A",
+      "residue_number": 85,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.994621
+    },
+    {
+      "chain": "A",
+      "residue_number": 86,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 0.204596
+    },
+    {
+      "chain": "A",
+      "residue_number": 87,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 0.708402
+    },
+    {
+      "chain": "A",
+      "residue_number": 88,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 0.344765
+    },
+    {
+      "chain": "A",
+      "residue_number": 89,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 1.674956
+    },
+    {
+      "chain": "A",
+      "residue_number": 90,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.090264
+    },
+    {
+      "chain": "A",
+      "residue_number": 91,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 0.752075
+    },
+    {
+      "chain": "A",
+      "residue_number": 92,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.438329
+    },
+    {
+      "chain": "A",
+      "residue_number": 93,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 1.694427
+    },
+    {
+      "chain": "A",
+      "residue_number": 94,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 1.713904
+    },
+    {
+      "chain": "A",
+      "residue_number": 95,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.527681
+    },
+    {
+      "chain": "A",
+      "residue_number": 96,
+      "insertion_code": "",
+      "residue": "D",
+      "rmsf_angstrom": 0.738853
+    },
+    {
+      "chain": "A",
+      "residue_number": 96,
+      "insertion_code": "A",
+      "residue": "L",
+      "rmsf_angstrom": 1.274087
+    },
+    {
+      "chain": "A",
+      "residue_number": 97,
+      "insertion_code": "",
+      "residue": "C",
+      "rmsf_angstrom": 0.712819
+    },
+    {
+      "chain": "A",
+      "residue_number": 98,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 1.66067
+    },
+    {
+      "chain": "A",
+      "residue_number": 99,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 1.760798
+    },
+    {
+      "chain": "A",
+      "residue_number": 100,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.313351
+    },
+    {
+      "chain": "A",
+      "residue_number": 101,
+      "insertion_code": "",
+      "residue": "D",
+      "rmsf_angstrom": 0.928077
+    },
+    {
+      "chain": "A",
+      "residue_number": 102,
+      "insertion_code": "",
+      "residue": "F",
+      "rmsf_angstrom": 0.315596
+    },
+    {
+      "chain": "A",
+      "residue_number": 103,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.739274
+    },
+    {
+      "chain": "A",
+      "residue_number": 104,
+      "insertion_code": "",
+      "residue": "D",
+      "rmsf_angstrom": 1.082472
+    },
+    {
+      "chain": "A",
+      "residue_number": 105,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 1.293426
+    },
+    {
+      "chain": "A",
+      "residue_number": 106,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 0.822244
+    },
+    {
+      "chain": "A",
+      "residue_number": 107,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 1.565013
+    },
+    {
+      "chain": "A",
+      "residue_number": 108,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 1.240775
+    },
+    {
+      "chain": "A",
+      "residue_number": 109,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 0.364565
+    },
+    {
+      "chain": "A",
+      "residue_number": 110,
+      "insertion_code": "",
+      "residue": "H",
+      "rmsf_angstrom": 1.19365
+    },
+    {
+      "chain": "A",
+      "residue_number": 111,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 1.53227
+    },
+    {
+      "chain": "A",
+      "residue_number": 112,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 1.270143
+    },
+    {
+      "chain": "A",
+      "residue_number": 113,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.603057
+    },
+    {
+      "chain": "A",
+      "residue_number": 114,
+      "insertion_code": "",
+      "residue": "R",
+      "rmsf_angstrom": 0.580832
+    },
+    {
+      "chain": "A",
+      "residue_number": 115,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 0.984355
+    },
+    {
+      "chain": "A",
+      "residue_number": 116,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.384641
+    },
+    {
+      "chain": "A",
+      "residue_number": 117,
+      "insertion_code": "",
+      "residue": "H",
+      "rmsf_angstrom": 1.104537
+    },
+    {
+      "chain": "A",
+      "residue_number": 118,
+      "insertion_code": "",
+      "residue": "F",
+      "rmsf_angstrom": 0.355794
+    },
+    {
+      "chain": "A",
+      "residue_number": 119,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 1.077537
+    },
+    {
+      "chain": "A",
+      "residue_number": 120,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.320484
+    },
+    {
+      "chain": "A",
+      "residue_number": 121,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 1.091895
+    },
+    {
+      "chain": "A",
+      "residue_number": 122,
+      "insertion_code": "",
+      "residue": "Q",
+      "rmsf_angstrom": 0.762523
+    },
+    {
+      "chain": "A",
+      "residue_number": 123,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 1.669707
+    },
+    {
+      "chain": "A",
+      "residue_number": 124,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 0.3319
+    },
+    {
+      "chain": "A",
+      "residue_number": 125,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 0.533915
+    },
+    {
+      "chain": "A",
+      "residue_number": 125,
+      "insertion_code": "A",
+      "residue": "K",
+      "rmsf_angstrom": 0.59803
+    },
+    {
+      "chain": "A",
+      "residue_number": 125,
+      "insertion_code": "B",
+      "residue": "S",
+      "rmsf_angstrom": 1.477806
+    },
+    {
+      "chain": "A",
+      "residue_number": 126,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 1.384301
+    },
+    {
+      "chain": "A",
+      "residue_number": 127,
+      "insertion_code": "",
+      "residue": "W",
+      "rmsf_angstrom": 0.855422
+    },
+    {
+      "chain": "A",
+      "residue_number": 128,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 1.029762
+    },
+    {
+      "chain": "A",
+      "residue_number": 129,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.894253
+    },
+    {
+      "chain": "A",
+      "residue_number": 130,
+      "insertion_code": "",
+      "residue": "H",
+      "rmsf_angstrom": 0.69554
+    },
+    {
+      "chain": "A",
+      "residue_number": 131,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 0.238116
+    },
+    {
+      "chain": "A",
+      "residue_number": 132,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 0.250625
+    },
+    {
+      "chain": "A",
+      "residue_number": 133,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 1.686615
+    },
+    {
+      "chain": "A",
+      "residue_number": 133,
+      "insertion_code": "A",
+      "residue": "S",
+      "rmsf_angstrom": 1.663599
+    },
+    {
+      "chain": "A",
+      "residue_number": 134,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 1.370158
+    },
+    {
+      "chain": "A",
+      "residue_number": 135,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 1.633465
+    },
+    {
+      "chain": "A",
+      "residue_number": 136,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 1.540294
+    },
+    {
+      "chain": "A",
+      "residue_number": 137,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 1.625905
+    },
+    {
+      "chain": "A",
+      "residue_number": 138,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 1.040869
+    },
+    {
+      "chain": "A",
+      "residue_number": 139,
+      "insertion_code": "",
+      "residue": "C",
+      "rmsf_angstrom": 0.565581
+    },
+    {
+      "chain": "A",
+      "residue_number": 140,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 1.206928
+    },
+    {
+      "chain": "A",
+      "residue_number": 141,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 0.415916
+    },
+    {
+      "chain": "A",
+      "residue_number": 142,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 1.116417
+    },
+    {
+      "chain": "A",
+      "residue_number": 143,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.737771
+    },
+    {
+      "chain": "A",
+      "residue_number": 144,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.360785
+    },
+    {
+      "chain": "A",
+      "residue_number": 145,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 1.081776
+    },
+    {
+      "chain": "A",
+      "residue_number": 146,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.552895
+    },
+    {
+      "chain": "A",
+      "residue_number": 147,
+      "insertion_code": "",
+      "residue": "F",
+      "rmsf_angstrom": 1.316942
+    },
+    {
+      "chain": "A",
+      "residue_number": 148,
+      "insertion_code": "",
+      "residue": "F",
+      "rmsf_angstrom": 1.681768
+    },
+    {
+      "chain": "A",
+      "residue_number": 149,
+      "insertion_code": "",
+      "residue": "R",
+      "rmsf_angstrom": 0.37149
+    },
+    {
+      "chain": "A",
+      "residue_number": 150,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 1.175558
+    },
+    {
+      "chain": "A",
+      "residue_number": 151,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 1.787668
+    },
+    {
+      "chain": "A",
+      "residue_number": 152,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 1.22583
+    },
+    {
+      "chain": "A",
+      "residue_number": 153,
+      "insertion_code": "",
+      "residue": "W",
+      "rmsf_angstrom": 1.274353
+    },
+    {
+      "chain": "A",
+      "residue_number": 154,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.607745
+    },
+    {
+      "chain": "A",
+      "residue_number": 155,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 1.388144
+    },
+    {
+      "chain": "A",
+      "residue_number": 156,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 0.959121
+    },
+    {
+      "chain": "A",
+      "residue_number": 157,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 0.872513
+    },
+    {
+      "chain": "A",
+      "residue_number": 158,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.339055
+    },
+    {
+      "chain": "A",
+      "residue_number": 159,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 1.188773
+    },
+    {
+      "chain": "A",
+      "residue_number": 160,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 1.658844
+    },
+    {
+      "chain": "A",
+      "residue_number": 161,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 1.391707
+    },
+    {
+      "chain": "A",
+      "residue_number": 162,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 1.446931
+    },
+    {
+      "chain": "A",
+      "residue_number": 163,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 1.268448
+    },
+    {
+      "chain": "A",
+      "residue_number": 164,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 1.405131
+    },
+    {
+      "chain": "A",
+      "residue_number": 165,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.777842
+    },
+    {
+      "chain": "A",
+      "residue_number": 166,
+      "insertion_code": "",
+      "residue": "R",
+      "rmsf_angstrom": 1.479352
+    },
+    {
+      "chain": "A",
+      "residue_number": 167,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.553404
+    },
+    {
+      "chain": "A",
+      "residue_number": 168,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 0.609339
+    },
+    {
+      "chain": "A",
+      "residue_number": 169,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 1.097494
+    },
+    {
+      "chain": "A",
+      "residue_number": 170,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.733778
+    },
+    {
+      "chain": "A",
+      "residue_number": 171,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 1.549957
+    },
+    {
+      "chain": "A",
+      "residue_number": 172,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.698647
+    },
+    {
+      "chain": "A",
+      "residue_number": 173,
+      "insertion_code": "",
+      "residue": "Q",
+      "rmsf_angstrom": 1.584355
+    },
+    {
+      "chain": "A",
+      "residue_number": 174,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 1.676579
+    },
+    {
+      "chain": "A",
+      "residue_number": 175,
+      "insertion_code": "",
+      "residue": "D",
+      "rmsf_angstrom": 1.700247
+    },
+    {
+      "chain": "A",
+      "residue_number": 176,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.202781
+    },
+    {
+      "chain": "A",
+      "residue_number": 177,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.423447
+    },
+    {
+      "chain": "A",
+      "residue_number": 178,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 1.105615
+    },
+    {
+      "chain": "A",
+      "residue_number": 179,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.776819
+    },
+    {
+      "chain": "A",
+      "residue_number": 180,
+      "insertion_code": "",
+      "residue": "W",
+      "rmsf_angstrom": 1.72716
+    },
+    {
+      "chain": "A",
+      "residue_number": 181,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.601497
+    },
+    {
+      "chain": "A",
+      "residue_number": 182,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 1.58382
+    },
+    {
+      "chain": "A",
+      "residue_number": 183,
+      "insertion_code": "",
+      "residue": "H",
+      "rmsf_angstrom": 0.721119
+    },
+    {
+      "chain": "A",
+      "residue_number": 184,
+      "insertion_code": "",
+      "residue": "H",
+      "rmsf_angstrom": 1.703026
+    },
+    {
+      "chain": "A",
+      "residue_number": 185,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 1.572334
+    },
+    {
+      "chain": "A",
+      "residue_number": 186,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 1.458268
+    },
+    {
+      "chain": "A",
+      "residue_number": 187,
+      "insertion_code": "",
+      "residue": "D",
+      "rmsf_angstrom": 0.453511
+    },
+    {
+      "chain": "A",
+      "residue_number": 188,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 0.407881
+    },
+    {
+      "chain": "A",
+      "residue_number": 189,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 0.594365
+    },
+    {
+      "chain": "A",
+      "residue_number": 190,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 0.297584
+    },
+    {
+      "chain": "A",
+      "residue_number": 191,
+      "insertion_code": "",
+      "residue": "Q",
+      "rmsf_angstrom": 0.78853
+    },
+    {
+      "chain": "A",
+      "residue_number": 192,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 0.88364
+    },
+    {
+      "chain": "A",
+      "residue_number": 193,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.399398
+    },
+    {
+      "chain": "A",
+      "residue_number": 194,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.389734
+    },
+    {
+      "chain": "A",
+      "residue_number": 195,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 1.018601
+    },
+    {
+      "chain": "A",
+      "residue_number": 196,
+      "insertion_code": "",
+      "residue": "Q",
+      "rmsf_angstrom": 1.779042
+    },
+    {
+      "chain": "A",
+      "residue_number": 197,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 1.062066
+    },
+    {
+      "chain": "A",
+      "residue_number": 198,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 0.59821
+    },
+    {
+      "chain": "A",
+      "residue_number": 199,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 0.490092
+    },
+    {
+      "chain": "A",
+      "residue_number": 200,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 1.462686
+    },
+    {
+      "chain": "A",
+      "residue_number": 201,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 1.281285
+    },
+    {
+      "chain": "A",
+      "residue_number": 202,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 1.3318
+    },
+    {
+      "chain": "A",
+      "residue_number": 203,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.201948
+    },
+    {
+      "chain": "A",
+      "residue_number": 204,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 1.669922
+    },
+    {
+      "chain": "A",
+      "residue_number": 205,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.643866
+    },
+    {
+      "chain": "A",
+      "residue_number": 206,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 1.796096
+    },
+    {
+      "chain": "A",
+      "residue_number": 207,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.200446
+    },
+    {
+      "chain": "A",
+      "residue_number": 208,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 0.997747
+    },
+    {
+      "chain": "A",
+      "residue_number": 209,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.367257
+    },
+    {
+      "chain": "A",
+      "residue_number": 210,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 1.048397
+    },
+    {
+      "chain": "A",
+      "residue_number": 211,
+      "insertion_code": "",
+      "residue": "Q",
+      "rmsf_angstrom": 1.497874
+    },
+    {
+      "chain": "A",
+      "residue_number": 212,
+      "insertion_code": "",
+      "residue": "R",
+      "rmsf_angstrom": 1.453051
+    },
+    {
+      "chain": "A",
+      "residue_number": 213,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 1.580354
+    },
+    {
+      "chain": "A",
+      "residue_number": 214,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 1.284562
+    },
+    {
+      "chain": "A",
+      "residue_number": 215,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 1.623273
+    },
+    {
+      "chain": "A",
+      "residue_number": 216,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 0.587624
+    },
+    {
+      "chain": "A",
+      "residue_number": 217,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 1.1621
+    },
+    {
+      "chain": "A",
+      "residue_number": 218,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 1.314304
+    },
+    {
+      "chain": "A",
+      "residue_number": 219,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 0.906902
+    },
+    {
+      "chain": "A",
+      "residue_number": 220,
+      "insertion_code": "",
+      "residue": "R",
+      "rmsf_angstrom": 1.714654
+    },
+    {
+      "chain": "A",
+      "residue_number": 221,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.359493
+    },
+    {
+      "chain": "A",
+      "residue_number": 222,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.451925
+    },
+    {
+      "chain": "A",
+      "residue_number": 223,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 0.745198
+    },
+    {
+      "chain": "A",
+      "residue_number": 224,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.677203
+    },
+    {
+      "chain": "A",
+      "residue_number": 225,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.86578
+    },
+    {
+      "chain": "A",
+      "residue_number": 226,
+      "insertion_code": "",
+      "residue": "Q",
+      "rmsf_angstrom": 1.11119
+    },
+    {
+      "chain": "A",
+      "residue_number": 227,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 1.322773
+    },
+    {
+      "chain": "A",
+      "residue_number": 228,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.656959
+    },
+    {
+      "chain": "A",
+      "residue_number": 229,
+      "insertion_code": "",
+      "residue": "R",
+      "rmsf_angstrom": 0.362615
+    },
+    {
+      "chain": "A",
+      "residue_number": 230,
+      "insertion_code": "",
+      "residue": "M",
+      "rmsf_angstrom": 1.050836
+    },
+    {
+      "chain": "A",
+      "residue_number": 231,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 0.837192
+    },
+    {
+      "chain": "A",
+      "residue_number": 232,
+      "insertion_code": "",
+      "residue": "F",
+      "rmsf_angstrom": 1.684681
+    },
+    {
+      "chain": "A",
+      "residue_number": 233,
+      "insertion_code": "",
+      "residue": "F",
+      "rmsf_angstrom": 1.435946
+    },
+    {
+      "chain": "A",
+      "residue_number": 234,
+      "insertion_code": "",
+      "residue": "W",
+      "rmsf_angstrom": 0.998984
+    },
+    {
+      "chain": "A",
+      "residue_number": 235,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 0.614478
+    },
+    {
+      "chain": "A",
+      "residue_number": 236,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 1.296286
+    },
+    {
+      "chain": "A",
+      "residue_number": 237,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.289043
+    },
+    {
+      "chain": "A",
+      "residue_number": 238,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.664528
+    },
+    {
+      "chain": "A",
+      "residue_number": 239,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 0.669013
+    },
+    {
+      "chain": "A",
+      "residue_number": 240,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.546301
+    },
+    {
+      "chain": "A",
+      "residue_number": 241,
+      "insertion_code": "",
+      "residue": "D",
+      "rmsf_angstrom": 1.003914
+    },
+    {
+      "chain": "A",
+      "residue_number": 242,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 1.148629
+    },
+    {
+      "chain": "A",
+      "residue_number": 243,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 0.5742
+    },
+    {
+      "chain": "A",
+      "residue_number": 244,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.982435
+    },
+    {
+      "chain": "A",
+      "residue_number": 245,
+      "insertion_code": "",
+      "residue": "F",
+      "rmsf_angstrom": 0.606318
+    },
+    {
+      "chain": "A",
+      "residue_number": 246,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 0.849054
+    },
+    {
+      "chain": "A",
+      "residue_number": 247,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 1.7724
+    },
+    {
+      "chain": "A",
+      "residue_number": 248,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 1.499303
+    },
+    {
+      "chain": "A",
+      "residue_number": 249,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.321537
+    },
+    {
+      "chain": "A",
+      "residue_number": 250,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.445944
+    },
+    {
+      "chain": "A",
+      "residue_number": 251,
+      "insertion_code": "",
+      "residue": "F",
+      "rmsf_angstrom": 1.352189
+    },
+    {
+      "chain": "A",
+      "residue_number": 252,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 0.982624
+    },
+    {
+      "chain": "A",
+      "residue_number": 253,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 1.680992
+    },
+    {
+      "chain": "A",
+      "residue_number": 254,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 0.998286
+    },
+    {
+      "chain": "A",
+      "residue_number": 255,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 0.553812
+    },
+    {
+      "chain": "A",
+      "residue_number": 256,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 0.442755
+    },
+    {
+      "chain": "A",
+      "residue_number": 257,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 1.409386
+    },
+    {
+      "chain": "A",
+      "residue_number": 258,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 1.762104
+    },
+    {
+      "chain": "A",
+      "residue_number": 259,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 0.709977
+    },
+    {
+      "chain": "A",
+      "residue_number": 260,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 1.237336
+    },
+    {
+      "chain": "A",
+      "residue_number": 261,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 0.497548
+    },
+    {
+      "chain": "A",
+      "residue_number": 262,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 0.890221
+    },
+    {
+      "chain": "A",
+      "residue_number": 263,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.463131
+    },
+    {
+      "chain": "A",
+      "residue_number": 264,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.267975
+    },
+    {
+      "chain": "A",
+      "residue_number": 264,
+      "insertion_code": "A",
+      "residue": "D",
+      "rmsf_angstrom": 0.566554
+    },
+    {
+      "chain": "A",
+      "residue_number": 265,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.484767
+    },
+    {
+      "chain": "A",
+      "residue_number": 266,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 0.646598
+    },
+    {
+      "chain": "A",
+      "residue_number": 267,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 1.053905
+    },
+    {
+      "chain": "A",
+      "residue_number": 268,
+      "insertion_code": "",
+      "residue": "M",
+      "rmsf_angstrom": 1.058369
+    },
+    {
+      "chain": "A",
+      "residue_number": 269,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 0.23896
+    },
+    {
+      "chain": "A",
+      "residue_number": 270,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.776366
+    },
+    {
+      "chain": "A",
+      "residue_number": 271,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 0.595811
+    },
+    {
+      "chain": "A",
+      "residue_number": 272,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.254855
+    },
+    {
+      "chain": "A",
+      "residue_number": 273,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 0.430796
+    },
+    {
+      "chain": "A",
+      "residue_number": 274,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 1.391434
+    },
+    {
+      "chain": "A",
+      "residue_number": 275,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.47871
+    },
+    {
+      "chain": "A",
+      "residue_number": 276,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 1.626368
+    },
+    {
+      "chain": "A",
+      "residue_number": 277,
+      "insertion_code": "",
+      "residue": "C",
+      "rmsf_angstrom": 1.777386
+    },
+    {
+      "chain": "A",
+      "residue_number": 278,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.363112
+    },
+    {
+      "chain": "A",
+      "residue_number": 279,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 1.007208
+    },
+    {
+      "chain": "A",
+      "residue_number": 280,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.289112
+    },
+    {
+      "chain": "A",
+      "residue_number": 281,
+      "insertion_code": "",
+      "residue": "C",
+      "rmsf_angstrom": 0.459432
+    },
+    {
+      "chain": "A",
+      "residue_number": 282,
+      "insertion_code": "",
+      "residue": "Q",
+      "rmsf_angstrom": 1.433281
+    },
+    {
+      "chain": "A",
+      "residue_number": 283,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 0.69209
+    },
+    {
+      "chain": "A",
+      "residue_number": 284,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 0.94822
+    },
+    {
+      "chain": "A",
+      "residue_number": 285,
+      "insertion_code": "",
+      "residue": "M",
+      "rmsf_angstrom": 1.186313
+    },
+    {
+      "chain": "A",
+      "residue_number": 286,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 0.698808
+    },
+    {
+      "chain": "A",
+      "residue_number": 287,
+      "insertion_code": "",
+      "residue": "A",
+      "rmsf_angstrom": 0.836389
+    },
+    {
+      "chain": "A",
+      "residue_number": 288,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 0.923955
+    },
+    {
+      "chain": "A",
+      "residue_number": 289,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 1.294824
+    },
+    {
+      "chain": "A",
+      "residue_number": 290,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 0.341683
+    },
+    {
+      "chain": "A",
+      "residue_number": 291,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 1.182685
+    },
+    {
+      "chain": "A",
+      "residue_number": 292,
+      "insertion_code": "",
+      "residue": "M",
+      "rmsf_angstrom": 0.561346
+    },
+    {
+      "chain": "A",
+      "residue_number": 293,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 0.433216
+    },
+    {
+      "chain": "A",
+      "residue_number": 294,
+      "insertion_code": "",
+      "residue": "F",
+      "rmsf_angstrom": 0.593519
+    },
+    {
+      "chain": "A",
+      "residue_number": 295,
+      "insertion_code": "",
+      "residue": "H",
+      "rmsf_angstrom": 1.37312
+    },
+    {
+      "chain": "A",
+      "residue_number": 296,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 1.133625
+    },
+    {
+      "chain": "A",
+      "residue_number": 297,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 0.979787
+    },
+    {
+      "chain": "A",
+      "residue_number": 298,
+      "insertion_code": "",
+      "residue": "H",
+      "rmsf_angstrom": 0.643127
+    },
+    {
+      "chain": "A",
+      "residue_number": 299,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 0.921084
+    },
+    {
+      "chain": "A",
+      "residue_number": 300,
+      "insertion_code": "",
+      "residue": "L",
+      "rmsf_angstrom": 0.513301
+    },
+    {
+      "chain": "A",
+      "residue_number": 301,
+      "insertion_code": "",
+      "residue": "T",
+      "rmsf_angstrom": 0.37098
+    },
+    {
+      "chain": "A",
+      "residue_number": 302,
+      "insertion_code": "",
+      "residue": "I",
+      "rmsf_angstrom": 0.763819
+    },
+    {
+      "chain": "A",
+      "residue_number": 303,
+      "insertion_code": "",
+      "residue": "G",
+      "rmsf_angstrom": 1.189925
+    },
+    {
+      "chain": "A",
+      "residue_number": 304,
+      "insertion_code": "",
+      "residue": "E",
+      "rmsf_angstrom": 0.804374
+    },
+    {
+      "chain": "A",
+      "residue_number": 305,
+      "insertion_code": "",
+      "residue": "C",
+      "rmsf_angstrom": 0.866947
+    },
+    {
+      "chain": "A",
+      "residue_number": 306,
+      "insertion_code": "",
+      "residue": "P",
+      "rmsf_angstrom": 1.143745
+    },
+    {
+      "chain": "A",
+      "residue_number": 307,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.220535
+    },
+    {
+      "chain": "A",
+      "residue_number": 308,
+      "insertion_code": "",
+      "residue": "Y",
+      "rmsf_angstrom": 0.440364
+    },
+    {
+      "chain": "A",
+      "residue_number": 309,
+      "insertion_code": "",
+      "residue": "V",
+      "rmsf_angstrom": 1.399359
+    },
+    {
+      "chain": "A",
+      "residue_number": 310,
+      "insertion_code": "",
+      "residue": "K",
+      "rmsf_angstrom": 1.616611
+    },
+    {
+      "chain": "A",
+      "residue_number": 311,
+      "insertion_code": "",
+      "residue": "S",
+      "rmsf_angstrom": 1.650661
+    },
+    {
+      "chain": "A",
+      "residue_number": 312,
+      "insertion_code": "",
+      "residue": "N",
+      "rmsf_angstrom": 0.84591
+    }
+  ],
+  "timestep_fs": 2.0,
+  "temperature_k": 300.0,
+  "mode": "mock",
+  "is_placeholder": false,
+  "report_interval": 1000,
+  "frame_steps": [
+    0,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    7000,
+    8000,
+    9000,
+    10000,
+    11000,
+    12000,
+    13000,
+    14000,
+    15000,
+    16000,
+    17000,
+    18000,
+    19000,
+    20000,
+    21000,
+    22000,
+    23000,
+    24000,
+    25000,
+    26000,
+    27000,
+    28000,
+    29000,
+    30000,
+    31000,
+    32000,
+    33000,
+    34000,
+    35000,
+    36000,
+    37000,
+    38000,
+    39000,
+    40000,
+    41000,
+    42000,
+    43000,
+    44000,
+    45000,
+    46000,
+    47000,
+    48000,
+    49000,
+    50000
+  ],
+  "source_pdb": "colabfold/H5N1/H5N1_predicted_rank_001.pdb",
+  "data_source": "합성 UI 검증용 Mock 데이터이며 실제 MD 계산 결과가 아닙니다.",
+  "rmsd_selection": "backbone",
+  "rmsf_selection": "CA",
+  "steps": 50000
+}
