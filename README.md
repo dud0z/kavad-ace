@@ -208,3 +208,12 @@ npm run build
 
 - 본 프로젝트의 자체 소스코드·설정·문서에는 [MIT License](LICENSE)가 적용됩니다.
 - 저장소에 포함된 공개 벤치마크 데이터셋(RCSB 1UBQ CC0, DiscoTope-3.0 7LKH 및 `fixtures/discotope/` **CC BY-NC 4.0 비상업적 용도 한정**)과 외부 분석 엔진·폰트·디자인 자원은 MIT 라이선스 범위에서 제외되며 각 원저작자의 라이선스를 따릅니다. 상세 내역은 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 명시되어 있습니다.
+
+---
+
+## 팀 구성
+
+| 이름 | GitHub |
+|---|---|
+| 정우현 | [@dud0z](https://github.com/dud0z) |
+| 김재병 | [@Lehwon](https://github.com/Lehwon) |
